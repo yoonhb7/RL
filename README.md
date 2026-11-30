@@ -1,5 +1,11 @@
 # SUMO 중앙 DQN 교통신호 프로젝트
 
+## 1130Y · 어린이대공원역 사거리 시간대별 평가
+
+출근·퇴근·새벽의 기존 보상 A 평가 결과는 [새 실험 안내](experiments/sejong-commute-dqn/README.md)에서 확인할 수 있다. Windows에서는 최상위 `START_EVALUATION.cmd`를 열면 저장된 평가표가 뜨고, `R`로 다시 실행할 수 있다. [팀 공유 PDF](experiments/sejong-commute-dqn/TEAM_BRIEF.pdf)
+
+## 기존 두 교차로 실험
+
 **현재 실험: 가상 연속 사거리 2개를 하나의 DQN으로 제어하는 PedLink-Corridor2.** 실제 세종대 앞 도로 대신 합성 도로를 사용한다. 차량·보행자 대기를 함께 다루고 보행자 우선 규칙과 대기 연동 전환 비용을 비교한다.
 
 **[현재 실험 설계·결과·실행 안내](experiments/pedlink-corridor2-dqn/README.md)** · [팀 결정 기록](docs/TEAM_SCOPE_2026-11-12.md) · [참고 논문 PDF·라이선스](papers/README.md)

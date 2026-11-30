@@ -1,0 +1,171 @@
+<?xml version='1.0' encoding='utf-8'?>
+<net xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.20" junctionCornerDetail="5" limitTurnSpeed="5.50" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+  <location netOffset="401.58,776.97" convBoundary="0.00,0.00,1330.38,1839.63" origBoundary="-401.58,-776.97,928.80,1062.66" projParameter="!" />
+  <edge id=":J_0" function="internal">
+    <lane id=":J_0_0" index="0" speed="7.64" length="12.55" shape="400.81,792.91 398.61,789.47 396.26,787.39 393.76,786.67 391.10,787.30" />
+  </edge>
+  <edge id=":J_1" function="internal">
+    <lane id=":J_1_0" index="0" speed="13.89" length="27.71" shape="400.81,792.91 388.09,768.29" />
+    <lane id=":J_1_1" index="1" speed="13.89" length="27.71" shape="403.65,791.44 390.93,766.82" />
+  </edge>
+  <edge id=":J_3" function="internal">
+    <lane id=":J_3_0" index="0" speed="11.20" length="8.88" shape="406.50,789.97 403.78,782.23 403.82,781.55" />
+  </edge>
+  <edge id=":J_16" function="internal">
+    <lane id=":J_16_0" index="0" speed="11.20" length="20.63" shape="403.82,781.55 404.19,775.57 407.73,770.00 414.40,765.52" />
+  </edge>
+  <edge id=":J_4" function="internal">
+    <lane id=":J_4_0" index="0" speed="7.86" length="14.00" shape="419.92,777.07 415.56,779.55 412.82,782.03 411.69,784.53 412.18,787.03" />
+  </edge>
+  <edge id=":J_5" function="internal">
+    <lane id=":J_5_0" index="0" speed="13.89" length="30.62" shape="419.92,777.07 410.98,780.79 403.82,782.99 397.51,784.79 391.10,787.30" />
+    <lane id=":J_5_1" index="1" speed="13.89" length="30.62" shape="418.54,774.19 409.60,777.90 402.44,780.11 396.13,781.90 389.72,784.41" />
+  </edge>
+  <edge id=":J_7" function="internal">
+    <lane id=":J_7_0" index="0" speed="11.54" length="16.51" shape="417.16,771.30 408.33,774.45 401.21,774.75" />
+  </edge>
+  <edge id=":J_17" function="internal">
+    <lane id=":J_17_0" index="0" speed="11.54" length="13.42" shape="401.21,774.75 401.01,774.76 395.21,772.22 390.93,766.82" />
+  </edge>
+  <edge id=":J_8" function="internal">
+    <lane id=":J_8_0" index="0" speed="6.76" length="9.61" shape="405.14,759.47 406.71,761.75 408.55,763.04 410.65,763.34 413.02,762.64" />
+  </edge>
+  <edge id=":J_9" function="internal">
+    <lane id=":J_9_0" index="0" speed="13.89" length="27.94" shape="402.30,760.94 405.90,769.00 407.92,775.30 409.60,780.95 412.18,787.03" />
+    <lane id=":J_9_1" index="1" speed="13.89" length="27.94" shape="399.46,762.41 403.06,770.47 405.08,776.77 406.76,782.42 409.34,788.50" />
+  </edge>
+  <edge id=":J_11" function="internal">
+    <lane id=":J_11_0" index="0" speed="10.32" length="12.14" shape="396.62,763.88 398.86,770.35 398.49,775.63" />
+  </edge>
+  <edge id=":J_18" function="internal">
+    <lane id=":J_18_0" index="0" speed="10.32" length="12.73" shape="398.49,775.63 398.46,775.92 395.42,780.61 389.72,784.41" />
+  </edge>
+  <edge id=":J_12" function="internal">
+    <lane id=":J_12_0" index="0" speed="6.44" length="9.03" shape="385.58,775.75 387.65,774.37 388.76,772.66 388.90,770.64 388.09,768.29" />
+  </edge>
+  <edge id=":J_13" function="internal">
+    <lane id=":J_13_0" index="0" speed="13.89" length="30.41" shape="385.58,775.75 413.02,762.64" />
+    <lane id=":J_13_1" index="1" speed="13.89" length="30.41" shape="386.96,778.63 414.40,765.52" />
+  </edge>
+  <edge id=":J_15" function="internal">
+    <lane id=":J_15_0" index="0" speed="10.60" length="7.23" shape="388.34,781.52 394.89,779.46 395.26,779.49" />
+  </edge>
+  <edge id=":J_19" function="internal">
+    <lane id=":J_19_0" index="0" speed="10.60" length="17.83" shape="395.26,779.49 400.57,779.93 405.38,782.95 409.34,788.50" />
+  </edge>
+  <edge id="E_in" from="E" to="J" priority="-1" length="1032.00">
+    <lane id="E_in_0" index="0" speed="13.89" length="1032.00" shape="1333.83,340.43 419.92,777.07" />
+    <lane id="E_in_1" index="1" speed="13.89" length="1032.00" shape="1332.45,337.54 418.54,774.19" />
+    <lane id="E_in_2" index="2" speed="13.89" length="1032.00" shape="1331.07,334.65 417.16,771.30" />
+  </edge>
+  <edge id="E_out" from="J" to="E" priority="-1" length="1032.00">
+    <lane id="E_out_0" index="0" speed="13.89" length="1032.00" shape="413.02,762.64 1326.93,325.99" />
+    <lane id="E_out_1" index="1" speed="13.89" length="1032.00" shape="414.40,765.52 1328.31,328.88" />
+    <lane id="E_out_2" index="2" speed="13.89" length="1032.00" shape="415.78,768.41 1329.69,331.77" />
+  </edge>
+  <edge id="N_in" from="N" to="J" priority="-1" length="1194.00">
+    <lane id="N_in_0" index="0" speed="13.89" length="1194.00" shape="943.71,1843.30 400.81,792.91" />
+    <lane id="N_in_1" index="1" speed="13.89" length="1194.00" shape="946.56,1841.83 403.65,791.44" />
+    <lane id="N_in_2" index="2" speed="13.89" length="1194.00" shape="949.40,1840.36 406.50,789.97" />
+  </edge>
+  <edge id="N_out" from="J" to="N" priority="-1" length="1194.00">
+    <lane id="N_out_0" index="0" speed="13.89" length="1194.00" shape="412.18,787.03 955.08,1837.43" />
+    <lane id="N_out_1" index="1" speed="13.89" length="1194.00" shape="409.34,788.50 952.24,1838.90" />
+  </edge>
+  <edge id="S_in" from="S" to="J" priority="-1" length="873.00">
+    <lane id="S_in_0" index="0" speed="13.89" length="873.00" shape="9.95,-5.14 405.14,759.47" />
+    <lane id="S_in_1" index="1" speed="13.89" length="873.00" shape="7.11,-3.67 402.30,760.94" />
+    <lane id="S_in_2" index="2" speed="13.89" length="873.00" shape="4.26,-2.20 399.46,762.41" />
+    <lane id="S_in_3" index="3" speed="13.89" length="873.00" shape="1.42,-0.73 396.62,763.88" />
+  </edge>
+  <edge id="S_out" from="J" to="S" priority="-1" length="873.00">
+    <lane id="S_out_0" index="0" speed="13.89" length="873.00" shape="388.09,768.29 -7.11,3.67" />
+    <lane id="S_out_1" index="1" speed="13.89" length="873.00" shape="390.93,766.82 -4.26,2.20" />
+    <lane id="S_out_2" index="2" speed="13.89" length="873.00" shape="393.77,765.35 -1.42,0.73" />
+  </edge>
+  <edge id="W_in" from="W" to="J" priority="-1" length="334.00">
+    <lane id="W_in_0" index="0" speed="13.89" length="334.00" shape="97.53,913.37 385.58,775.75" />
+    <lane id="W_in_1" index="1" speed="13.89" length="334.00" shape="98.91,916.26 386.96,778.63" />
+    <lane id="W_in_2" index="2" speed="13.89" length="334.00" shape="100.29,919.15 388.34,781.52" />
+  </edge>
+  <edge id="W_out" from="J" to="W" priority="-1" length="334.00">
+    <lane id="W_out_0" index="0" speed="13.89" length="334.00" shape="391.10,787.30 103.05,924.92" />
+    <lane id="W_out_1" index="1" speed="13.89" length="334.00" shape="389.72,784.41 101.67,922.03" />
+  </edge>
+  <tlLogic id="J" type="static" programID="pilot_fixed" offset="0">
+    <phase duration="44" state="GGGrrrrrGGGrrrrr" />
+    <phase duration="3" state="yyyrrrrryyyrrrrr" />
+    <phase duration="2" state="rrrrrrrrrrrrrrrr" />
+    <phase duration="18" state="rrrGrrrrrrrGrrrr" />
+    <phase duration="3" state="rrryrrrrrrryrrrr" />
+    <phase duration="2" state="rrrrrrrrrrrrrrrr" />
+    <phase duration="44" state="rrrrGGGrrrrrGGGr" />
+    <phase duration="3" state="rrrryyyrrrrryyyr" />
+    <phase duration="2" state="rrrrrrrrrrrrrrrr" />
+    <phase duration="18" state="rrrrrrrGrrrrrrrG" />
+    <phase duration="3" state="rrrrrrryrrrrrrry" />
+    <phase duration="2" state="rrrrrrrrrrrrrrrr" />
+  </tlLogic>
+  <junction id="E" type="dead_end" x="1330.38" y="333.21" incLanes="E_out_0 E_out_1 E_out_2" intLanes="" shape="1330.38,333.21 1326.24,324.55 1330.38,333.21" />
+  <junction id="J" type="traffic_light" x="401.58" y="776.97" incLanes="N_in_0 N_in_1 N_in_2 E_in_0 E_in_1 E_in_2 S_in_0 S_in_1 S_in_2 S_in_3 W_in_0 W_in_1 W_in_2" intLanes=":J_0_0 :J_1_0 :J_1_1 :J_16_0 :J_4_0 :J_5_0 :J_5_1 :J_17_0 :J_8_0 :J_9_0 :J_9_1 :J_18_0 :J_12_0 :J_13_0 :J_13_1 :J_19_0" shape="399.39,793.64 413.60,786.30 413.57,783.85 414.44,782.57 415.90,781.26 417.96,779.91 420.61,778.52 412.33,761.19 410.09,761.69 409.09,761.44 408.17,760.87 407.33,759.97 406.57,758.74 386.67,769.02 387.29,771.19 387.14,772.12 386.70,772.95 385.95,773.68 384.89,774.30 391.79,788.74 394.44,788.42 395.72,788.99 396.97,790.06 398.20,791.60">
+    <request index="0" response="0000000000000000" foes="0000000001100000" cont="0" />
+    <request index="1" response="1000000000000000" foes="1111100011100000" cont="0" />
+    <request index="2" response="1000000010000000" foes="1111100011100000" cont="0" />
+    <request index="3" response="1000011010000000" foes="1110011011100000" cont="1" />
+    <request index="4" response="0000011000000000" foes="0000011000000000" cont="0" />
+    <request index="5" response="0000111000001111" foes="1000111000001111" cont="0" />
+    <request index="6" response="0000111000001111" foes="1000111000001111" cont="0" />
+    <request index="7" response="0110111000001110" foes="0110111000001110" cont="1" />
+    <request index="8" response="0000000000000000" foes="0110000000000000" cont="0" />
+    <request index="9" response="0000000010000000" foes="1110000011111000" cont="0" />
+    <request index="10" response="1000000010000000" foes="1110000011111000" cont="0" />
+    <request index="11" response="1000000010000110" foes="1110000011100110" cont="1" />
+    <request index="12" response="0000000000000110" foes="0000000000000110" cont="0" />
+    <request index="13" response="0000111100001110" foes="0000111110001110" cont="0" />
+    <request index="14" response="0000111100001110" foes="0000111110001110" cont="0" />
+    <request index="15" response="0000111001101110" foes="0000111001101110" cont="1" />
+  </junction>
+  <junction id="N" type="dead_end" x="950.82" y="1839.63" incLanes="N_out_0 N_out_1" intLanes="" shape="950.82,1839.63 956.51,1836.69 950.82,1839.63" />
+  <junction id="S" type="dead_end" x="0.00" y="0.00" incLanes="S_out_0 S_out_1 S_out_2" intLanes="" shape="-0.00,0.00 -8.53,4.41 -0.00,0.00" />
+  <junction id="W" type="dead_end" x="100.98" y="920.59" incLanes="W_out_0 W_out_1" intLanes="" shape="100.98,920.59 103.74,926.36 100.98,920.59" />
+  <junction id=":J_16_0" type="internal" x="403.82" y="781.55" incLanes=":J_3_0 S_in_0 S_in_1 S_in_2" intLanes=":J_5_0 :J_5_1 :J_7_0 :J_8_0 :J_9_0 :J_9_1 :J_13_0 :J_13_1 :J_15_0" />
+  <junction id=":J_17_0" type="internal" x="401.21" y="774.75" incLanes=":J_7_0 W_in_0 W_in_1" intLanes=":J_1_0 :J_1_1 :J_3_0 :J_9_0 :J_9_1 :J_11_0 :J_12_0 :J_13_0 :J_13_1" />
+  <junction id=":J_18_0" type="internal" x="398.49" y="775.63" incLanes=":J_11_0 N_in_0 N_in_1" intLanes=":J_0_0 :J_1_0 :J_1_1 :J_5_0 :J_5_1 :J_7_0 :J_13_0 :J_13_1 :J_15_0" />
+  <junction id=":J_19_0" type="internal" x="395.26" y="779.49" incLanes=":J_15_0 E_in_0 E_in_1" intLanes=":J_1_0 :J_1_1 :J_3_0 :J_4_0 :J_5_0 :J_5_1 :J_9_0 :J_9_1 :J_11_0" />
+  <connection from="E_in" to="N_out" fromLane="0" toLane="0" via=":J_4_0" tl="J" linkIndex="4" dir="r" state="o" />
+  <connection from="E_in" to="W_out" fromLane="0" toLane="0" via=":J_5_0" tl="J" linkIndex="5" dir="s" state="o" />
+  <connection from="E_in" to="W_out" fromLane="1" toLane="1" via=":J_5_1" tl="J" linkIndex="6" dir="s" state="o" />
+  <connection from="E_in" to="S_out" fromLane="2" toLane="1" via=":J_7_0" tl="J" linkIndex="7" dir="l" state="o" />
+  <connection from="N_in" to="W_out" fromLane="0" toLane="0" via=":J_0_0" tl="J" linkIndex="0" dir="r" state="O" />
+  <connection from="N_in" to="S_out" fromLane="0" toLane="0" via=":J_1_0" tl="J" linkIndex="1" dir="s" state="O" />
+  <connection from="N_in" to="S_out" fromLane="1" toLane="1" via=":J_1_1" tl="J" linkIndex="2" dir="s" state="O" />
+  <connection from="N_in" to="E_out" fromLane="2" toLane="1" via=":J_3_0" tl="J" linkIndex="3" dir="l" state="o" />
+  <connection from="S_in" to="E_out" fromLane="0" toLane="0" via=":J_8_0" tl="J" linkIndex="8" dir="r" state="O" />
+  <connection from="S_in" to="N_out" fromLane="1" toLane="0" via=":J_9_0" tl="J" linkIndex="9" dir="s" state="O" />
+  <connection from="S_in" to="N_out" fromLane="2" toLane="1" via=":J_9_1" tl="J" linkIndex="10" dir="s" state="O" />
+  <connection from="S_in" to="W_out" fromLane="3" toLane="1" via=":J_11_0" tl="J" linkIndex="11" dir="l" state="o" />
+  <connection from="W_in" to="S_out" fromLane="0" toLane="0" via=":J_12_0" tl="J" linkIndex="12" dir="r" state="o" />
+  <connection from="W_in" to="E_out" fromLane="0" toLane="0" via=":J_13_0" tl="J" linkIndex="13" dir="s" state="o" />
+  <connection from="W_in" to="E_out" fromLane="1" toLane="1" via=":J_13_1" tl="J" linkIndex="14" dir="s" state="o" />
+  <connection from="W_in" to="N_out" fromLane="2" toLane="1" via=":J_15_0" tl="J" linkIndex="15" dir="l" state="o" />
+  <connection from=":J_0" to="W_out" fromLane="0" toLane="0" dir="r" state="M" />
+  <connection from=":J_1" to="S_out" fromLane="0" toLane="0" dir="s" state="M" />
+  <connection from=":J_1" to="S_out" fromLane="1" toLane="1" dir="s" state="M" />
+  <connection from=":J_3" to="E_out" fromLane="0" toLane="1" via=":J_16_0" dir="l" state="m" />
+  <connection from=":J_16" to="E_out" fromLane="0" toLane="1" dir="l" state="M" />
+  <connection from=":J_4" to="N_out" fromLane="0" toLane="0" dir="r" state="M" />
+  <connection from=":J_5" to="W_out" fromLane="0" toLane="0" dir="s" state="M" />
+  <connection from=":J_5" to="W_out" fromLane="1" toLane="1" dir="s" state="M" />
+  <connection from=":J_7" to="S_out" fromLane="0" toLane="1" via=":J_17_0" dir="l" state="m" />
+  <connection from=":J_17" to="S_out" fromLane="0" toLane="1" dir="l" state="M" />
+  <connection from=":J_8" to="E_out" fromLane="0" toLane="0" dir="r" state="M" />
+  <connection from=":J_9" to="N_out" fromLane="0" toLane="0" dir="s" state="M" />
+  <connection from=":J_9" to="N_out" fromLane="1" toLane="1" dir="s" state="M" />
+  <connection from=":J_11" to="W_out" fromLane="0" toLane="1" via=":J_18_0" dir="l" state="m" />
+  <connection from=":J_18" to="W_out" fromLane="0" toLane="1" dir="l" state="M" />
+  <connection from=":J_12" to="S_out" fromLane="0" toLane="0" dir="r" state="M" />
+  <connection from=":J_13" to="E_out" fromLane="0" toLane="0" dir="s" state="M" />
+  <connection from=":J_13" to="E_out" fromLane="1" toLane="1" dir="s" state="M" />
+  <connection from=":J_15" to="N_out" fromLane="0" toLane="1" via=":J_19_0" dir="l" state="m" />
+  <connection from=":J_19" to="N_out" fromLane="0" toLane="1" dir="l" state="M" />
+</net>
