@@ -1,0 +1,3518 @@
+{
+  "test_seeds": [
+    8101,
+    8102,
+    8103,
+    8104,
+    8105
+  ],
+  "sha256_verified": true,
+  "main_test": {
+    "am": {
+      "fixed": {
+        "n_runs": 5,
+        "veh_delay_s": [
+          111.7,
+          17.36
+        ],
+        "ped_mean_s": [
+          72.98,
+          2.27
+        ],
+        "ped_p95_s": [
+          149.42,
+          1.68
+        ],
+        "att_s": [
+          242.99,
+          17.4
+        ],
+        "throughput": [
+          3156.8,
+          18.04
+        ],
+        "spd_mean": [
+          19.29,
+          1.21
+        ],
+        "spd_arms": {
+          "N": 25.53,
+          "E": 16.08,
+          "S": 21.65,
+          "W": 13.9
+        },
+        "delay_arms": {
+          "N": 90.6,
+          "E": 175.0,
+          "S": 88.3,
+          "W": 70.3
+        },
+        "qtail_p95_arms": {
+          "N": 99.0,
+          "E": 186.6,
+          "S": 62.5,
+          "W": 42.7
+        },
+        "diff_vs_fixed_veh": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "diff_vs_act_veh": {
+          "mean": 18.06,
+          "ci95_paired": 13.7,
+          "lo_paired": 4.36,
+          "hi_paired": 31.75,
+          "seed_lo": 4.36,
+          "seed_hi": 31.75
+        },
+        "diff_vs_act_ped": {
+          "mean": -31.22,
+          "ci95_paired": 11.31,
+          "lo_paired": -42.53,
+          "hi_paired": -19.91,
+          "seed_lo": -42.53,
+          "seed_hi": -19.91
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "actuated": {
+        "n_runs": 5,
+        "veh_delay_s": [
+          93.65,
+          16.5
+        ],
+        "ped_mean_s": [
+          104.2,
+          10.79
+        ],
+        "ped_p95_s": [
+          176.62,
+          7.97
+        ],
+        "att_s": [
+          224.93,
+          16.58
+        ],
+        "throughput": [
+          3179.8,
+          25.85
+        ],
+        "spd_mean": [
+          20.24,
+          1.43
+        ],
+        "spd_arms": {
+          "N": 26.22,
+          "E": 20.53,
+          "S": 21.64,
+          "W": 12.56
+        },
+        "delay_arms": {
+          "N": 84.1,
+          "E": 116.4,
+          "S": 88.0,
+          "W": 80.3
+        },
+        "qtail_p95_arms": {
+          "N": 97.2,
+          "E": 138.5,
+          "S": 66.0,
+          "W": 48.8
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -18.06,
+          "ci95_paired": 13.7,
+          "lo_paired": -31.75,
+          "hi_paired": -4.36,
+          "seed_lo": -31.75,
+          "seed_hi": -4.36
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 31.22,
+          "ci95_paired": 11.31,
+          "lo_paired": 19.91,
+          "hi_paired": 42.53,
+          "seed_lo": 19.91,
+          "seed_hi": 42.53
+        },
+        "diff_vs_act_veh": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "diff_vs_act_ped": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "dqn": {
+        "n_runs": 15,
+        "veh_delay_s": [
+          92.95,
+          2.72
+        ],
+        "ped_mean_s": [
+          80.56,
+          3.54
+        ],
+        "ped_p95_s": [
+          164.96,
+          1.78
+        ],
+        "att_s": [
+          224.23,
+          2.73
+        ],
+        "throughput": [
+          3188.33,
+          10.09
+        ],
+        "spd_mean": [
+          19.94,
+          0.27
+        ],
+        "spd_arms": {
+          "N": 25.16,
+          "E": 23.52,
+          "S": 18.06,
+          "W": 13.01
+        },
+        "delay_arms": {
+          "N": 91.5,
+          "E": 88.5,
+          "S": 119.8,
+          "W": 77.4
+        },
+        "qtail_p95_arms": {
+          "N": 101.9,
+          "E": 112.4,
+          "S": 80.0,
+          "W": 44.4
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -18.76,
+          "ci95_paired": 5.89,
+          "lo_paired": -24.65,
+          "hi_paired": -12.86,
+          "seed_lo": -25.88,
+          "seed_hi": -11.63
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 7.58,
+          "ci95_paired": 3.7,
+          "lo_paired": 3.88,
+          "hi_paired": 11.27,
+          "seed_lo": -7.16,
+          "seed_hi": 22.31
+        },
+        "diff_vs_act_veh": {
+          "mean": -0.7,
+          "ci95_paired": 5.54,
+          "lo_paired": -6.24,
+          "hi_paired": 4.84,
+          "seed_lo": -7.82,
+          "seed_hi": 6.42
+        },
+        "diff_vs_act_ped": {
+          "mean": -23.64,
+          "ci95_paired": 4.27,
+          "lo_paired": -27.91,
+          "hi_paired": -19.38,
+          "seed_lo": -38.38,
+          "seed_hi": -8.91
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "double": {
+        "n_runs": 15,
+        "veh_delay_s": [
+          93.16,
+          3.62
+        ],
+        "ped_mean_s": [
+          87.64,
+          7.74
+        ],
+        "ped_p95_s": [
+          168.96,
+          3.15
+        ],
+        "att_s": [
+          224.45,
+          3.66
+        ],
+        "throughput": [
+          3187.53,
+          7.79
+        ],
+        "spd_mean": [
+          19.95,
+          0.35
+        ],
+        "spd_arms": {
+          "N": 24.99,
+          "E": 22.87,
+          "S": 19.05,
+          "W": 12.89
+        },
+        "delay_arms": {
+          "N": 91.9,
+          "E": 94.1,
+          "S": 109.3,
+          "W": 78.2
+        },
+        "qtail_p95_arms": {
+          "N": 103.9,
+          "E": 119.2,
+          "S": 76.2,
+          "W": 46.6
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -18.54,
+          "ci95_paired": 5.13,
+          "lo_paired": -23.67,
+          "hi_paired": -13.42,
+          "seed_lo": -26.57,
+          "seed_hi": -10.51
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 14.66,
+          "ci95_paired": 7.8,
+          "lo_paired": 6.86,
+          "hi_paired": 22.46,
+          "seed_lo": -24.42,
+          "seed_hi": 53.74
+        },
+        "diff_vs_act_veh": {
+          "mean": -0.48,
+          "ci95_paired": 5.12,
+          "lo_paired": -5.6,
+          "hi_paired": 4.63,
+          "seed_lo": -8.51,
+          "seed_hi": 7.55
+        },
+        "diff_vs_act_ped": {
+          "mean": -16.56,
+          "ci95_paired": 8.44,
+          "lo_paired": -25.0,
+          "hi_paired": -8.12,
+          "seed_lo": -55.64,
+          "seed_hi": 22.52
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "dueling": {
+        "n_runs": 15,
+        "veh_delay_s": [
+          92.3,
+          2.4
+        ],
+        "ped_mean_s": [
+          81.82,
+          2.21
+        ],
+        "ped_p95_s": [
+          165.3,
+          2.17
+        ],
+        "att_s": [
+          223.59,
+          2.43
+        ],
+        "throughput": [
+          3183.4,
+          8.11
+        ],
+        "spd_mean": [
+          19.95,
+          0.25
+        ],
+        "spd_arms": {
+          "N": 27.11,
+          "E": 21.66,
+          "S": 17.99,
+          "W": 13.03
+        },
+        "delay_arms": {
+          "N": 78.9,
+          "E": 102.5,
+          "S": 119.4,
+          "W": 77.6
+        },
+        "qtail_p95_arms": {
+          "N": 91.0,
+          "E": 128.5,
+          "S": 80.4,
+          "W": 44.8
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -19.4,
+          "ci95_paired": 6.22,
+          "lo_paired": -25.62,
+          "hi_paired": -13.18,
+          "seed_lo": -25.8,
+          "seed_hi": -13.0
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 8.83,
+          "ci95_paired": 2.3,
+          "lo_paired": 6.54,
+          "hi_paired": 11.13,
+          "seed_lo": 4.03,
+          "seed_hi": 13.63
+        },
+        "diff_vs_act_veh": {
+          "mean": -1.34,
+          "ci95_paired": 6.13,
+          "lo_paired": -7.47,
+          "hi_paired": 4.78,
+          "seed_lo": -7.74,
+          "seed_hi": 5.06
+        },
+        "diff_vs_act_ped": {
+          "mean": -22.38,
+          "ci95_paired": 4.45,
+          "lo_paired": -26.83,
+          "hi_paired": -17.93,
+          "seed_lo": -27.18,
+          "seed_hi": -17.58
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "field_d3qn": {
+        "n_runs": 15,
+        "veh_delay_s": [
+          99.13,
+          15.91
+        ],
+        "ped_mean_s": [
+          89.84,
+          6.2
+        ],
+        "ped_p95_s": [
+          184.7,
+          27.2
+        ],
+        "att_s": [
+          230.42,
+          15.89
+        ],
+        "throughput": [
+          3173.67,
+          41.86
+        ],
+        "spd_mean": [
+          19.56,
+          1.08
+        ],
+        "spd_arms": {
+          "N": 25.61,
+          "E": 22.7,
+          "S": 17.36,
+          "W": 12.58
+        },
+        "delay_arms": {
+          "N": 89.7,
+          "E": 103.9,
+          "S": 130.5,
+          "W": 80.8
+        },
+        "qtail_p95_arms": {
+          "N": 107.1,
+          "E": 129.4,
+          "S": 90.9,
+          "W": 48.4
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -12.57,
+          "ci95_paired": 15.79,
+          "lo_paired": -28.35,
+          "hi_paired": 3.22,
+          "seed_lo": -37.37,
+          "seed_hi": 12.23
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 16.86,
+          "ci95_paired": 6.46,
+          "lo_paired": 10.4,
+          "hi_paired": 23.31,
+          "seed_lo": -5.19,
+          "seed_hi": 38.9
+        },
+        "diff_vs_act_veh": {
+          "mean": 5.49,
+          "ci95_paired": 18.02,
+          "lo_paired": -12.53,
+          "hi_paired": 23.51,
+          "seed_lo": -19.31,
+          "seed_hi": 30.29
+        },
+        "diff_vs_act_ped": {
+          "mean": -14.36,
+          "ci95_paired": 6.56,
+          "lo_paired": -20.92,
+          "hi_paired": -7.81,
+          "seed_lo": -36.41,
+          "seed_hi": 7.69
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      }
+    },
+    "night": {
+      "fixed": {
+        "n_runs": 5,
+        "veh_delay_s": [
+          72.72,
+          3.28
+        ],
+        "ped_mean_s": [
+          66.17,
+          8.24
+        ],
+        "ped_p95_s": [
+          130.91,
+          4.87
+        ],
+        "att_s": [
+          204.83,
+          3.41
+        ],
+        "throughput": [
+          2236.6,
+          11.8
+        ],
+        "spd_mean": [
+          24.28,
+          0.5
+        ],
+        "spd_arms": {
+          "N": 28.86,
+          "E": 24.23,
+          "S": 26.46,
+          "W": 17.55
+        },
+        "delay_arms": {
+          "N": 68.9,
+          "E": 83.8,
+          "S": 62.6,
+          "W": 52.1
+        },
+        "qtail_p95_arms": {
+          "N": 58.5,
+          "E": 95.0,
+          "S": 31.5,
+          "W": 11.6
+        },
+        "diff_vs_fixed_veh": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "diff_vs_act_veh": {
+          "mean": 3.57,
+          "ci95_paired": 3.42,
+          "lo_paired": 0.14,
+          "hi_paired": 6.99,
+          "seed_lo": 0.14,
+          "seed_hi": 6.99
+        },
+        "diff_vs_act_ped": {
+          "mean": -7.93,
+          "ci95_paired": 9.18,
+          "lo_paired": -17.1,
+          "hi_paired": 1.25,
+          "seed_lo": -17.1,
+          "seed_hi": 1.25
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "actuated": {
+        "n_runs": 5,
+        "veh_delay_s": [
+          69.15,
+          1.23
+        ],
+        "ped_mean_s": [
+          74.09,
+          8.36
+        ],
+        "ped_p95_s": [
+          147.66,
+          11.32
+        ],
+        "att_s": [
+          201.26,
+          1.44
+        ],
+        "throughput": [
+          2213.2,
+          21.95
+        ],
+        "spd_mean": [
+          24.1,
+          0.26
+        ],
+        "spd_arms": {
+          "N": 28.83,
+          "E": 26.06,
+          "S": 25.14,
+          "W": 16.4
+        },
+        "delay_arms": {
+          "N": 69.3,
+          "E": 71.3,
+          "S": 68.5,
+          "W": 57.3
+        },
+        "qtail_p95_arms": {
+          "N": 59.6,
+          "E": 88.5,
+          "S": 35.5,
+          "W": 11.6
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -3.57,
+          "ci95_paired": 3.42,
+          "lo_paired": -6.99,
+          "hi_paired": -0.14,
+          "seed_lo": -6.99,
+          "seed_hi": -0.14
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 7.93,
+          "ci95_paired": 9.18,
+          "lo_paired": -1.25,
+          "hi_paired": 17.1,
+          "seed_lo": -1.25,
+          "seed_hi": 17.1
+        },
+        "diff_vs_act_veh": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "diff_vs_act_ped": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "dqn": {
+        "n_runs": 15,
+        "veh_delay_s": [
+          68.05,
+          0.68
+        ],
+        "ped_mean_s": [
+          71.73,
+          5.31
+        ],
+        "ped_p95_s": [
+          132.4,
+          4.41
+        ],
+        "att_s": [
+          200.16,
+          0.72
+        ],
+        "throughput": [
+          2227.73,
+          8.47
+        ],
+        "spd_mean": [
+          24.38,
+          0.18
+        ],
+        "spd_arms": {
+          "N": 28.78,
+          "E": 26.39,
+          "S": 25.85,
+          "W": 16.5
+        },
+        "delay_arms": {
+          "N": 69.5,
+          "E": 69.4,
+          "S": 66.2,
+          "W": 55.9
+        },
+        "qtail_p95_arms": {
+          "N": 57.6,
+          "E": 84.2,
+          "S": 34.2,
+          "W": 11.8
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -4.67,
+          "ci95_paired": 1.54,
+          "lo_paired": -6.21,
+          "hi_paired": -3.13,
+          "seed_lo": -5.98,
+          "seed_hi": -3.36
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 5.57,
+          "ci95_paired": 5.44,
+          "lo_paired": 0.13,
+          "hi_paired": 11.0,
+          "seed_lo": -8.48,
+          "seed_hi": 19.62
+        },
+        "diff_vs_act_veh": {
+          "mean": -1.11,
+          "ci95_paired": 1.09,
+          "lo_paired": -2.19,
+          "hi_paired": -0.02,
+          "seed_lo": -2.41,
+          "seed_hi": 0.2
+        },
+        "diff_vs_act_ped": {
+          "mean": -2.36,
+          "ci95_paired": 5.58,
+          "lo_paired": -7.94,
+          "hi_paired": 3.22,
+          "seed_lo": -16.41,
+          "seed_hi": 11.69
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "double": {
+        "n_runs": 15,
+        "veh_delay_s": [
+          70.42,
+          2.54
+        ],
+        "ped_mean_s": [
+          66.4,
+          4.5
+        ],
+        "ped_p95_s": [
+          129.74,
+          5.19
+        ],
+        "att_s": [
+          202.54,
+          2.53
+        ],
+        "throughput": [
+          2228.07,
+          7.95
+        ],
+        "spd_mean": [
+          24.2,
+          0.27
+        ],
+        "spd_arms": {
+          "N": 28.94,
+          "E": 25.38,
+          "S": 25.88,
+          "W": 16.58
+        },
+        "delay_arms": {
+          "N": 68.6,
+          "E": 76.5,
+          "S": 65.8,
+          "W": 55.7
+        },
+        "qtail_p95_arms": {
+          "N": 56.8,
+          "E": 91.2,
+          "S": 33.7,
+          "W": 11.7
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -2.29,
+          "ci95_paired": 2.72,
+          "lo_paired": -5.02,
+          "hi_paired": 0.43,
+          "seed_lo": -13.03,
+          "seed_hi": 8.44
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 0.23,
+          "ci95_paired": 6.17,
+          "lo_paired": -5.94,
+          "hi_paired": 6.4,
+          "seed_lo": -9.91,
+          "seed_hi": 10.38
+        },
+        "diff_vs_act_veh": {
+          "mean": 1.27,
+          "ci95_paired": 2.69,
+          "lo_paired": -1.42,
+          "hi_paired": 3.96,
+          "seed_lo": -9.46,
+          "seed_hi": 12.01
+        },
+        "diff_vs_act_ped": {
+          "mean": -7.69,
+          "ci95_paired": 5.9,
+          "lo_paired": -13.59,
+          "hi_paired": -1.8,
+          "seed_lo": -17.84,
+          "seed_hi": 2.45
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "dueling": {
+        "n_runs": 15,
+        "veh_delay_s": [
+          68.36,
+          0.7
+        ],
+        "ped_mean_s": [
+          71.31,
+          5.41
+        ],
+        "ped_p95_s": [
+          139.42,
+          5.57
+        ],
+        "att_s": [
+          200.47,
+          0.75
+        ],
+        "throughput": [
+          2226.33,
+          8.07
+        ],
+        "spd_mean": [
+          24.25,
+          0.15
+        ],
+        "spd_arms": {
+          "N": 29.04,
+          "E": 26.18,
+          "S": 25.65,
+          "W": 16.12
+        },
+        "delay_arms": {
+          "N": 68.1,
+          "E": 71.0,
+          "S": 66.8,
+          "W": 58.1
+        },
+        "qtail_p95_arms": {
+          "N": 57.3,
+          "E": 85.8,
+          "S": 34.3,
+          "W": 12.0
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -4.36,
+          "ci95_paired": 1.52,
+          "lo_paired": -5.88,
+          "hi_paired": -2.85,
+          "seed_lo": -6.84,
+          "seed_hi": -1.89
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 5.14,
+          "ci95_paired": 5.48,
+          "lo_paired": -0.33,
+          "hi_paired": 10.62,
+          "seed_lo": 2.87,
+          "seed_hi": 7.41
+        },
+        "diff_vs_act_veh": {
+          "mean": -0.8,
+          "ci95_paired": 0.97,
+          "lo_paired": -1.77,
+          "hi_paired": 0.18,
+          "seed_lo": -3.27,
+          "seed_hi": 1.68
+        },
+        "diff_vs_act_ped": {
+          "mean": -2.78,
+          "ci95_paired": 4.71,
+          "lo_paired": -7.49,
+          "hi_paired": 1.92,
+          "seed_lo": -5.05,
+          "seed_hi": -0.51
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "field_d3qn": {
+        "n_runs": 15,
+        "veh_delay_s": [
+          68.34,
+          0.49
+        ],
+        "ped_mean_s": [
+          69.85,
+          6.8
+        ],
+        "ped_p95_s": [
+          137.09,
+          4.42
+        ],
+        "att_s": [
+          200.45,
+          0.58
+        ],
+        "throughput": [
+          2226.13,
+          9.92
+        ],
+        "spd_mean": [
+          24.23,
+          0.11
+        ],
+        "spd_arms": {
+          "N": 28.57,
+          "E": 26.59,
+          "S": 25.65,
+          "W": 16.13
+        },
+        "delay_arms": {
+          "N": 70.5,
+          "E": 68.8,
+          "S": 66.4,
+          "W": 58.0
+        },
+        "qtail_p95_arms": {
+          "N": 58.4,
+          "E": 83.4,
+          "S": 33.7,
+          "W": 12.1
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -4.38,
+          "ci95_paired": 1.09,
+          "lo_paired": -5.47,
+          "hi_paired": -3.29,
+          "seed_lo": -5.12,
+          "seed_hi": -3.64
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 3.69,
+          "ci95_paired": 7.54,
+          "lo_paired": -3.85,
+          "hi_paired": 11.23,
+          "seed_lo": -2.34,
+          "seed_hi": 9.71
+        },
+        "diff_vs_act_veh": {
+          "mean": -0.81,
+          "ci95_paired": 0.75,
+          "lo_paired": -1.56,
+          "hi_paired": -0.07,
+          "seed_lo": -1.55,
+          "seed_hi": -0.08
+        },
+        "diff_vs_act_ped": {
+          "mean": -4.24,
+          "ci95_paired": 5.08,
+          "lo_paired": -9.32,
+          "hi_paired": 0.84,
+          "seed_lo": -10.27,
+          "seed_hi": 1.79
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      }
+    },
+    "pm": {
+      "fixed": {
+        "n_runs": 5,
+        "veh_delay_s": [
+          159.61,
+          26.79
+        ],
+        "ped_mean_s": [
+          75.35,
+          3.16
+        ],
+        "ped_p95_s": [
+          150.83,
+          3.1
+        ],
+        "att_s": [
+          289.88,
+          27.07
+        ],
+        "throughput": [
+          3013.6,
+          28.45
+        ],
+        "spd_mean": [
+          16.85,
+          1.24
+        ],
+        "spd_arms": {
+          "N": 25.27,
+          "E": 16.25,
+          "S": 10.5,
+          "W": 15.38
+        },
+        "delay_arms": {
+          "N": 93.0,
+          "E": 188.9,
+          "S": 263.2,
+          "W": 61.6
+        },
+        "qtail_p95_arms": {
+          "N": 68.7,
+          "E": 150.5,
+          "S": 255.1,
+          "W": 46.5
+        },
+        "diff_vs_fixed_veh": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "diff_vs_act_veh": {
+          "mean": 71.32,
+          "ci95_paired": 21.17,
+          "lo_paired": 50.15,
+          "hi_paired": 92.5,
+          "seed_lo": 50.15,
+          "seed_hi": 92.5
+        },
+        "diff_vs_act_ped": {
+          "mean": -9.79,
+          "ci95_paired": 4.45,
+          "lo_paired": -14.25,
+          "hi_paired": -5.34,
+          "seed_lo": -14.25,
+          "seed_hi": -5.34
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "actuated": {
+        "n_runs": 5,
+        "veh_delay_s": [
+          88.29,
+          10.26
+        ],
+        "ped_mean_s": [
+          85.14,
+          3.29
+        ],
+        "ped_p95_s": [
+          168.01,
+          1.94
+        ],
+        "att_s": [
+          218.56,
+          10.21
+        ],
+        "throughput": [
+          3126.4,
+          8.54
+        ],
+        "spd_mean": [
+          20.72,
+          1.17
+        ],
+        "spd_arms": {
+          "N": 27.06,
+          "E": 22.45,
+          "S": 19.97,
+          "W": 13.39
+        },
+        "delay_arms": {
+          "N": 78.3,
+          "E": 95.0,
+          "S": 101.9,
+          "W": 73.7
+        },
+        "qtail_p95_arms": {
+          "N": 64.1,
+          "E": 94.0,
+          "S": 125.5,
+          "W": 54.4
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -71.32,
+          "ci95_paired": 21.17,
+          "lo_paired": -92.5,
+          "hi_paired": -50.15,
+          "seed_lo": -92.5,
+          "seed_hi": -50.15
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 9.79,
+          "ci95_paired": 4.45,
+          "lo_paired": 5.34,
+          "hi_paired": 14.25,
+          "seed_lo": 5.34,
+          "seed_hi": 14.25
+        },
+        "diff_vs_act_veh": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "diff_vs_act_ped": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "dqn": {
+        "n_runs": 15,
+        "veh_delay_s": [
+          86.99,
+          5.18
+        ],
+        "ped_mean_s": [
+          74.49,
+          1.58
+        ],
+        "ped_p95_s": [
+          148.57,
+          2.72
+        ],
+        "att_s": [
+          217.25,
+          5.26
+        ],
+        "throughput": [
+          3120.8,
+          5.59
+        ],
+        "spd_mean": [
+          21.03,
+          0.58
+        ],
+        "spd_arms": {
+          "N": 27.68,
+          "E": 22.23,
+          "S": 20.15,
+          "W": 14.05
+        },
+        "delay_arms": {
+          "N": 75.3,
+          "E": 98.4,
+          "S": 100.0,
+          "W": 70.3
+        },
+        "qtail_p95_arms": {
+          "N": 60.4,
+          "E": 92.4,
+          "S": 119.0,
+          "W": 50.6
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -72.63,
+          "ci95_paired": 8.33,
+          "lo_paired": -80.96,
+          "hi_paired": -64.29,
+          "seed_lo": -84.84,
+          "seed_hi": -60.42
+        },
+        "diff_vs_fixed_ped": {
+          "mean": -0.86,
+          "ci95_paired": 1.41,
+          "lo_paired": -2.27,
+          "hi_paired": 0.55,
+          "seed_lo": -5.47,
+          "seed_hi": 3.76
+        },
+        "diff_vs_act_veh": {
+          "mean": -1.3,
+          "ci95_paired": 5.09,
+          "lo_paired": -6.4,
+          "hi_paired": 3.79,
+          "seed_lo": -13.52,
+          "seed_hi": 10.91
+        },
+        "diff_vs_act_ped": {
+          "mean": -10.65,
+          "ci95_paired": 2.29,
+          "lo_paired": -12.94,
+          "hi_paired": -8.36,
+          "seed_lo": -15.27,
+          "seed_hi": -6.04
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "double": {
+        "n_runs": 15,
+        "veh_delay_s": [
+          89.98,
+          4.22
+        ],
+        "ped_mean_s": [
+          72.87,
+          0.71
+        ],
+        "ped_p95_s": [
+          146.63,
+          2.54
+        ],
+        "att_s": [
+          220.25,
+          4.28
+        ],
+        "throughput": [
+          3119,
+          6.12
+        ],
+        "spd_mean": [
+          20.7,
+          0.46
+        ],
+        "spd_arms": {
+          "N": 27.67,
+          "E": 22.04,
+          "S": 19.15,
+          "W": 13.94
+        },
+        "delay_arms": {
+          "N": 75.4,
+          "E": 100.8,
+          "S": 107.8,
+          "W": 70.7
+        },
+        "qtail_p95_arms": {
+          "N": 59.4,
+          "E": 94.7,
+          "S": 124.9,
+          "W": 51.0
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -69.63,
+          "ci95_paired": 8.83,
+          "lo_paired": -78.46,
+          "hi_paired": -60.8,
+          "seed_lo": -79.86,
+          "seed_hi": -59.4
+        },
+        "diff_vs_fixed_ped": {
+          "mean": -2.48,
+          "ci95_paired": 1.1,
+          "lo_paired": -3.57,
+          "hi_paired": -1.38,
+          "seed_lo": -4.27,
+          "seed_hi": -0.68
+        },
+        "diff_vs_act_veh": {
+          "mean": 1.69,
+          "ci95_paired": 4.3,
+          "lo_paired": -2.61,
+          "hi_paired": 5.99,
+          "seed_lo": -8.54,
+          "seed_hi": 11.92
+        },
+        "diff_vs_act_ped": {
+          "mean": -12.27,
+          "ci95_paired": 1.67,
+          "lo_paired": -13.95,
+          "hi_paired": -10.6,
+          "seed_lo": -14.06,
+          "seed_hi": -10.48
+        },
+        "dc_beats_fixed": true,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "dueling": {
+        "n_runs": 15,
+        "veh_delay_s": [
+          100.59,
+          23.13
+        ],
+        "ped_mean_s": [
+          74.77,
+          3.82
+        ],
+        "ped_p95_s": [
+          159.74,
+          26.36
+        ],
+        "att_s": [
+          230.86,
+          23.11
+        ],
+        "throughput": [
+          3105.47,
+          28.66
+        ],
+        "spd_mean": [
+          20.29,
+          1.38
+        ],
+        "spd_arms": {
+          "N": 27.3,
+          "E": 22.28,
+          "S": 17.94,
+          "W": 13.64
+        },
+        "delay_arms": {
+          "N": 78.7,
+          "E": 105.4,
+          "S": 133.9,
+          "W": 74.7
+        },
+        "qtail_p95_arms": {
+          "N": 65.3,
+          "E": 102.2,
+          "S": 149.4,
+          "W": 56.3
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -59.02,
+          "ci95_paired": 22.09,
+          "lo_paired": -81.12,
+          "hi_paired": -36.93,
+          "seed_lo": -126.13,
+          "seed_hi": 8.09
+        },
+        "diff_vs_fixed_ped": {
+          "mean": -0.58,
+          "ci95_paired": 4.48,
+          "lo_paired": -5.06,
+          "hi_paired": 3.9,
+          "seed_lo": -3.32,
+          "seed_hi": 2.16
+        },
+        "diff_vs_act_veh": {
+          "mean": 12.3,
+          "ci95_paired": 21.21,
+          "lo_paired": -8.92,
+          "hi_paired": 33.51,
+          "seed_lo": -54.81,
+          "seed_hi": 79.41
+        },
+        "diff_vs_act_ped": {
+          "mean": -10.37,
+          "ci95_paired": 3.97,
+          "lo_paired": -14.35,
+          "hi_paired": -6.4,
+          "seed_lo": -13.11,
+          "seed_hi": -7.63
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "field_d3qn": {
+        "n_runs": 15,
+        "veh_delay_s": [
+          85.15,
+          3.34
+        ],
+        "ped_mean_s": [
+          79.87,
+          1.25
+        ],
+        "ped_p95_s": [
+          156.69,
+          1.48
+        ],
+        "att_s": [
+          215.42,
+          3.32
+        ],
+        "throughput": [
+          3122.2,
+          6.63
+        ],
+        "spd_mean": [
+          21.09,
+          0.45
+        ],
+        "spd_arms": {
+          "N": 26.49,
+          "E": 22.16,
+          "S": 22.24,
+          "W": 13.46
+        },
+        "delay_arms": {
+          "N": 82.8,
+          "E": 99.6,
+          "S": 84.1,
+          "W": 73.9
+        },
+        "qtail_p95_arms": {
+          "N": 64.1,
+          "E": 96.9,
+          "S": 108.6,
+          "W": 52.4
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -74.46,
+          "ci95_paired": 9.08,
+          "lo_paired": -83.54,
+          "hi_paired": -65.38,
+          "seed_lo": -79.92,
+          "seed_hi": -69.01
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 4.52,
+          "ci95_paired": 1.5,
+          "lo_paired": 3.02,
+          "hi_paired": 6.02,
+          "seed_lo": 0.91,
+          "seed_hi": 8.12
+        },
+        "diff_vs_act_veh": {
+          "mean": -3.14,
+          "ci95_paired": 2.19,
+          "lo_paired": -5.33,
+          "hi_paired": -0.95,
+          "seed_lo": -8.6,
+          "seed_hi": 2.32
+        },
+        "diff_vs_act_ped": {
+          "mean": -5.28,
+          "ci95_paired": 2.02,
+          "lo_paired": -7.3,
+          "hi_paired": -3.26,
+          "seed_lo": -8.88,
+          "seed_hi": -1.67
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": true,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      }
+    }
+  },
+  "robustness": {
+    "pm_dem_0.8x": {
+      "fixed": {
+        "n_runs": 3,
+        "veh_delay_s": [
+          72.04,
+          7.29
+        ],
+        "ped_mean_s": [
+          75.77,
+          3.61
+        ],
+        "ped_p95_s": [
+          150.33,
+          5.17
+        ],
+        "att_s": [
+          202.23,
+          7.3
+        ],
+        "throughput": [
+          2505,
+          38.81
+        ],
+        "spd_mean": [
+          23.26,
+          1.46
+        ],
+        "spd_arms": {
+          "N": 28.02,
+          "E": 25.32,
+          "S": 23.94,
+          "W": 15.76
+        },
+        "delay_arms": {
+          "N": 73.2,
+          "E": 77.5,
+          "S": 75.7,
+          "W": 59.6
+        },
+        "qtail_p95_arms": {
+          "N": 48.8,
+          "E": 64.2,
+          "S": 77.5,
+          "W": 36.9
+        },
+        "diff_vs_fixed_veh": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "diff_vs_act_veh": {
+          "mean": 2.08,
+          "ci95_paired": 6.21,
+          "lo_paired": -4.14,
+          "hi_paired": 8.29,
+          "seed_lo": -4.14,
+          "seed_hi": 8.29
+        },
+        "diff_vs_act_ped": {
+          "mean": -4.2,
+          "ci95_paired": 7.52,
+          "lo_paired": -11.72,
+          "hi_paired": 3.32,
+          "seed_lo": -11.72,
+          "seed_hi": 3.32
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "actuated": {
+        "n_runs": 3,
+        "veh_delay_s": [
+          69.97,
+          1.32
+        ],
+        "ped_mean_s": [
+          79.97,
+          6.4
+        ],
+        "ped_p95_s": [
+          157.68,
+          8.66
+        ],
+        "att_s": [
+          200.16,
+          2.06
+        ],
+        "throughput": [
+          2522,
+          48.87
+        ],
+        "spd_mean": [
+          23.54,
+          0.5
+        ],
+        "spd_arms": {
+          "N": 28.78,
+          "E": 26.7,
+          "S": 24.18,
+          "W": 14.5
+        },
+        "delay_arms": {
+          "N": 68.5,
+          "E": 69.1,
+          "S": 74.2,
+          "W": 66.7
+        },
+        "qtail_p95_arms": {
+          "N": 48.1,
+          "E": 59.2,
+          "S": 75.9,
+          "W": 40.6
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -2.08,
+          "ci95_paired": 6.21,
+          "lo_paired": -8.29,
+          "hi_paired": 4.14,
+          "seed_lo": -8.29,
+          "seed_hi": 4.14
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 4.2,
+          "ci95_paired": 7.52,
+          "lo_paired": -3.32,
+          "hi_paired": 11.72,
+          "seed_lo": -3.32,
+          "seed_hi": 11.72
+        },
+        "diff_vs_act_veh": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "diff_vs_act_ped": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "double": {
+        "n_runs": 9,
+        "veh_delay_s": [
+          73.46,
+          8.78
+        ],
+        "ped_mean_s": [
+          73.99,
+          4.47
+        ],
+        "ped_p95_s": [
+          158.35,
+          41.15
+        ],
+        "att_s": [
+          203.65,
+          8.74
+        ],
+        "throughput": [
+          2487.78,
+          45.2
+        ],
+        "spd_mean": [
+          23.29,
+          1.01
+        ],
+        "spd_arms": {
+          "N": 28.9,
+          "E": 26.62,
+          "S": 22.84,
+          "W": 14.81
+        },
+        "delay_arms": {
+          "N": 70.5,
+          "E": 70.8,
+          "S": 82.7,
+          "W": 66.8
+        },
+        "qtail_p95_arms": {
+          "N": 53.4,
+          "E": 60.8,
+          "S": 89.2,
+          "W": 41.1
+        },
+        "diff_vs_fixed_veh": {
+          "mean": 1.42,
+          "ci95_paired": 9.72,
+          "lo_paired": -8.3,
+          "hi_paired": 11.14,
+          "seed_lo": -16.81,
+          "seed_hi": 19.65
+        },
+        "diff_vs_fixed_ped": {
+          "mean": -1.78,
+          "ci95_paired": 4.98,
+          "lo_paired": -6.76,
+          "hi_paired": 3.2,
+          "seed_lo": -9.86,
+          "seed_hi": 6.29
+        },
+        "diff_vs_act_veh": {
+          "mean": 3.5,
+          "ci95_paired": 8.93,
+          "lo_paired": -5.44,
+          "hi_paired": 12.43,
+          "seed_lo": -14.73,
+          "seed_hi": 21.73
+        },
+        "diff_vs_act_ped": {
+          "mean": -5.98,
+          "ci95_paired": 5.33,
+          "lo_paired": -11.31,
+          "hi_paired": -0.65,
+          "seed_lo": -14.06,
+          "seed_hi": 2.09
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "field_d3qn": {
+        "n_runs": 9,
+        "veh_delay_s": [
+          70.67,
+          1.41
+        ],
+        "ped_mean_s": [
+          80.11,
+          2.14
+        ],
+        "ped_p95_s": [
+          156.91,
+          1.23
+        ],
+        "att_s": [
+          200.85,
+          1.33
+        ],
+        "throughput": [
+          2516.89,
+          14.03
+        ],
+        "spd_mean": [
+          23.37,
+          0.28
+        ],
+        "spd_arms": {
+          "N": 28.25,
+          "E": 25.86,
+          "S": 25.57,
+          "W": 13.79
+        },
+        "delay_arms": {
+          "N": 71.7,
+          "E": 74.1,
+          "S": 66.7,
+          "W": 71.5
+        },
+        "qtail_p95_arms": {
+          "N": 48.8,
+          "E": 62.0,
+          "S": 72.0,
+          "W": 42.1
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -1.38,
+          "ci95_paired": 0.94,
+          "lo_paired": -2.32,
+          "hi_paired": -0.44,
+          "seed_lo": -2.76,
+          "seed_hi": 0.01
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 4.34,
+          "ci95_paired": 2.43,
+          "lo_paired": 1.92,
+          "hi_paired": 6.77,
+          "seed_lo": 1.47,
+          "seed_hi": 7.21
+        },
+        "diff_vs_act_veh": {
+          "mean": 0.7,
+          "ci95_paired": 1.23,
+          "lo_paired": -0.53,
+          "hi_paired": 1.93,
+          "seed_lo": -0.69,
+          "seed_hi": 2.08
+        },
+        "diff_vs_act_ped": {
+          "mean": 0.14,
+          "ci95_paired": 1.2,
+          "lo_paired": -1.06,
+          "hi_paired": 1.34,
+          "seed_lo": -2.73,
+          "seed_hi": 3.01
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      }
+    },
+    "pm_dem_1.2x": {
+      "fixed": {
+        "n_runs": 3,
+        "veh_delay_s": [
+          513.9,
+          78.18
+        ],
+        "ped_mean_s": [
+          75.09,
+          5.05
+        ],
+        "ped_p95_s": [
+          150.68,
+          10.36
+        ],
+        "att_s": [
+          644.31,
+          78.07
+        ],
+        "throughput": [
+          3109,
+          94.7
+        ],
+        "spd_mean": [
+          8.84,
+          1.15
+        ],
+        "spd_arms": {
+          "N": 9.03,
+          "E": 6.22,
+          "S": 4.65,
+          "W": 15.46
+        },
+        "delay_arms": {
+          "N": 493.8,
+          "E": 633.8,
+          "S": 756.4,
+          "W": 61.9
+        },
+        "qtail_p95_arms": {
+          "N": 311.4,
+          "E": 472.6,
+          "S": 514.2,
+          "W": 54.4
+        },
+        "diff_vs_fixed_veh": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "diff_vs_act_veh": {
+          "mean": 185.99,
+          "ci95_paired": 77.97,
+          "lo_paired": 108.02,
+          "hi_paired": 263.96,
+          "seed_lo": 108.02,
+          "seed_hi": 263.96
+        },
+        "diff_vs_act_ped": {
+          "mean": -5.55,
+          "ci95_paired": 2.43,
+          "lo_paired": -7.98,
+          "hi_paired": -3.12,
+          "seed_lo": -7.98,
+          "seed_hi": -3.12
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "actuated": {
+        "n_runs": 3,
+        "veh_delay_s": [
+          327.91,
+          152.12
+        ],
+        "ped_mean_s": [
+          80.64,
+          6.64
+        ],
+        "ped_p95_s": [
+          170.35,
+          9.97
+        ],
+        "att_s": [
+          458.32,
+          152.18
+        ],
+        "throughput": [
+          3356.67,
+          213.2
+        ],
+        "spd_mean": [
+          11.15,
+          3.83
+        ],
+        "spd_arms": {
+          "N": 16.24,
+          "E": 8.85,
+          "S": 6.08,
+          "W": 13.43
+        },
+        "delay_arms": {
+          "N": 212.9,
+          "E": 427.3,
+          "S": 528.3,
+          "W": 75.0
+        },
+        "qtail_p95_arms": {
+          "N": 160.1,
+          "E": 373.3,
+          "S": 481.7,
+          "W": 65.0
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -185.99,
+          "ci95_paired": 77.97,
+          "lo_paired": -263.96,
+          "hi_paired": -108.02,
+          "seed_lo": -263.96,
+          "seed_hi": -108.02
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 5.55,
+          "ci95_paired": 2.43,
+          "lo_paired": 3.12,
+          "hi_paired": 7.98,
+          "seed_lo": 3.12,
+          "seed_hi": 7.98
+        },
+        "diff_vs_act_veh": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "diff_vs_act_ped": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "double": {
+        "n_runs": 9,
+        "veh_delay_s": [
+          323.32,
+          26.13
+        ],
+        "ped_mean_s": [
+          80.57,
+          1.55
+        ],
+        "ped_p95_s": [
+          160.13,
+          1.91
+        ],
+        "att_s": [
+          453.73,
+          26.11
+        ],
+        "throughput": [
+          3374.22,
+          41.24
+        ],
+        "spd_mean": [
+          10.26,
+          0.7
+        ],
+        "spd_arms": {
+          "N": 12.61,
+          "E": 8.65,
+          "S": 6.63,
+          "W": 13.15
+        },
+        "delay_arms": {
+          "N": 313.3,
+          "E": 395.7,
+          "S": 448.9,
+          "W": 77.6
+        },
+        "qtail_p95_arms": {
+          "N": 223.6,
+          "E": 339.3,
+          "S": 433.0,
+          "W": 63.3
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -190.58,
+          "ci95_paired": 6.21,
+          "lo_paired": -196.79,
+          "hi_paired": -184.37,
+          "seed_lo": -193.91,
+          "seed_hi": -187.25
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 5.48,
+          "ci95_paired": 1.15,
+          "lo_paired": 4.33,
+          "hi_paired": 6.63,
+          "seed_lo": 5.1,
+          "seed_hi": 5.85
+        },
+        "diff_vs_act_veh": {
+          "mean": -4.59,
+          "ci95_paired": 16.99,
+          "lo_paired": -21.58,
+          "hi_paired": 12.4,
+          "seed_lo": -7.92,
+          "seed_hi": -1.26
+        },
+        "diff_vs_act_ped": {
+          "mean": -0.07,
+          "ci95_paired": 1.61,
+          "lo_paired": -1.68,
+          "hi_paired": 1.54,
+          "seed_lo": -0.45,
+          "seed_hi": 0.3
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "field_d3qn": {
+        "n_runs": 9,
+        "veh_delay_s": [
+          483.64,
+          19.92
+        ],
+        "ped_mean_s": [
+          68.4,
+          1.54
+        ],
+        "ped_p95_s": [
+          137.22,
+          0.51
+        ],
+        "att_s": [
+          613.99,
+          19.82
+        ],
+        "throughput": [
+          3229.89,
+          17.08
+        ],
+        "spd_mean": [
+          13.8,
+          0.78
+        ],
+        "spd_arms": {
+          "N": 25.84,
+          "E": 10.38,
+          "S": 3.5,
+          "W": 15.46
+        },
+        "delay_arms": {
+          "N": 84.7,
+          "E": 334.8,
+          "S": 1243.6,
+          "W": 62.1
+        },
+        "qtail_p95_arms": {
+          "N": 83.8,
+          "E": 282.9,
+          "S": 573.6,
+          "W": 50.2
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -30.26,
+          "ci95_paired": 16.09,
+          "lo_paired": -46.34,
+          "hi_paired": -14.17,
+          "seed_lo": -66.93,
+          "seed_hi": 6.42
+        },
+        "diff_vs_fixed_ped": {
+          "mean": -6.69,
+          "ci95_paired": 1.88,
+          "lo_paired": -8.57,
+          "hi_paired": -4.82,
+          "seed_lo": -9.57,
+          "seed_hi": -3.81
+        },
+        "diff_vs_act_veh": {
+          "mean": 155.73,
+          "ci95_paired": 33.0,
+          "lo_paired": 122.74,
+          "hi_paired": 188.73,
+          "seed_lo": 119.06,
+          "seed_hi": 192.41
+        },
+        "diff_vs_act_ped": {
+          "mean": -12.24,
+          "ci95_paired": 2.34,
+          "lo_paired": -14.58,
+          "hi_paired": -9.9,
+          "seed_lo": -15.12,
+          "seed_hi": -9.36
+        },
+        "dc_beats_fixed": true,
+        "dc_beats_actuated": false,
+        "unfinished_v": 13.22,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      }
+    },
+    "pm_left_10pct": {
+      "fixed": {
+        "n_runs": 3,
+        "veh_delay_s": [
+          254.21,
+          87.75
+        ],
+        "ped_mean_s": [
+          75.68,
+          4.84
+        ],
+        "ped_p95_s": [
+          150.68,
+          8.73
+        ],
+        "att_s": [
+          384.63,
+          87.33
+        ],
+        "throughput": [
+          2893.33,
+          75.24
+        ],
+        "spd_mean": [
+          13.43,
+          3.66
+        ],
+        "spd_arms": {
+          "N": 19.59,
+          "E": 12.34,
+          "S": 6.77,
+          "W": 15.04
+        },
+        "delay_arms": {
+          "N": 147.6,
+          "E": 294.0,
+          "S": 448.9,
+          "W": 63.8
+        },
+        "qtail_p95_arms": {
+          "N": 94.5,
+          "E": 215.0,
+          "S": 376.8,
+          "W": 46.9
+        },
+        "diff_vs_fixed_veh": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "diff_vs_act_veh": {
+          "mean": 139.57,
+          "ci95_paired": 55.8,
+          "lo_paired": 83.77,
+          "hi_paired": 195.36,
+          "seed_lo": 83.77,
+          "seed_hi": 195.36
+        },
+        "diff_vs_act_ped": {
+          "mean": -8.54,
+          "ci95_paired": 7.86,
+          "lo_paired": -16.4,
+          "hi_paired": -0.68,
+          "seed_lo": -16.4,
+          "seed_hi": -0.68
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "actuated": {
+        "n_runs": 3,
+        "veh_delay_s": [
+          114.64,
+          32.31
+        ],
+        "ped_mean_s": [
+          84.22,
+          4.21
+        ],
+        "ped_p95_s": [
+          169.02,
+          6.62
+        ],
+        "att_s": [
+          245.07,
+          31.76
+        ],
+        "throughput": [
+          3084.67,
+          12.25
+        ],
+        "spd_mean": [
+          18.38,
+          2.55
+        ],
+        "spd_arms": {
+          "N": 26.22,
+          "E": 18.68,
+          "S": 15.38,
+          "W": 13.24
+        },
+        "delay_arms": {
+          "N": 84.3,
+          "E": 136.0,
+          "S": 151.4,
+          "W": 76.2
+        },
+        "qtail_p95_arms": {
+          "N": 66.3,
+          "E": 117.5,
+          "S": 160.1,
+          "W": 53.8
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -139.57,
+          "ci95_paired": 55.8,
+          "lo_paired": -195.36,
+          "hi_paired": -83.77,
+          "seed_lo": -195.36,
+          "seed_hi": -83.77
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 8.54,
+          "ci95_paired": 7.86,
+          "lo_paired": 0.68,
+          "hi_paired": 16.4,
+          "seed_lo": 0.68,
+          "seed_hi": 16.4
+        },
+        "diff_vs_act_veh": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "diff_vs_act_ped": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "double": {
+        "n_runs": 9,
+        "veh_delay_s": [
+          109.12,
+          14.25
+        ],
+        "ped_mean_s": [
+          75.85,
+          1.18
+        ],
+        "ped_p95_s": [
+          151.92,
+          2.61
+        ],
+        "att_s": [
+          239.55,
+          14.22
+        ],
+        "throughput": [
+          3089.78,
+          12.97
+        ],
+        "spd_mean": [
+          18.93,
+          1.24
+        ],
+        "spd_arms": {
+          "N": 26.32,
+          "E": 19.51,
+          "S": 16.22,
+          "W": 13.65
+        },
+        "delay_arms": {
+          "N": 84.6,
+          "E": 130.5,
+          "S": 138.8,
+          "W": 73.6
+        },
+        "qtail_p95_arms": {
+          "N": 63.8,
+          "E": 111.1,
+          "S": 149.2,
+          "W": 51.7
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -145.09,
+          "ci95_paired": 16.11,
+          "lo_paired": -161.2,
+          "hi_paired": -128.97,
+          "seed_lo": -176.59,
+          "seed_hi": -113.59
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 0.17,
+          "ci95_paired": 1.94,
+          "lo_paired": -1.77,
+          "hi_paired": 2.1,
+          "seed_lo": -3.02,
+          "seed_hi": 3.35
+        },
+        "diff_vs_act_veh": {
+          "mean": -5.52,
+          "ci95_paired": 10.13,
+          "lo_paired": -15.65,
+          "hi_paired": 4.61,
+          "seed_lo": -37.02,
+          "seed_hi": 25.98
+        },
+        "diff_vs_act_ped": {
+          "mean": -8.37,
+          "ci95_paired": 1.61,
+          "lo_paired": -9.98,
+          "hi_paired": -6.77,
+          "seed_lo": -11.56,
+          "seed_hi": -5.19
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "field_d3qn": {
+        "n_runs": 9,
+        "veh_delay_s": [
+          141.66,
+          65.18
+        ],
+        "ped_mean_s": [
+          82.81,
+          9.87
+        ],
+        "ped_p95_s": [
+          186.17,
+          73.11
+        ],
+        "att_s": [
+          272.09,
+          65.05
+        ],
+        "throughput": [
+          3029.11,
+          92.65
+        ],
+        "spd_mean": [
+          17.74,
+          2.88
+        ],
+        "spd_arms": {
+          "N": 24.28,
+          "E": 17.28,
+          "S": 16.7,
+          "W": 12.71
+        },
+        "delay_arms": {
+          "N": 107.5,
+          "E": 173.9,
+          "S": 185.0,
+          "W": 86.7
+        },
+        "qtail_p95_arms": {
+          "N": 85.2,
+          "E": 150.6,
+          "S": 193.6,
+          "W": 69.4
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -112.55,
+          "ci95_paired": 59.59,
+          "lo_paired": -172.14,
+          "hi_paired": -52.96,
+          "seed_lo": -201.04,
+          "seed_hi": -24.06
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 7.13,
+          "ci95_paired": 10.38,
+          "lo_paired": -3.24,
+          "hi_paired": 17.51,
+          "seed_lo": -16.42,
+          "seed_hi": 30.68
+        },
+        "diff_vs_act_veh": {
+          "mean": 27.02,
+          "ci95_paired": 61.82,
+          "lo_paired": -34.8,
+          "hi_paired": 88.84,
+          "seed_lo": -61.47,
+          "seed_hi": 115.51
+        },
+        "diff_vs_act_ped": {
+          "mean": -1.41,
+          "ci95_paired": 10.1,
+          "lo_paired": -11.5,
+          "hi_paired": 8.69,
+          "seed_lo": -24.96,
+          "seed_hi": 22.14
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      }
+    },
+    "pm_left_20pct": {
+      "fixed": {
+        "n_runs": 3,
+        "veh_delay_s": [
+          98.9,
+          33.93
+        ],
+        "ped_mean_s": [
+          75.49,
+          3.56
+        ],
+        "ped_p95_s": [
+          150.33,
+          7.59
+        ],
+        "att_s": [
+          228.79,
+          34.03
+        ],
+        "throughput": [
+          3111.33,
+          24.51
+        ],
+        "spd_mean": [
+          20.1,
+          3.55
+        ],
+        "spd_arms": {
+          "N": 27.07,
+          "E": 20.46,
+          "S": 17.54,
+          "W": 15.3
+        },
+        "delay_arms": {
+          "N": 79.2,
+          "E": 121.2,
+          "S": 124.7,
+          "W": 61.9
+        },
+        "qtail_p95_arms": {
+          "N": 60.7,
+          "E": 106.7,
+          "S": 135.8,
+          "W": 46.3
+        },
+        "diff_vs_fixed_veh": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "diff_vs_act_veh": {
+          "mean": 19.03,
+          "ci95_paired": 25.47,
+          "lo_paired": -6.44,
+          "hi_paired": 44.5,
+          "seed_lo": -6.44,
+          "seed_hi": 44.5
+        },
+        "diff_vs_act_ped": {
+          "mean": -7.87,
+          "ci95_paired": 7.14,
+          "lo_paired": -15.01,
+          "hi_paired": -0.73,
+          "seed_lo": -15.01,
+          "seed_hi": -0.73
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "actuated": {
+        "n_runs": 3,
+        "veh_delay_s": [
+          79.87,
+          9.02
+        ],
+        "ped_mean_s": [
+          83.36,
+          9.15
+        ],
+        "ped_p95_s": [
+          165.0,
+          7.45
+        ],
+        "att_s": [
+          209.76,
+          9.54
+        ],
+        "throughput": [
+          3137,
+          12.42
+        ],
+        "spd_mean": [
+          21.79,
+          1.53
+        ],
+        "spd_arms": {
+          "N": 27.26,
+          "E": 23.75,
+          "S": 22.34,
+          "W": 13.8
+        },
+        "delay_arms": {
+          "N": 76.5,
+          "E": 87.3,
+          "S": 83.1,
+          "W": 71.3
+        },
+        "qtail_p95_arms": {
+          "N": 63.8,
+          "E": 85.0,
+          "S": 103.3,
+          "W": 53.1
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -19.03,
+          "ci95_paired": 25.47,
+          "lo_paired": -44.5,
+          "hi_paired": 6.44,
+          "seed_lo": -44.5,
+          "seed_hi": 6.44
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 7.87,
+          "ci95_paired": 7.14,
+          "lo_paired": 0.73,
+          "hi_paired": 15.01,
+          "seed_lo": 0.73,
+          "seed_hi": 15.01
+        },
+        "diff_vs_act_veh": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "diff_vs_act_ped": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "double": {
+        "n_runs": 9,
+        "veh_delay_s": [
+          84.41,
+          12.7
+        ],
+        "ped_mean_s": [
+          75.88,
+          6.81
+        ],
+        "ped_p95_s": [
+          161.34,
+          41.74
+        ],
+        "att_s": [
+          214.3,
+          12.53
+        ],
+        "throughput": [
+          3103,
+          64.74
+        ],
+        "spd_mean": [
+          21.69,
+          1.18
+        ],
+        "spd_arms": {
+          "N": 27.94,
+          "E": 24.24,
+          "S": 20.53,
+          "W": 14.07
+        },
+        "delay_arms": {
+          "N": 75.8,
+          "E": 87.0,
+          "S": 98.4,
+          "W": 72.1
+        },
+        "qtail_p95_arms": {
+          "N": 66.3,
+          "E": 92.2,
+          "S": 130.1,
+          "W": 56.9
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -14.49,
+          "ci95_paired": 14.27,
+          "lo_paired": -28.76,
+          "hi_paired": -0.22,
+          "seed_lo": -37.45,
+          "seed_hi": 8.47
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 0.39,
+          "ci95_paired": 6.99,
+          "lo_paired": -6.6,
+          "hi_paired": 7.37,
+          "seed_lo": -11.1,
+          "seed_hi": 11.87
+        },
+        "diff_vs_act_veh": {
+          "mean": 4.54,
+          "ci95_paired": 12.9,
+          "lo_paired": -8.37,
+          "hi_paired": 17.44,
+          "seed_lo": -18.42,
+          "seed_hi": 27.5
+        },
+        "diff_vs_act_ped": {
+          "mean": -7.48,
+          "ci95_paired": 6.65,
+          "lo_paired": -14.13,
+          "hi_paired": -0.84,
+          "seed_lo": -18.97,
+          "seed_hi": 4.0
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "field_d3qn": {
+        "n_runs": 9,
+        "veh_delay_s": [
+          82.2,
+          13.51
+        ],
+        "ped_mean_s": [
+          82.8,
+          7.11
+        ],
+        "ped_p95_s": [
+          173.36,
+          38.3
+        ],
+        "att_s": [
+          212.09,
+          13.35
+        ],
+        "throughput": [
+          3102.67,
+          72.36
+        ],
+        "spd_mean": [
+          21.81,
+          1.19
+        ],
+        "spd_arms": {
+          "N": 26.85,
+          "E": 23.61,
+          "S": 23.49,
+          "W": 13.27
+        },
+        "delay_arms": {
+          "N": 81.4,
+          "E": 90.7,
+          "S": 80.4,
+          "W": 76.7
+        },
+        "qtail_p95_arms": {
+          "N": 69.6,
+          "E": 97.0,
+          "S": 112.9,
+          "W": 58.4
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -16.7,
+          "ci95_paired": 15.51,
+          "lo_paired": -32.21,
+          "hi_paired": -1.18,
+          "seed_lo": -42.52,
+          "seed_hi": 9.13
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 7.31,
+          "ci95_paired": 7.42,
+          "lo_paired": -0.11,
+          "hi_paired": 14.73,
+          "seed_lo": -7.6,
+          "seed_hi": 22.22
+        },
+        "diff_vs_act_veh": {
+          "mean": 2.33,
+          "ci95_paired": 13.87,
+          "lo_paired": -11.54,
+          "hi_paired": 16.2,
+          "seed_lo": -23.5,
+          "seed_hi": 28.16
+        },
+        "diff_vs_act_ped": {
+          "mean": -0.56,
+          "ci95_paired": 7.06,
+          "lo_paired": -7.62,
+          "hi_paired": 6.5,
+          "seed_lo": -15.47,
+          "seed_hi": 14.35
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      }
+    },
+    "pm_ped_0.5x": {
+      "fixed": {
+        "n_runs": 3,
+        "veh_delay_s": [
+          138.24,
+          38.27
+        ],
+        "ped_mean_s": [
+          74.23,
+          5.5
+        ],
+        "ped_p95_s": [
+          148.7,
+          2.91
+        ],
+        "att_s": [
+          268.44,
+          38.92
+        ],
+        "throughput": [
+          3048.33,
+          50.93
+        ],
+        "spd_mean": [
+          17.65,
+          2.85
+        ],
+        "spd_arms": {
+          "N": 24.61,
+          "E": 18.79,
+          "S": 11.9,
+          "W": 15.31
+        },
+        "delay_arms": {
+          "N": 95.6,
+          "E": 150.0,
+          "S": 219.2,
+          "W": 62.1
+        },
+        "qtail_p95_arms": {
+          "N": 71.3,
+          "E": 124.3,
+          "S": 216.7,
+          "W": 47.5
+        },
+        "diff_vs_fixed_veh": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "diff_vs_act_veh": {
+          "mean": 52.82,
+          "ci95_paired": 46.55,
+          "lo_paired": 6.27,
+          "hi_paired": 99.37,
+          "seed_lo": 6.27,
+          "seed_hi": 99.37
+        },
+        "diff_vs_act_ped": {
+          "mean": -8.39,
+          "ci95_paired": 9.11,
+          "lo_paired": -17.49,
+          "hi_paired": 0.72,
+          "seed_lo": -17.49,
+          "seed_hi": 0.72
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "actuated": {
+        "n_runs": 3,
+        "veh_delay_s": [
+          85.42,
+          9.8
+        ],
+        "ped_mean_s": [
+          82.61,
+          14.47
+        ],
+        "ped_p95_s": [
+          167.7,
+          12.23
+        ],
+        "att_s": [
+          215.62,
+          8.96
+        ],
+        "throughput": [
+          3116.67,
+          38.59
+        ],
+        "spd_mean": [
+          21.05,
+          1.02
+        ],
+        "spd_arms": {
+          "N": 27.09,
+          "E": 22.9,
+          "S": 20.44,
+          "W": 13.76
+        },
+        "delay_arms": {
+          "N": 78.3,
+          "E": 91.2,
+          "S": 96.5,
+          "W": 72.0
+        },
+        "qtail_p95_arms": {
+          "N": 63.8,
+          "E": 89.2,
+          "S": 119.2,
+          "W": 53.1
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -52.82,
+          "ci95_paired": 46.55,
+          "lo_paired": -99.37,
+          "hi_paired": -6.27,
+          "seed_lo": -99.37,
+          "seed_hi": -6.27
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 8.39,
+          "ci95_paired": 9.11,
+          "lo_paired": -0.72,
+          "hi_paired": 17.49,
+          "seed_lo": -0.72,
+          "seed_hi": 17.49
+        },
+        "diff_vs_act_veh": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "diff_vs_act_ped": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "double": {
+        "n_runs": 9,
+        "veh_delay_s": [
+          85.87,
+          4.6
+        ],
+        "ped_mean_s": [
+          72.54,
+          2.0
+        ],
+        "ped_p95_s": [
+          144.14,
+          2.78
+        ],
+        "att_s": [
+          216.06,
+          4.66
+        ],
+        "throughput": [
+          3118.33,
+          10.58
+        ],
+        "spd_mean": [
+          21.21,
+          0.52
+        ],
+        "spd_arms": {
+          "N": 27.8,
+          "E": 23.23,
+          "S": 19.64,
+          "W": 14.18
+        },
+        "delay_arms": {
+          "N": 74.0,
+          "E": 92.1,
+          "S": 103.1,
+          "W": 69.2
+        },
+        "qtail_p95_arms": {
+          "N": 58.3,
+          "E": 87.8,
+          "S": 121.4,
+          "W": 50.6
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -52.37,
+          "ci95_paired": 9.09,
+          "lo_paired": -61.46,
+          "hi_paired": -43.28,
+          "seed_lo": -61.67,
+          "seed_hi": -43.07
+        },
+        "diff_vs_fixed_ped": {
+          "mean": -1.69,
+          "ci95_paired": 1.88,
+          "lo_paired": -3.56,
+          "hi_paired": 0.19,
+          "seed_lo": -4.7,
+          "seed_hi": 1.33
+        },
+        "diff_vs_act_veh": {
+          "mean": 0.45,
+          "ci95_paired": 5.93,
+          "lo_paired": -5.48,
+          "hi_paired": 6.38,
+          "seed_lo": -8.85,
+          "seed_hi": 9.75
+        },
+        "diff_vs_act_ped": {
+          "mean": -10.07,
+          "ci95_paired": 3.61,
+          "lo_paired": -13.68,
+          "hi_paired": -6.46,
+          "seed_lo": -13.09,
+          "seed_hi": -7.05
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "field_d3qn": {
+        "n_runs": 9,
+        "veh_delay_s": [
+          81.02,
+          1.82
+        ],
+        "ped_mean_s": [
+          78.47,
+          2.45
+        ],
+        "ped_p95_s": [
+          155.71,
+          3.29
+        ],
+        "att_s": [
+          211.21,
+          1.75
+        ],
+        "throughput": [
+          3122.22,
+          8.88
+        ],
+        "spd_mean": [
+          21.58,
+          0.32
+        ],
+        "spd_arms": {
+          "N": 26.42,
+          "E": 23.82,
+          "S": 22.55,
+          "W": 13.52
+        },
+        "delay_arms": {
+          "N": 82.6,
+          "E": 85.7,
+          "S": 81.2,
+          "W": 73.6
+        },
+        "qtail_p95_arms": {
+          "N": 65.2,
+          "E": 84.5,
+          "S": 104.5,
+          "W": 52.5
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -57.22,
+          "ci95_paired": 10.36,
+          "lo_paired": -67.58,
+          "hi_paired": -46.86,
+          "seed_lo": -61.48,
+          "seed_hi": -52.96
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 4.24,
+          "ci95_paired": 1.82,
+          "lo_paired": 2.42,
+          "hi_paired": 6.06,
+          "seed_lo": -1.51,
+          "seed_hi": 10.0
+        },
+        "diff_vs_act_veh": {
+          "mean": -4.4,
+          "ci95_paired": 2.73,
+          "lo_paired": -7.13,
+          "hi_paired": -1.67,
+          "seed_lo": -8.66,
+          "seed_hi": -0.14
+        },
+        "diff_vs_act_ped": {
+          "mean": -4.15,
+          "ci95_paired": 2.9,
+          "lo_paired": -7.04,
+          "hi_paired": -1.25,
+          "seed_lo": -9.9,
+          "seed_hi": 1.61
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": true,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      }
+    },
+    "pm_ped_2.0x": {
+      "fixed": {
+        "n_runs": 3,
+        "veh_delay_s": [
+          251.53,
+          76.65
+        ],
+        "ped_mean_s": [
+          97.39,
+          12.64
+        ],
+        "ped_p95_s": [
+          305.02,
+          2.55
+        ],
+        "att_s": [
+          381.66,
+          75.45
+        ],
+        "throughput": [
+          2706.67,
+          130.93
+        ],
+        "spd_mean": [
+          13.05,
+          2.5
+        ],
+        "spd_arms": {
+          "N": 20.66,
+          "E": 12.8,
+          "S": 8.36,
+          "W": 10.4
+        },
+        "delay_arms": {
+          "N": 162.8,
+          "E": 303.0,
+          "S": 386.6,
+          "W": 111.6
+        },
+        "qtail_p95_arms": {
+          "N": 156.5,
+          "E": 270.0,
+          "S": 455.2,
+          "W": 113.8
+        },
+        "diff_vs_fixed_veh": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "diff_vs_act_veh": {
+          "mean": 25.76,
+          "ci95_paired": 568.58,
+          "lo_paired": -542.81,
+          "hi_paired": 594.34,
+          "seed_lo": -542.81,
+          "seed_hi": 594.34
+        },
+        "diff_vs_act_ped": {
+          "mean": -25.7,
+          "ci95_paired": 174.77,
+          "lo_paired": -200.47,
+          "hi_paired": 149.06,
+          "seed_lo": -200.47,
+          "seed_hi": 149.06
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "actuated": {
+        "n_runs": 3,
+        "veh_delay_s": [
+          225.76,
+          573.05
+        ],
+        "ped_mean_s": [
+          123.09,
+          166.45
+        ],
+        "ped_p95_s": [
+          335.77,
+          715.46
+        ],
+        "att_s": [
+          355.9,
+          573.49
+        ],
+        "throughput": [
+          2778.67,
+          1408.52
+        ],
+        "spd_mean": [
+          16.11,
+          17.85
+        ],
+        "spd_arms": {
+          "N": 21.72,
+          "E": 17.51,
+          "S": 15.07,
+          "W": 10.15
+        },
+        "delay_arms": {
+          "N": 214.7,
+          "E": 240.7,
+          "S": 239.1,
+          "W": 204.0
+        },
+        "qtail_p95_arms": {
+          "N": 199.1,
+          "E": 232.5,
+          "S": 324.2,
+          "W": 137.5
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -25.76,
+          "ci95_paired": 568.58,
+          "lo_paired": -594.34,
+          "hi_paired": 542.81,
+          "seed_lo": -594.34,
+          "seed_hi": 542.81
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 25.7,
+          "ci95_paired": 174.77,
+          "lo_paired": -149.06,
+          "hi_paired": 200.47,
+          "seed_lo": -149.06,
+          "seed_hi": 200.47
+        },
+        "diff_vs_act_veh": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "diff_vs_act_ped": {
+          "mean": 0.0,
+          "ci95_paired": 0.0,
+          "lo_paired": 0.0,
+          "hi_paired": 0.0,
+          "seed_lo": 0.0,
+          "seed_hi": 0.0
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "double": {
+        "n_runs": 9,
+        "veh_delay_s": [
+          222.89,
+          238.14
+        ],
+        "ped_mean_s": [
+          107.33,
+          56.77
+        ],
+        "ped_p95_s": [
+          288.48,
+          191.67
+        ],
+        "att_s": [
+          353.03,
+          237.96
+        ],
+        "throughput": [
+          2880.22,
+          370.66
+        ],
+        "spd_mean": [
+          16.67,
+          4.1
+        ],
+        "spd_arms": {
+          "N": 23.04,
+          "E": 17.42,
+          "S": 15.02,
+          "W": 11.2
+        },
+        "delay_arms": {
+          "N": 202.9,
+          "E": 245.7,
+          "S": 248.8,
+          "W": 185.6
+        },
+        "qtail_p95_arms": {
+          "N": 161.8,
+          "E": 208.1,
+          "S": 238.9,
+          "W": 97.8
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -28.64,
+          "ci95_paired": 230.12,
+          "lo_paired": -258.76,
+          "hi_paired": 201.49,
+          "seed_lo": -517.13,
+          "seed_hi": 459.86
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 9.94,
+          "ci95_paired": 55.14,
+          "lo_paired": -45.2,
+          "hi_paired": 65.09,
+          "seed_lo": -111.5,
+          "seed_hi": 131.38
+        },
+        "diff_vs_act_veh": {
+          "mean": -2.87,
+          "ci95_paired": 314.17,
+          "lo_paired": -317.05,
+          "hi_paired": 311.3,
+          "seed_lo": -491.37,
+          "seed_hi": 485.62
+        },
+        "diff_vs_act_ped": {
+          "mean": -15.76,
+          "ci95_paired": 80.18,
+          "lo_paired": -95.94,
+          "hi_paired": 64.42,
+          "seed_lo": -137.2,
+          "seed_hi": 105.68
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "field_d3qn": {
+        "n_runs": 9,
+        "veh_delay_s": [
+          225.85,
+          247.93
+        ],
+        "ped_mean_s": [
+          104.37,
+          39.94
+        ],
+        "ped_p95_s": [
+          267.74,
+          148.23
+        ],
+        "att_s": [
+          355.95,
+          247.91
+        ],
+        "throughput": [
+          2843.67,
+          410.88
+        ],
+        "spd_mean": [
+          17.21,
+          4.27
+        ],
+        "spd_arms": {
+          "N": 23.44,
+          "E": 16.56,
+          "S": 17.45,
+          "W": 11.39
+        },
+        "delay_arms": {
+          "N": 185.1,
+          "E": 267.9,
+          "S": 266.6,
+          "W": 174.0
+        },
+        "qtail_p95_arms": {
+          "N": 156.1,
+          "E": 217.9,
+          "S": 240.4,
+          "W": 98.2
+        },
+        "diff_vs_fixed_veh": {
+          "mean": -25.68,
+          "ci95_paired": 247.89,
+          "lo_paired": -273.57,
+          "hi_paired": 222.21,
+          "seed_lo": -517.02,
+          "seed_hi": 465.65
+        },
+        "diff_vs_fixed_ped": {
+          "mean": 6.98,
+          "ci95_paired": 41.03,
+          "lo_paired": -34.05,
+          "hi_paired": 48.01,
+          "seed_lo": -94.18,
+          "seed_hi": 108.14
+        },
+        "diff_vs_act_veh": {
+          "mean": 0.08,
+          "ci95_paired": 213.67,
+          "lo_paired": -213.59,
+          "hi_paired": 213.75,
+          "seed_lo": -491.25,
+          "seed_hi": 491.42
+        },
+        "diff_vs_act_ped": {
+          "mean": -18.73,
+          "ci95_paired": 49.79,
+          "lo_paired": -68.52,
+          "hi_paired": 31.07,
+          "seed_lo": -119.88,
+          "seed_hi": 82.43
+        },
+        "dc_beats_fixed": false,
+        "dc_beats_actuated": false,
+        "unfinished_v": 5.33,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      }
+    }
+  }
+}

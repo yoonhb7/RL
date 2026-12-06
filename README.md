@@ -1,5 +1,12 @@
 # SUMO 중앙 DQN 교통신호 프로젝트
 
+## 1205 · 어린이대공원역 사거리 실제 C-ITS 1672 4현시 DQN 3종 (V2 최신)
+
+현행 서울시 C-ITS 1672 4현시(법정 최소녹색 `31/30/34/35초`)에서 **고정신호 vs 감응식 vs 순수 `DQN` · `Double DQN` · `Dueling DQN` 3종**을 출근·퇴근·새벽 전 시간대에 걸쳐 통제 비교한 최신 재현 패키지다.
+* **다른 PC 재현 설치·실행 안내**: [experiments/sejong-field-4phase-dqn/README.md](experiments/sejong-field-4phase-dqn/README.md)
+* **최종 결과·차트·논문 근거 보고서**: [experiments/sejong-field-4phase-dqn/results_dqn_v2/DQN_V2_최종보고서.md](experiments/sejong-field-4phase-dqn/results_dqn_v2/DQN_V2_최종보고서.md)
+* **Windows 원클릭 실행**: 최상위 `START_DQN_V2.cmd` 더블클릭 (사전 학습된 27개 V2 모델 포함)
+
 ## 1130Y · 어린이대공원역 사거리 시간대별 평가
 
 출근·퇴근·새벽의 기존 보상 A 평가 결과는 [새 실험 안내](experiments/sejong-commute-dqn/README.md)에서 확인할 수 있다. Windows에서는 최상위 `START_EVALUATION.cmd`를 열면 저장된 평가표가 뜨고, `R`로 다시 실행할 수 있다. [팀 공유 PDF](experiments/sejong-commute-dqn/TEAM_BRIEF.pdf)
