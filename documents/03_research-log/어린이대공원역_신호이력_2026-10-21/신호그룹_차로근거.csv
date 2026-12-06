@@ -1,0 +1,20 @@
+﻿신호연결MAP_원본행,ITST_ID,LANE_ID,LANE_CNNC_ID,SIGNL_PERM_MUVR_NM,SIGNLGROUP_CD,RGTR_ID,REG_DT,진입방향,접근시점
+3313,1672,1.0,46.0,maneuverStraightAllowed,30,V2X,2026-10-20 01:31:04.000,남,건대입구역
+3314,1672,1.0,66.0,maneuverRightAllowed,30,V2X,2026-10-20 01:31:04.000,남,건대입구역
+3315,1672,2.0,26.0,maneuverLeftAllowed,30,V2X,2026-10-20 01:31:04.000,남,건대입구역
+3316,1672,2.0,45.0,maneuverStraightAllowed,30,V2X,2026-10-20 01:31:04.000,남,건대입구역
+3317,1672,3.0,25.0,maneuverLeftAllowed,30,V2X,2026-10-20 01:31:04.000,남,건대입구역
+3318,1672,21.0,6.0,maneuverRightAllowed,40,V2X,2026-10-20 01:31:04.000,서,화양삼거리
+3319,1672,21.0,66.0,maneuverStraightAllowed,40,V2X,2026-10-20 01:31:04.000,서,화양삼거리
+3320,1672,22.0,65.0,maneuverStraightAllowed,40,V2X,2026-10-20 01:31:04.000,서,화양삼거리
+3321,1672,23.0,46.0,maneuverLeftAllowed,40,V2X,2026-10-20 01:31:04.000,서,화양삼거리
+3322,1672,23.0,64.0,maneuverStraightAllowed,40,V2X,2026-10-20 01:31:04.000,서,화양삼거리
+3323,1672,24.0,45.0,maneuverLeftAllowed,40,V2X,2026-10-20 01:31:04.000,서,화양삼거리
+3324,1672,41.0,27.0,maneuverRightAllowed,50,V2X,2026-10-20 01:31:04.000,북,군자역
+3325,1672,42.0,5.0,maneuverStraightAllowed,50,V2X,2026-10-20 01:31:04.000,북,군자역
+3326,1672,43.0,4.0,maneuverStraightAllowed,50,V2X,2026-10-20 01:31:04.000,북,군자역
+3327,1672,44.0,64.0,maneuverLeftAllowed,50,V2X,2026-10-20 01:31:04.000,북,군자역
+3328,1672,61.0,27.0,maneuverStraightAllowed,20,V2X,2026-10-20 01:31:04.000,동,구의사거리
+3329,1672,61.0,47.0,maneuverRightAllowed,20,V2X,2026-10-20 01:31:04.000,동,구의사거리
+3330,1672,62.0,26.0,maneuverStraightAllowed,20,V2X,2026-10-20 01:31:04.000,동,구의사거리
+3331,1672,63.0,4.0,maneuverLeftAllowed,20,V2X,2026-10-20 01:31:04.000,동,구의사거리

@@ -1,0 +1,13 @@
+period,arm,vehicles_per_hour,basis
+am,N,1220,TOPIS speed fit (steep part of the speed-volume curve)
+am,E,920,TOPIS speed fit (steep part)
+am,S,400,flat part: 200-400 veh/h all within 0.5 km/h of TOPIS; value closest to the previous 560
+am,W,560,D-2 decision (560 + upstream signals)
+pm,N,760,TOPIS speed fit (steep part)
+pm,E,740,TOPIS speed fit (steep part)
+pm,S,960,TOPIS speed fit (steep part)
+pm,W,1260,TOPIS speed fit (steep part); 700 gave 23.8 km/h vs TOPIS 14.85
+night,N,320,speed not identifying (model below TOPIS at any volume); AM 1220 x 0.267 night/AM count ratio
+night,E,240,flat part; AM 920 x 0.267 night/AM count ratio
+night,S,100,speed not identifying; AM 400 x 0.267 night/AM count ratio
+night,W,160,D-2 decision (ratio gives 150)

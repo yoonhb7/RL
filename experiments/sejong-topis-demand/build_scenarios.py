@@ -13,6 +13,7 @@ from statistics import mean
 import random
 import shutil
 import subprocess
+import sys
 from uuid import uuid4
 import xml.etree.ElementTree as ET
 
@@ -41,6 +42,7 @@ def binary(name):
     suffix = ".exe" if os.name == "nt" else ""
     candidates = [
         Path(os.environ.get("SUMO_HOME", "")) / "bin" / (name + suffix),
+        Path(sys.executable).parent / (name + suffix),
         ROOT.parent.parent / "work/runtime/sumo/bin" / (name + suffix),
     ]
     for candidate in candidates:

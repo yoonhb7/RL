@@ -1,0 +1,5702 @@
+{
+  "test_seeds": [
+    8101,
+    8102,
+    8103,
+    8104,
+    8105
+  ],
+  "sha256_verified": true,
+  "main_test": {
+    "am": {
+      "fixed": {
+        "n_runs": 5,
+        "person_delay_s": [
+          107.774,
+          15.711
+        ],
+        "veh_delay_s": [
+          111.703,
+          17.359
+        ],
+        "ped_mean_s": [
+          72.984,
+          2.275
+        ],
+        "ped_p95_s": [
+          149.42,
+          1.68
+        ],
+        "ped_over60_pct": [
+          57.372,
+          1.992
+        ],
+        "att_s": [
+          242.992,
+          17.404
+        ],
+        "throughput": [
+          3156.8,
+          18.042
+        ],
+        "spd_mean": [
+          19.29,
+          1.215
+        ],
+        "max_arm_delay_s": [
+          175.02,
+          52.902
+        ],
+        "jain_fairness": [
+          0.868,
+          0.097
+        ],
+        "stop_count": [
+          1.408,
+          0.228
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 25.53,
+          "E": 16.08,
+          "S": 21.65,
+          "W": 13.9
+        },
+        "delay_arms": {
+          "N": 90.6,
+          "E": 175.0,
+          "S": 88.3,
+          "W": 70.3
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "veh": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "ped": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "diff_vs_act5": {
+          "person": {
+            "mean": 19.11,
+            "ci95": 10.69,
+            "lo": 8.41,
+            "hi": 29.8
+          },
+          "veh": {
+            "mean": 24.23,
+            "ci95": 11.51,
+            "lo": 12.72,
+            "hi": 35.73
+          },
+          "ped": {
+            "mean": -26.23,
+            "ci95": 11.03,
+            "lo": -37.26,
+            "hi": -15.2
+          }
+        },
+        "diff_vs_act3": {
+          "person": {
+            "mean": 21.87,
+            "ci95": 13.48,
+            "lo": 8.39,
+            "hi": 35.35
+          },
+          "veh": {
+            "mean": 27.25,
+            "ci95": 15.63,
+            "lo": 11.62,
+            "hi": 42.89
+          },
+          "ped": {
+            "mean": -25.76,
+            "ci95": 12.61,
+            "lo": -38.37,
+            "hi": -13.15
+          }
+        },
+        "beats_fixed_person": false,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "actuated_5s": {
+        "n_runs": 5,
+        "person_delay_s": [
+          88.669,
+          10.03
+        ],
+        "veh_delay_s": [
+          87.478,
+          10.119
+        ],
+        "ped_mean_s": [
+          99.212,
+          11.978
+        ],
+        "ped_p95_s": [
+          172.23,
+          9.272
+        ],
+        "ped_over60_pct": [
+          75.626,
+          6.057
+        ],
+        "att_s": [
+          218.766,
+          10.182
+        ],
+        "throughput": [
+          3205.8,
+          12.764
+        ],
+        "spd_mean": [
+          20.798,
+          1.07
+        ],
+        "max_arm_delay_s": [
+          102.244,
+          21.851
+        ],
+        "jain_fairness": [
+          0.985,
+          0.019
+        ],
+        "stop_count": [
+          1.018,
+          0.079
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 26.69,
+          "E": 21.77,
+          "S": 22.0,
+          "W": 12.73
+        },
+        "delay_arms": {
+          "N": 80.6,
+          "E": 102.1,
+          "S": 86.2,
+          "W": 78.4
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -19.11,
+            "ci95": 10.69,
+            "lo": -29.8,
+            "hi": -8.41
+          },
+          "veh": {
+            "mean": -24.23,
+            "ci95": 11.51,
+            "lo": -35.73,
+            "hi": -12.72
+          },
+          "ped": {
+            "mean": 26.23,
+            "ci95": 11.03,
+            "lo": 15.2,
+            "hi": 37.26
+          }
+        },
+        "diff_vs_act5": {
+          "person": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "veh": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "ped": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "diff_vs_act3": {
+          "person": {
+            "mean": 2.77,
+            "ci95": 6.82,
+            "lo": -4.05,
+            "hi": 9.58
+          },
+          "veh": {
+            "mean": 3.03,
+            "ci95": 6.49,
+            "lo": -3.47,
+            "hi": 9.52
+          },
+          "ped": {
+            "mean": 0.47,
+            "ci95": 18.89,
+            "lo": -18.42,
+            "hi": 19.36
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "actuated_3s": {
+        "n_runs": 5,
+        "person_delay_s": [
+          85.902,
+          3.977
+        ],
+        "veh_delay_s": [
+          84.452,
+          4.966
+        ],
+        "ped_mean_s": [
+          98.745,
+          11.58
+        ],
+        "ped_p95_s": [
+          192.62,
+          3.103
+        ],
+        "ped_over60_pct": [
+          66.5,
+          5.789
+        ],
+        "att_s": [
+          215.744,
+          5.044
+        ],
+        "throughput": [
+          3202.8,
+          20.369
+        ],
+        "spd_mean": [
+          20.988,
+          0.646
+        ],
+        "max_arm_delay_s": [
+          90.482,
+          5.706
+        ],
+        "jain_fairness": [
+          0.998,
+          0.001
+        ],
+        "stop_count": [
+          0.966,
+          0.046
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 26.28,
+          "E": 24.35,
+          "S": 21.37,
+          "W": 11.96
+        },
+        "delay_arms": {
+          "N": 82.8,
+          "E": 83.3,
+          "S": 90.3,
+          "W": 84.5
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -21.87,
+            "ci95": 13.48,
+            "lo": -35.35,
+            "hi": -8.39
+          },
+          "veh": {
+            "mean": -27.25,
+            "ci95": 15.63,
+            "lo": -42.89,
+            "hi": -11.62
+          },
+          "ped": {
+            "mean": 25.76,
+            "ci95": 12.61,
+            "lo": 13.15,
+            "hi": 38.37
+          }
+        },
+        "diff_vs_act5": {
+          "person": {
+            "mean": -2.77,
+            "ci95": 6.82,
+            "lo": -9.58,
+            "hi": 4.05
+          },
+          "veh": {
+            "mean": -3.03,
+            "ci95": 6.49,
+            "lo": -9.52,
+            "hi": 3.47
+          },
+          "ped": {
+            "mean": -0.47,
+            "ci95": 18.89,
+            "lo": -19.36,
+            "hi": 18.42
+          }
+        },
+        "diff_vs_act3": {
+          "person": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "veh": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "ped": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "dqn": {
+        "n_runs": 25,
+        "person_delay_s": [
+          91.869,
+          14.351
+        ],
+        "veh_delay_s": [
+          92.974,
+          15.779
+        ],
+        "ped_mean_s": [
+          82.087,
+          6.671
+        ],
+        "ped_p95_s": [
+          179.956,
+          23.443
+        ],
+        "ped_over60_pct": [
+          61.533,
+          3.119
+        ],
+        "att_s": [
+          224.262,
+          15.778
+        ],
+        "throughput": [
+          3165.48,
+          40.164
+        ],
+        "spd_mean": [
+          20.669,
+          0.842
+        ],
+        "max_arm_delay_s": [
+          107.636,
+          22.569
+        ],
+        "jain_fairness": [
+          0.982,
+          0.021
+        ],
+        "stop_count": [
+          1.169,
+          0.284
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 25.62,
+          "E": 23.39,
+          "S": 20.56,
+          "W": 13.11
+        },
+        "delay_arms": {
+          "N": 94.9,
+          "E": 96.8,
+          "S": 97.2,
+          "W": 77.4
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -15.9,
+            "ci95": 14.35,
+            "lo": -30.26,
+            "hi": -1.55
+          },
+          "veh": {
+            "mean": -18.73,
+            "ci95": 15.78,
+            "lo": -34.51,
+            "hi": -2.95
+          },
+          "ped": {
+            "mean": 9.1,
+            "ci95": 6.67,
+            "lo": 2.43,
+            "hi": 15.77
+          }
+        },
+        "diff_vs_act5": {
+          "person": {
+            "mean": 3.2,
+            "ci95": 14.35,
+            "lo": -11.15,
+            "hi": 17.55
+          },
+          "veh": {
+            "mean": 5.5,
+            "ci95": 15.78,
+            "lo": -10.28,
+            "hi": 21.27
+          },
+          "ped": {
+            "mean": -17.12,
+            "ci95": 6.67,
+            "lo": -23.8,
+            "hi": -10.45
+          }
+        },
+        "diff_vs_act3": {
+          "person": {
+            "mean": 5.97,
+            "ci95": 14.35,
+            "lo": -8.39,
+            "hi": 20.32
+          },
+          "veh": {
+            "mean": 8.52,
+            "ci95": 15.78,
+            "lo": -7.26,
+            "hi": 24.3
+          },
+          "ped": {
+            "mean": -16.66,
+            "ci95": 6.67,
+            "lo": -23.33,
+            "hi": -9.99
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "double": {
+        "n_runs": 25,
+        "person_delay_s": [
+          99.407,
+          30.219
+        ],
+        "veh_delay_s": [
+          101.152,
+          32.933
+        ],
+        "ped_mean_s": [
+          83.963,
+          7.029
+        ],
+        "ped_p95_s": [
+          178.22,
+          35.429
+        ],
+        "ped_over60_pct": [
+          63.558,
+          2.288
+        ],
+        "att_s": [
+          232.439,
+          32.932
+        ],
+        "throughput": [
+          3167.2,
+          61.88
+        ],
+        "spd_mean": [
+          20.24,
+          1.785
+        ],
+        "max_arm_delay_s": [
+          126.88,
+          44.269
+        ],
+        "jain_fairness": [
+          0.965,
+          0.028
+        ],
+        "stop_count": [
+          1.371,
+          0.676
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 25.66,
+          "E": 22.41,
+          "S": 19.92,
+          "W": 12.97
+        },
+        "delay_arms": {
+          "N": 102.9,
+          "E": 111.2,
+          "S": 102.6,
+          "W": 77.7
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -8.37,
+            "ci95": 30.22,
+            "lo": -38.59,
+            "hi": 21.85
+          },
+          "veh": {
+            "mean": -10.55,
+            "ci95": 32.93,
+            "lo": -43.48,
+            "hi": 22.38
+          },
+          "ped": {
+            "mean": 10.98,
+            "ci95": 7.03,
+            "lo": 3.95,
+            "hi": 18.01
+          }
+        },
+        "diff_vs_act5": {
+          "person": {
+            "mean": 10.74,
+            "ci95": 30.22,
+            "lo": -19.48,
+            "hi": 40.96
+          },
+          "veh": {
+            "mean": 13.67,
+            "ci95": 32.93,
+            "lo": -19.26,
+            "hi": 46.61
+          },
+          "ped": {
+            "mean": -15.25,
+            "ci95": 7.03,
+            "lo": -22.28,
+            "hi": -8.22
+          }
+        },
+        "diff_vs_act3": {
+          "person": {
+            "mean": 13.51,
+            "ci95": 30.22,
+            "lo": -16.71,
+            "hi": 43.72
+          },
+          "veh": {
+            "mean": 16.7,
+            "ci95": 32.93,
+            "lo": -16.23,
+            "hi": 49.63
+          },
+          "ped": {
+            "mean": -14.78,
+            "ci95": 7.03,
+            "lo": -21.81,
+            "hi": -7.75
+          }
+        },
+        "beats_fixed_person": false,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "dueling": {
+        "n_runs": 25,
+        "person_delay_s": [
+          87.693,
+          15.944
+        ],
+        "veh_delay_s": [
+          87.643,
+          17.272
+        ],
+        "ped_mean_s": [
+          88.143,
+          9.898
+        ],
+        "ped_p95_s": [
+          176.596,
+          22.116
+        ],
+        "ped_over60_pct": [
+          64.975,
+          4.076
+        ],
+        "att_s": [
+          218.933,
+          17.273
+        ],
+        "throughput": [
+          3186.16,
+          37.681
+        ],
+        "spd_mean": [
+          21.1,
+          0.984
+        ],
+        "max_arm_delay_s": [
+          103.552,
+          29.78
+        ],
+        "jain_fairness": [
+          0.984,
+          0.025
+        ],
+        "stop_count": [
+          1.101,
+          0.332
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 26.2,
+          "E": 24.45,
+          "S": 20.95,
+          "W": 12.81
+        },
+        "delay_arms": {
+          "N": 88.1,
+          "E": 88.9,
+          "S": 93.1,
+          "W": 78.8
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -20.08,
+            "ci95": 15.94,
+            "lo": -36.02,
+            "hi": -4.14
+          },
+          "veh": {
+            "mean": -24.06,
+            "ci95": 17.27,
+            "lo": -41.33,
+            "hi": -6.79
+          },
+          "ped": {
+            "mean": 15.16,
+            "ci95": 9.9,
+            "lo": 5.26,
+            "hi": 25.06
+          }
+        },
+        "diff_vs_act5": {
+          "person": {
+            "mean": -0.97,
+            "ci95": 15.94,
+            "lo": -16.92,
+            "hi": 14.97
+          },
+          "veh": {
+            "mean": 0.17,
+            "ci95": 17.27,
+            "lo": -17.11,
+            "hi": 17.44
+          },
+          "ped": {
+            "mean": -11.07,
+            "ci95": 9.9,
+            "lo": -20.97,
+            "hi": -1.17
+          }
+        },
+        "diff_vs_act3": {
+          "person": {
+            "mean": 1.79,
+            "ci95": 15.94,
+            "lo": -14.15,
+            "hi": 17.73
+          },
+          "veh": {
+            "mean": 3.19,
+            "ci95": 17.27,
+            "lo": -14.08,
+            "hi": 20.46
+          },
+          "ped": {
+            "mean": -10.6,
+            "ci95": 9.9,
+            "lo": -20.5,
+            "hi": -0.7
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      }
+    },
+    "night": {
+      "fixed": {
+        "n_runs": 5,
+        "person_delay_s": [
+          72.665,
+          3.241
+        ],
+        "veh_delay_s": [
+          72.718,
+          3.285
+        ],
+        "ped_mean_s": [
+          66.166,
+          8.24
+        ],
+        "ped_p95_s": [
+          130.91,
+          4.875
+        ],
+        "ped_over60_pct": [
+          50.002,
+          10.972
+        ],
+        "att_s": [
+          204.832,
+          3.413
+        ],
+        "throughput": [
+          2236.6,
+          11.797
+        ],
+        "spd_mean": [
+          24.278,
+          0.502
+        ],
+        "max_arm_delay_s": [
+          83.796,
+          9.509
+        ],
+        "jain_fairness": [
+          0.968,
+          0.023
+        ],
+        "stop_count": [
+          0.968,
+          0.022
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 28.86,
+          "E": 24.23,
+          "S": 26.46,
+          "W": 17.55
+        },
+        "delay_arms": {
+          "N": 68.9,
+          "E": 83.8,
+          "S": 62.6,
+          "W": 52.1
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "veh": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "ped": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "diff_vs_act5": {
+          "person": {
+            "mean": 5.73,
+            "ci95": 2.82,
+            "lo": 2.91,
+            "hi": 8.55
+          },
+          "veh": {
+            "mean": 5.76,
+            "ci95": 2.84,
+            "lo": 2.92,
+            "hi": 8.61
+          },
+          "ped": {
+            "mean": 2.12,
+            "ci95": 14.21,
+            "lo": -12.09,
+            "hi": 16.32
+          }
+        },
+        "diff_vs_act3": {
+          "person": {
+            "mean": 7.71,
+            "ci95": 3.2,
+            "lo": 4.51,
+            "hi": 10.91
+          },
+          "veh": {
+            "mean": 7.82,
+            "ci95": 3.23,
+            "lo": 4.59,
+            "hi": 11.05
+          },
+          "ped": {
+            "mean": -5.75,
+            "ci95": 11.69,
+            "lo": -17.44,
+            "hi": 5.94
+          }
+        },
+        "beats_fixed_person": false,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "actuated_5s": {
+        "n_runs": 5,
+        "person_delay_s": [
+          66.933,
+          1.892
+        ],
+        "veh_delay_s": [
+          66.956,
+          1.87
+        ],
+        "ped_mean_s": [
+          64.05,
+          8.774
+        ],
+        "ped_p95_s": [
+          138.88,
+          11.28
+        ],
+        "ped_over60_pct": [
+          50.0,
+          9.677
+        ],
+        "att_s": [
+          199.07,
+          2.236
+        ],
+        "throughput": [
+          2234.0,
+          15.506
+        ],
+        "spd_mean": [
+          24.478,
+          0.194
+        ],
+        "max_arm_delay_s": [
+          69.758,
+          3.526
+        ],
+        "jain_fairness": [
+          0.993,
+          0.005
+        ],
+        "stop_count": [
+          0.876,
+          0.014
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 29.27,
+          "E": 26.43,
+          "S": 25.72,
+          "W": 16.48
+        },
+        "delay_arms": {
+          "N": 66.7,
+          "E": 69.3,
+          "S": 66.1,
+          "W": 56.2
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -5.73,
+            "ci95": 2.82,
+            "lo": -8.55,
+            "hi": -2.91
+          },
+          "veh": {
+            "mean": -5.76,
+            "ci95": 2.84,
+            "lo": -8.61,
+            "hi": -2.92
+          },
+          "ped": {
+            "mean": -2.12,
+            "ci95": 14.21,
+            "lo": -16.32,
+            "hi": 12.09
+          }
+        },
+        "diff_vs_act5": {
+          "person": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "veh": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "ped": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "diff_vs_act3": {
+          "person": {
+            "mean": 1.98,
+            "ci95": 2.5,
+            "lo": -0.52,
+            "hi": 4.48
+          },
+          "veh": {
+            "mean": 2.06,
+            "ci95": 2.48,
+            "lo": -0.42,
+            "hi": 4.54
+          },
+          "ped": {
+            "mean": -7.87,
+            "ci95": 11.48,
+            "lo": -19.35,
+            "hi": 3.62
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "actuated_3s": {
+        "n_runs": 5,
+        "person_delay_s": [
+          64.952,
+          1.224
+        ],
+        "veh_delay_s": [
+          64.895,
+          1.219
+        ],
+        "ped_mean_s": [
+          71.916,
+          4.614
+        ],
+        "ped_p95_s": [
+          136.18,
+          7.233
+        ],
+        "ped_over60_pct": [
+          54.168,
+          8.961
+        ],
+        "att_s": [
+          197.008,
+          0.808
+        ],
+        "throughput": [
+          2229.4,
+          22.597
+        ],
+        "spd_mean": [
+          24.578,
+          0.307
+        ],
+        "max_arm_delay_s": [
+          69.81,
+          4.48
+        ],
+        "jain_fairness": [
+          0.995,
+          0.005
+        ],
+        "stop_count": [
+          0.846,
+          0.014
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 29.48,
+          "E": 27.52,
+          "S": 25.29,
+          "W": 16.03
+        },
+        "delay_arms": {
+          "N": 66.0,
+          "E": 63.2,
+          "S": 69.3,
+          "W": 58.7
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -7.71,
+            "ci95": 3.2,
+            "lo": -10.91,
+            "hi": -4.51
+          },
+          "veh": {
+            "mean": -7.82,
+            "ci95": 3.23,
+            "lo": -11.05,
+            "hi": -4.59
+          },
+          "ped": {
+            "mean": 5.75,
+            "ci95": 11.69,
+            "lo": -5.94,
+            "hi": 17.44
+          }
+        },
+        "diff_vs_act5": {
+          "person": {
+            "mean": -1.98,
+            "ci95": 2.5,
+            "lo": -4.48,
+            "hi": 0.52
+          },
+          "veh": {
+            "mean": -2.06,
+            "ci95": 2.48,
+            "lo": -4.54,
+            "hi": 0.42
+          },
+          "ped": {
+            "mean": 7.87,
+            "ci95": 11.48,
+            "lo": -3.62,
+            "hi": 19.35
+          }
+        },
+        "diff_vs_act3": {
+          "person": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "veh": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "ped": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "dqn": {
+        "n_runs": 25,
+        "person_delay_s": [
+          62.751,
+          0.241
+        ],
+        "veh_delay_s": [
+          62.717,
+          0.248
+        ],
+        "ped_mean_s": [
+          66.94,
+          3.984
+        ],
+        "ped_p95_s": [
+          130.238,
+          1.988
+        ],
+        "ped_over60_pct": [
+          54.5,
+          3.478
+        ],
+        "att_s": [
+          194.831,
+          0.25
+        ],
+        "throughput": [
+          2235.92,
+          8.737
+        ],
+        "spd_mean": [
+          25.25,
+          0.053
+        ],
+        "max_arm_delay_s": [
+          65.676,
+          0.879
+        ],
+        "jain_fairness": [
+          0.994,
+          0.002
+        ],
+        "stop_count": [
+          0.864,
+          0.004
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 29.71,
+          "E": 27.83,
+          "S": 26.28,
+          "W": 17.18
+        },
+        "delay_arms": {
+          "N": 64.7,
+          "E": 62.1,
+          "S": 63.5,
+          "W": 53.4
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -9.91,
+            "ci95": 0.24,
+            "lo": -10.15,
+            "hi": -9.67
+          },
+          "veh": {
+            "mean": -10.0,
+            "ci95": 0.25,
+            "lo": -10.25,
+            "hi": -9.75
+          },
+          "ped": {
+            "mean": 0.77,
+            "ci95": 3.98,
+            "lo": -3.21,
+            "hi": 4.76
+          }
+        },
+        "diff_vs_act5": {
+          "person": {
+            "mean": -4.18,
+            "ci95": 0.24,
+            "lo": -4.42,
+            "hi": -3.94
+          },
+          "veh": {
+            "mean": -4.24,
+            "ci95": 0.25,
+            "lo": -4.49,
+            "hi": -3.99
+          },
+          "ped": {
+            "mean": 2.89,
+            "ci95": 3.98,
+            "lo": -1.09,
+            "hi": 6.87
+          }
+        },
+        "diff_vs_act3": {
+          "person": {
+            "mean": -2.2,
+            "ci95": 0.24,
+            "lo": -2.44,
+            "hi": -1.96
+          },
+          "veh": {
+            "mean": -2.18,
+            "ci95": 0.25,
+            "lo": -2.43,
+            "hi": -1.93
+          },
+          "ped": {
+            "mean": -4.98,
+            "ci95": 3.98,
+            "lo": -8.96,
+            "hi": -0.99
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": true,
+        "beats_act3_person": true,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": true,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "double": {
+        "n_runs": 25,
+        "person_delay_s": [
+          63.247,
+          0.599
+        ],
+        "veh_delay_s": [
+          63.19,
+          0.611
+        ],
+        "ped_mean_s": [
+          70.3,
+          3.132
+        ],
+        "ped_p95_s": [
+          132.27,
+          3.485
+        ],
+        "ped_over60_pct": [
+          58.168,
+          4.035
+        ],
+        "att_s": [
+          195.303,
+          0.613
+        ],
+        "throughput": [
+          2233.04,
+          6.511
+        ],
+        "spd_mean": [
+          25.092,
+          0.212
+        ],
+        "max_arm_delay_s": [
+          66.857,
+          0.758
+        ],
+        "jain_fairness": [
+          0.994,
+          0.002
+        ],
+        "stop_count": [
+          0.86,
+          0.01
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 29.71,
+          "E": 27.76,
+          "S": 26.03,
+          "W": 16.87
+        },
+        "delay_arms": {
+          "N": 65.0,
+          "E": 62.2,
+          "S": 64.9,
+          "W": 54.7
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -9.42,
+            "ci95": 0.6,
+            "lo": -10.02,
+            "hi": -8.82
+          },
+          "veh": {
+            "mean": -9.53,
+            "ci95": 0.61,
+            "lo": -10.14,
+            "hi": -8.92
+          },
+          "ped": {
+            "mean": 4.13,
+            "ci95": 3.13,
+            "lo": 1.0,
+            "hi": 7.27
+          }
+        },
+        "diff_vs_act5": {
+          "person": {
+            "mean": -3.69,
+            "ci95": 0.6,
+            "lo": -4.29,
+            "hi": -3.09
+          },
+          "veh": {
+            "mean": -3.77,
+            "ci95": 0.61,
+            "lo": -4.38,
+            "hi": -3.16
+          },
+          "ped": {
+            "mean": 6.25,
+            "ci95": 3.13,
+            "lo": 3.12,
+            "hi": 9.38
+          }
+        },
+        "diff_vs_act3": {
+          "person": {
+            "mean": -1.71,
+            "ci95": 0.6,
+            "lo": -2.3,
+            "hi": -1.11
+          },
+          "veh": {
+            "mean": -1.71,
+            "ci95": 0.61,
+            "lo": -2.32,
+            "hi": -1.09
+          },
+          "ped": {
+            "mean": -1.62,
+            "ci95": 3.13,
+            "lo": -4.75,
+            "hi": 1.52
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": true,
+        "beats_act3_person": true,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "dueling": {
+        "n_runs": 25,
+        "person_delay_s": [
+          63.223,
+          0.828
+        ],
+        "veh_delay_s": [
+          63.195,
+          0.828
+        ],
+        "ped_mean_s": [
+          66.675,
+          4.351
+        ],
+        "ped_p95_s": [
+          130.124,
+          4.713
+        ],
+        "ped_over60_pct": [
+          54.001,
+          3.83
+        ],
+        "att_s": [
+          195.308,
+          0.829
+        ],
+        "throughput": [
+          2236.08,
+          5.304
+        ],
+        "spd_mean": [
+          25.116,
+          0.255
+        ],
+        "max_arm_delay_s": [
+          66.766,
+          1.592
+        ],
+        "jain_fairness": [
+          0.993,
+          0.002
+        ],
+        "stop_count": [
+          0.865,
+          0.008
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 29.56,
+          "E": 27.84,
+          "S": 26.13,
+          "W": 16.94
+        },
+        "delay_arms": {
+          "N": 65.6,
+          "E": 62.0,
+          "S": 64.3,
+          "W": 54.1
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -9.44,
+            "ci95": 0.83,
+            "lo": -10.27,
+            "hi": -8.61
+          },
+          "veh": {
+            "mean": -9.52,
+            "ci95": 0.83,
+            "lo": -10.35,
+            "hi": -8.7
+          },
+          "ped": {
+            "mean": 0.51,
+            "ci95": 4.35,
+            "lo": -3.84,
+            "hi": 4.86
+          }
+        },
+        "diff_vs_act5": {
+          "person": {
+            "mean": -3.71,
+            "ci95": 0.83,
+            "lo": -4.54,
+            "hi": -2.88
+          },
+          "veh": {
+            "mean": -3.76,
+            "ci95": 0.83,
+            "lo": -4.59,
+            "hi": -2.93
+          },
+          "ped": {
+            "mean": 2.62,
+            "ci95": 4.35,
+            "lo": -1.73,
+            "hi": 6.98
+          }
+        },
+        "diff_vs_act3": {
+          "person": {
+            "mean": -1.73,
+            "ci95": 0.83,
+            "lo": -2.56,
+            "hi": -0.9
+          },
+          "veh": {
+            "mean": -1.7,
+            "ci95": 0.83,
+            "lo": -2.53,
+            "hi": -0.87
+          },
+          "ped": {
+            "mean": -5.24,
+            "ci95": 4.35,
+            "lo": -9.59,
+            "hi": -0.89
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": true,
+        "beats_act3_person": true,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": true,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      }
+    },
+    "pm": {
+      "fixed": {
+        "n_runs": 5,
+        "person_delay_s": [
+          150.878,
+          24.135
+        ],
+        "veh_delay_s": [
+          159.614,
+          26.79
+        ],
+        "ped_mean_s": [
+          75.348,
+          3.156
+        ],
+        "ped_p95_s": [
+          150.83,
+          3.095
+        ],
+        "ped_over60_pct": [
+          58.166,
+          2.492
+        ],
+        "att_s": [
+          289.878,
+          27.069
+        ],
+        "throughput": [
+          3013.6,
+          28.454
+        ],
+        "spd_mean": [
+          16.85,
+          1.244
+        ],
+        "max_arm_delay_s": [
+          280.394,
+          65.868
+        ],
+        "jain_fairness": [
+          0.751,
+          0.061
+        ],
+        "stop_count": [
+          2.076,
+          0.417
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 25.27,
+          "E": 16.25,
+          "S": 10.5,
+          "W": 15.38
+        },
+        "delay_arms": {
+          "N": 93.0,
+          "E": 188.9,
+          "S": 263.2,
+          "W": 61.6
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "veh": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "ped": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "diff_vs_act5": {
+          "person": {
+            "mean": 64.31,
+            "ci95": 21.87,
+            "lo": 42.44,
+            "hi": 86.18
+          },
+          "veh": {
+            "mean": 72.9,
+            "ci95": 24.25,
+            "lo": 48.65,
+            "hi": 97.15
+          },
+          "ped": {
+            "mean": -9.98,
+            "ci95": 6.27,
+            "lo": -16.25,
+            "hi": -3.71
+          }
+        },
+        "diff_vs_act3": {
+          "person": {
+            "mean": 67.49,
+            "ci95": 21.27,
+            "lo": 46.22,
+            "hi": 88.77
+          },
+          "veh": {
+            "mean": 77.35,
+            "ci95": 24.04,
+            "lo": 53.31,
+            "hi": 101.39
+          },
+          "ped": {
+            "mean": -17.73,
+            "ci95": 14.81,
+            "lo": -32.54,
+            "hi": -2.92
+          }
+        },
+        "beats_fixed_person": false,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "actuated_5s": {
+        "n_runs": 5,
+        "person_delay_s": [
+          86.571,
+          6.958
+        ],
+        "veh_delay_s": [
+          86.714,
+          7.445
+        ],
+        "ped_mean_s": [
+          85.329,
+          4.15
+        ],
+        "ped_p95_s": [
+          167.4,
+          9.148
+        ],
+        "ped_over60_pct": [
+          64.958,
+          3.162
+        ],
+        "att_s": [
+          216.979,
+          7.244
+        ],
+        "throughput": [
+          3123.2,
+          13.354
+        ],
+        "spd_mean": [
+          20.898,
+          1.029
+        ],
+        "max_arm_delay_s": [
+          105.384,
+          20.034
+        ],
+        "jain_fairness": [
+          0.977,
+          0.023
+        ],
+        "stop_count": [
+          1.018,
+          0.062
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 27.17,
+          "E": 22.59,
+          "S": 20.33,
+          "W": 13.5
+        },
+        "delay_arms": {
+          "N": 77.8,
+          "E": 94.7,
+          "S": 97.8,
+          "W": 73.1
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -64.31,
+            "ci95": 21.87,
+            "lo": -86.18,
+            "hi": -42.44
+          },
+          "veh": {
+            "mean": -72.9,
+            "ci95": 24.25,
+            "lo": -97.15,
+            "hi": -48.65
+          },
+          "ped": {
+            "mean": 9.98,
+            "ci95": 6.27,
+            "lo": 3.71,
+            "hi": 16.25
+          }
+        },
+        "diff_vs_act5": {
+          "person": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "veh": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "ped": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "diff_vs_act3": {
+          "person": {
+            "mean": 3.19,
+            "ci95": 3.48,
+            "lo": -0.29,
+            "hi": 6.66
+          },
+          "veh": {
+            "mean": 4.45,
+            "ci95": 4.32,
+            "lo": 0.13,
+            "hi": 8.77
+          },
+          "ped": {
+            "mean": -7.75,
+            "ci95": 9.56,
+            "lo": -17.31,
+            "hi": 1.81
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "actuated_3s": {
+        "n_runs": 5,
+        "person_delay_s": [
+          83.383,
+          5.337
+        ],
+        "veh_delay_s": [
+          82.262,
+          4.569
+        ],
+        "ped_mean_s": [
+          93.078,
+          13.377
+        ],
+        "ped_p95_s": [
+          183.02,
+          17.222
+        ],
+        "ped_over60_pct": [
+          65.622,
+          7.341
+        ],
+        "att_s": [
+          212.525,
+          4.383
+        ],
+        "throughput": [
+          3120.4,
+          21.992
+        ],
+        "spd_mean": [
+          21.438,
+          0.647
+        ],
+        "max_arm_delay_s": [
+          88.974,
+          10.632
+        ],
+        "jain_fairness": [
+          0.996,
+          0.006
+        ],
+        "stop_count": [
+          0.954,
+          0.032
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 26.85,
+          "E": 24.75,
+          "S": 21.61,
+          "W": 12.54
+        },
+        "delay_arms": {
+          "N": 79.3,
+          "E": 80.1,
+          "S": 87.8,
+          "W": 80.3
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -67.49,
+            "ci95": 21.27,
+            "lo": -88.77,
+            "hi": -46.22
+          },
+          "veh": {
+            "mean": -77.35,
+            "ci95": 24.04,
+            "lo": -101.39,
+            "hi": -53.31
+          },
+          "ped": {
+            "mean": 17.73,
+            "ci95": 14.81,
+            "lo": 2.92,
+            "hi": 32.54
+          }
+        },
+        "diff_vs_act5": {
+          "person": {
+            "mean": -3.19,
+            "ci95": 3.48,
+            "lo": -6.66,
+            "hi": 0.29
+          },
+          "veh": {
+            "mean": -4.45,
+            "ci95": 4.32,
+            "lo": -8.77,
+            "hi": -0.13
+          },
+          "ped": {
+            "mean": 7.75,
+            "ci95": 9.56,
+            "lo": -1.81,
+            "hi": 17.31
+          }
+        },
+        "diff_vs_act3": {
+          "person": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "veh": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "ped": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "dqn": {
+        "n_runs": 25,
+        "person_delay_s": [
+          87.638,
+          28.596
+        ],
+        "veh_delay_s": [
+          89.195,
+          31.543
+        ],
+        "ped_mean_s": [
+          74.172,
+          3.31
+        ],
+        "ped_p95_s": [
+          157.24,
+          24.825
+        ],
+        "ped_over60_pct": [
+          57.692,
+          1.393
+        ],
+        "att_s": [
+          219.46,
+          31.544
+        ],
+        "throughput": [
+          3119.12,
+          30.933
+        ],
+        "spd_mean": [
+          21.594,
+          1.53
+        ],
+        "max_arm_delay_s": [
+          119.788,
+          77.559
+        ],
+        "jain_fairness": [
+          0.962,
+          0.054
+        ],
+        "stop_count": [
+          1.205,
+          0.529
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 26.23,
+          "E": 23.23,
+          "S": 22.65,
+          "W": 14.27
+        },
+        "delay_arms": {
+          "N": 85.1,
+          "E": 92.1,
+          "S": 104.6,
+          "W": 69.1
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -63.24,
+            "ci95": 28.6,
+            "lo": -91.84,
+            "hi": -34.64
+          },
+          "veh": {
+            "mean": -70.42,
+            "ci95": 31.54,
+            "lo": -101.96,
+            "hi": -38.88
+          },
+          "ped": {
+            "mean": -1.18,
+            "ci95": 3.31,
+            "lo": -4.49,
+            "hi": 2.13
+          }
+        },
+        "diff_vs_act5": {
+          "person": {
+            "mean": 1.07,
+            "ci95": 28.6,
+            "lo": -27.53,
+            "hi": 29.66
+          },
+          "veh": {
+            "mean": 2.48,
+            "ci95": 31.54,
+            "lo": -29.06,
+            "hi": 34.02
+          },
+          "ped": {
+            "mean": -11.16,
+            "ci95": 3.31,
+            "lo": -14.47,
+            "hi": -7.85
+          }
+        },
+        "diff_vs_act3": {
+          "person": {
+            "mean": 4.25,
+            "ci95": 28.6,
+            "lo": -24.34,
+            "hi": 32.85
+          },
+          "veh": {
+            "mean": 6.93,
+            "ci95": 31.54,
+            "lo": -24.61,
+            "hi": 38.48
+          },
+          "ped": {
+            "mean": -18.91,
+            "ci95": 3.31,
+            "lo": -22.21,
+            "hi": -15.6
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "double": {
+        "n_runs": 25,
+        "person_delay_s": [
+          84.701,
+          13.488
+        ],
+        "veh_delay_s": [
+          85.819,
+          14.797
+        ],
+        "ped_mean_s": [
+          75.032,
+          3.586
+        ],
+        "ped_p95_s": [
+          161.012,
+          23.071
+        ],
+        "ped_over60_pct": [
+          58.183,
+          1.993
+        ],
+        "att_s": [
+          216.085,
+          14.798
+        ],
+        "throughput": [
+          3114.0,
+          30.788
+        ],
+        "spd_mean": [
+          21.581,
+          1.252
+        ],
+        "max_arm_delay_s": [
+          104.13,
+          30.332
+        ],
+        "jain_fairness": [
+          0.975,
+          0.029
+        ],
+        "stop_count": [
+          1.132,
+          0.221
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 26.29,
+          "E": 23.21,
+          "S": 22.77,
+          "W": 14.07
+        },
+        "delay_arms": {
+          "N": 86.1,
+          "E": 94.2,
+          "S": 89.3,
+          "W": 71.5
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -66.18,
+            "ci95": 13.49,
+            "lo": -79.67,
+            "hi": -52.69
+          },
+          "veh": {
+            "mean": -73.8,
+            "ci95": 14.8,
+            "lo": -88.59,
+            "hi": -59.0
+          },
+          "ped": {
+            "mean": -0.32,
+            "ci95": 3.59,
+            "lo": -3.9,
+            "hi": 3.27
+          }
+        },
+        "diff_vs_act5": {
+          "person": {
+            "mean": -1.87,
+            "ci95": 13.49,
+            "lo": -15.36,
+            "hi": 11.62
+          },
+          "veh": {
+            "mean": -0.9,
+            "ci95": 14.8,
+            "lo": -15.69,
+            "hi": 13.9
+          },
+          "ped": {
+            "mean": -10.3,
+            "ci95": 3.59,
+            "lo": -13.88,
+            "hi": -6.71
+          }
+        },
+        "diff_vs_act3": {
+          "person": {
+            "mean": 1.32,
+            "ci95": 13.49,
+            "lo": -12.17,
+            "hi": 14.8
+          },
+          "veh": {
+            "mean": 3.56,
+            "ci95": 14.8,
+            "lo": -11.24,
+            "hi": 18.35
+          },
+          "ped": {
+            "mean": -18.05,
+            "ci95": 3.59,
+            "lo": -21.63,
+            "hi": -14.46
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "dueling": {
+        "n_runs": 25,
+        "person_delay_s": [
+          100.381,
+          41.461
+        ],
+        "veh_delay_s": [
+          103.094,
+          46.004
+        ],
+        "ped_mean_s": [
+          76.923,
+          5.96
+        ],
+        "ped_p95_s": [
+          160.552,
+          26.521
+        ],
+        "ped_over60_pct": [
+          59.258,
+          1.716
+        ],
+        "att_s": [
+          233.358,
+          46.005
+        ],
+        "throughput": [
+          3101.92,
+          50.921
+        ],
+        "spd_mean": [
+          21.304,
+          1.62
+        ],
+        "max_arm_delay_s": [
+          147.019,
+          100.894
+        ],
+        "jain_fairness": [
+          0.954,
+          0.064
+        ],
+        "stop_count": [
+          1.496,
+          0.847
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 26.56,
+          "E": 23.48,
+          "S": 21.2,
+          "W": 13.98
+        },
+        "delay_arms": {
+          "N": 87.6,
+          "E": 98.4,
+          "S": 141.4,
+          "W": 72.6
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -50.5,
+            "ci95": 41.46,
+            "lo": -91.96,
+            "hi": -9.04
+          },
+          "veh": {
+            "mean": -56.52,
+            "ci95": 46.0,
+            "lo": -102.52,
+            "hi": -10.52
+          },
+          "ped": {
+            "mean": 1.57,
+            "ci95": 5.96,
+            "lo": -4.39,
+            "hi": 7.53
+          }
+        },
+        "diff_vs_act5": {
+          "person": {
+            "mean": 13.81,
+            "ci95": 41.46,
+            "lo": -27.65,
+            "hi": 55.27
+          },
+          "veh": {
+            "mean": 16.38,
+            "ci95": 46.0,
+            "lo": -29.62,
+            "hi": 62.38
+          },
+          "ped": {
+            "mean": -8.41,
+            "ci95": 5.96,
+            "lo": -14.37,
+            "hi": -2.45
+          }
+        },
+        "diff_vs_act3": {
+          "person": {
+            "mean": 17.0,
+            "ci95": 41.46,
+            "lo": -24.46,
+            "hi": 58.46
+          },
+          "veh": {
+            "mean": 20.83,
+            "ci95": 46.0,
+            "lo": -25.17,
+            "hi": 66.84
+          },
+          "ped": {
+            "mean": -16.16,
+            "ci95": 5.96,
+            "lo": -22.12,
+            "hi": -10.2
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      }
+    }
+  },
+  "robustness": {
+    "pm_dem_0.8x": {
+      "fixed": {
+        "n_runs": 3,
+        "person_delay_s": [
+          72.515,
+          6.61
+        ],
+        "veh_delay_s": [
+          72.044,
+          7.293
+        ],
+        "ped_mean_s": [
+          75.772,
+          3.612
+        ],
+        "ped_p95_s": [
+          150.333,
+          5.172
+        ],
+        "ped_over60_pct": [
+          58.543,
+          1.366
+        ],
+        "att_s": [
+          202.23,
+          7.3
+        ],
+        "throughput": [
+          2505.0,
+          38.807
+        ],
+        "spd_mean": [
+          23.26,
+          1.462
+        ],
+        "max_arm_delay_s": [
+          77.793,
+          9.306
+        ],
+        "jain_fairness": [
+          0.99,
+          0.002
+        ],
+        "stop_count": [
+          0.93,
+          0.075
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 28.02,
+          "E": 25.32,
+          "S": 23.94,
+          "W": 15.76
+        },
+        "delay_arms": {
+          "N": 73.2,
+          "E": 77.5,
+          "S": 75.7,
+          "W": 59.6
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "veh": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "ped": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": 4.17,
+            "ci95": 8.53,
+            "lo": -4.35,
+            "hi": 12.7
+          },
+          "veh": {
+            "mean": 5.33,
+            "ci95": 9.55,
+            "lo": -4.21,
+            "hi": 14.88
+          },
+          "ped": {
+            "mean": -3.84,
+            "ci95": 3.13,
+            "lo": -6.96,
+            "hi": -0.71
+          }
+        },
+        "beats_fixed_person": false,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "actuated_3s": {
+        "n_runs": 3,
+        "person_delay_s": [
+          68.339,
+          1.964
+        ],
+        "veh_delay_s": [
+          66.71,
+          2.343
+        ],
+        "ped_mean_s": [
+          79.609,
+          0.67
+        ],
+        "ped_p95_s": [
+          159.083,
+          2.361
+        ],
+        "ped_over60_pct": [
+          62.43,
+          0.797
+        ],
+        "att_s": [
+          196.901,
+          2.322
+        ],
+        "throughput": [
+          2518.667,
+          68.503
+        ],
+        "spd_mean": [
+          24.103,
+          0.158
+        ],
+        "max_arm_delay_s": [
+          68.957,
+          4.096
+        ],
+        "jain_fairness": [
+          0.999,
+          0.001
+        ],
+        "stop_count": [
+          0.873,
+          0.038
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 29.26,
+          "E": 27.36,
+          "S": 25.07,
+          "W": 14.73
+        },
+        "delay_arms": {
+          "N": 66.3,
+          "E": 65.4,
+          "S": 68.8,
+          "W": 65.8
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -4.17,
+            "ci95": 8.53,
+            "lo": -12.7,
+            "hi": 4.35
+          },
+          "veh": {
+            "mean": -5.33,
+            "ci95": 9.55,
+            "lo": -14.88,
+            "hi": 4.21
+          },
+          "ped": {
+            "mean": 3.84,
+            "ci95": 3.13,
+            "lo": 0.71,
+            "hi": 6.96
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "veh": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "ped": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "beats_fixed_person": false,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "dqn": {
+        "n_runs": 15,
+        "person_delay_s": [
+          68.34,
+          8.427
+        ],
+        "veh_delay_s": [
+          67.517,
+          8.764
+        ],
+        "ped_mean_s": [
+          74.032,
+          6.751
+        ],
+        "ped_p95_s": [
+          147.027,
+          31.443
+        ],
+        "ped_over60_pct": [
+          61.084,
+          5.592
+        ],
+        "att_s": [
+          197.704,
+          8.762
+        ],
+        "throughput": [
+          2494.667,
+          36.917
+        ],
+        "spd_mean": [
+          24.271,
+          1.023
+        ],
+        "max_arm_delay_s": [
+          72.787,
+          14.041
+        ],
+        "jain_fairness": [
+          0.996,
+          0.006
+        ],
+        "stop_count": [
+          0.931,
+          0.094
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 29.44,
+          "E": 27.51,
+          "S": 24.62,
+          "W": 15.52
+        },
+        "delay_arms": {
+          "N": 66.0,
+          "E": 66.5,
+          "S": 72.8,
+          "W": 62.9
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -4.17,
+            "ci95": 8.43,
+            "lo": -12.6,
+            "hi": 4.25
+          },
+          "veh": {
+            "mean": -4.53,
+            "ci95": 8.76,
+            "lo": -13.29,
+            "hi": 4.24
+          },
+          "ped": {
+            "mean": -1.74,
+            "ci95": 6.75,
+            "lo": -8.49,
+            "hi": 5.01
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": 0.0,
+            "ci95": 8.43,
+            "lo": -8.43,
+            "hi": 8.43
+          },
+          "veh": {
+            "mean": 0.81,
+            "ci95": 8.76,
+            "lo": -7.96,
+            "hi": 9.57
+          },
+          "ped": {
+            "mean": -5.58,
+            "ci95": 6.75,
+            "lo": -12.33,
+            "hi": 1.17
+          }
+        },
+        "beats_fixed_person": false,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "double": {
+        "n_runs": 15,
+        "person_delay_s": [
+          68.269,
+          6.816
+        ],
+        "veh_delay_s": [
+          67.508,
+          7.34
+        ],
+        "ped_mean_s": [
+          73.529,
+          3.609
+        ],
+        "ped_p95_s": [
+          148.96,
+          34.994
+        ],
+        "ped_over60_pct": [
+          60.139,
+          3.361
+        ],
+        "att_s": [
+          197.696,
+          7.339
+        ],
+        "throughput": [
+          2511.667,
+          10.403
+        ],
+        "spd_mean": [
+          24.191,
+          1.14
+        ],
+        "max_arm_delay_s": [
+          72.66,
+          9.15
+        ],
+        "jain_fairness": [
+          0.996,
+          0.003
+        ],
+        "stop_count": [
+          0.927,
+          0.063
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 29.08,
+          "E": 27.5,
+          "S": 24.65,
+          "W": 15.53
+        },
+        "delay_arms": {
+          "N": 68.0,
+          "E": 65.3,
+          "S": 72.3,
+          "W": 62.4
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -4.25,
+            "ci95": 6.82,
+            "lo": -11.06,
+            "hi": 2.57
+          },
+          "veh": {
+            "mean": -4.54,
+            "ci95": 7.34,
+            "lo": -11.88,
+            "hi": 2.8
+          },
+          "ped": {
+            "mean": -2.24,
+            "ci95": 3.61,
+            "lo": -5.85,
+            "hi": 1.37
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": -0.07,
+            "ci95": 6.82,
+            "lo": -6.89,
+            "hi": 6.75
+          },
+          "veh": {
+            "mean": 0.8,
+            "ci95": 7.34,
+            "lo": -6.54,
+            "hi": 8.14
+          },
+          "ped": {
+            "mean": -6.08,
+            "ci95": 3.61,
+            "lo": -9.69,
+            "hi": -2.47
+          }
+        },
+        "beats_fixed_person": false,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "dueling": {
+        "n_runs": 15,
+        "person_delay_s": [
+          68.523,
+          7.415
+        ],
+        "veh_delay_s": [
+          67.759,
+          8.051
+        ],
+        "ped_mean_s": [
+          73.809,
+          4.017
+        ],
+        "ped_p95_s": [
+          145.223,
+          26.933
+        ],
+        "ped_over60_pct": [
+          61.027,
+          4.117
+        ],
+        "att_s": [
+          197.946,
+          8.05
+        ],
+        "throughput": [
+          2512.533,
+          6.554
+        ],
+        "spd_mean": [
+          24.155,
+          1.18
+        ],
+        "max_arm_delay_s": [
+          73.513,
+          8.191
+        ],
+        "jain_fairness": [
+          0.996,
+          0.002
+        ],
+        "stop_count": [
+          0.93,
+          0.063
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 29.37,
+          "E": 27.26,
+          "S": 24.46,
+          "W": 15.54
+        },
+        "delay_arms": {
+          "N": 66.2,
+          "E": 67.3,
+          "S": 73.2,
+          "W": 62.4
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -3.99,
+            "ci95": 7.42,
+            "lo": -11.41,
+            "hi": 3.42
+          },
+          "veh": {
+            "mean": -4.28,
+            "ci95": 8.05,
+            "lo": -12.34,
+            "hi": 3.77
+          },
+          "ped": {
+            "mean": -1.96,
+            "ci95": 4.02,
+            "lo": -5.98,
+            "hi": 2.05
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": 0.18,
+            "ci95": 7.42,
+            "lo": -7.23,
+            "hi": 7.6
+          },
+          "veh": {
+            "mean": 1.05,
+            "ci95": 8.05,
+            "lo": -7.0,
+            "hi": 9.1
+          },
+          "ped": {
+            "mean": -5.8,
+            "ci95": 4.02,
+            "lo": -9.82,
+            "hi": -1.78
+          }
+        },
+        "beats_fixed_person": false,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      }
+    },
+    "pm_dem_1.2x": {
+      "fixed": {
+        "n_runs": 3,
+        "person_delay_s": [
+          475.32,
+          71.172
+        ],
+        "veh_delay_s": [
+          513.897,
+          78.18
+        ],
+        "ped_mean_s": [
+          75.091,
+          5.053
+        ],
+        "ped_p95_s": [
+          150.683,
+          10.363
+        ],
+        "ped_over60_pct": [
+          58.263,
+          2.094
+        ],
+        "att_s": [
+          644.313,
+          78.073
+        ],
+        "throughput": [
+          3109.0,
+          94.699
+        ],
+        "spd_mean": [
+          8.843,
+          1.155
+        ],
+        "max_arm_delay_s": [
+          792.89,
+          100.926
+        ],
+        "jain_fairness": [
+          0.762,
+          0.066
+        ],
+        "stop_count": [
+          9.47,
+          1.866
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 9.03,
+          "E": 6.22,
+          "S": 4.65,
+          "W": 15.46
+        },
+        "delay_arms": {
+          "N": 493.8,
+          "E": 633.8,
+          "S": 756.4,
+          "W": 61.9
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "veh": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "ped": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": 201.98,
+            "ci95": 52.31,
+            "lo": 149.67,
+            "hi": 254.29
+          },
+          "veh": {
+            "mean": 225.57,
+            "ci95": 53.18,
+            "lo": 172.39,
+            "hi": 278.75
+          },
+          "ped": {
+            "mean": -42.83,
+            "ci95": 47.84,
+            "lo": -90.67,
+            "hi": 5.0
+          }
+        },
+        "beats_fixed_person": false,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "actuated_3s": {
+        "n_runs": 3,
+        "person_delay_s": [
+          273.343,
+          115.491
+        ],
+        "veh_delay_s": [
+          288.323,
+          122.293
+        ],
+        "ped_mean_s": [
+          117.924,
+          45.12
+        ],
+        "ped_p95_s": [
+          247.4,
+          151.04
+        ],
+        "ped_over60_pct": [
+          72.987,
+          9.91
+        ],
+        "att_s": [
+          418.738,
+          122.435
+        ],
+        "throughput": [
+          3376.667,
+          480.925
+        ],
+        "spd_mean": [
+          14.513,
+          4.695
+        ],
+        "max_arm_delay_s": [
+          688.6,
+          219.683
+        ],
+        "jain_fairness": [
+          0.518,
+          0.109
+        ],
+        "stop_count": [
+          4.383,
+          1.491
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 23.35,
+          "E": 20.27,
+          "S": 4.68,
+          "W": 9.77
+        },
+        "delay_arms": {
+          "N": 112.4,
+          "E": 121.7,
+          "S": 688.6,
+          "W": 113.5
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -201.98,
+            "ci95": 52.31,
+            "lo": -254.29,
+            "hi": -149.67
+          },
+          "veh": {
+            "mean": -225.57,
+            "ci95": 53.18,
+            "lo": -278.75,
+            "hi": -172.39
+          },
+          "ped": {
+            "mean": 42.83,
+            "ci95": 47.84,
+            "lo": -5.0,
+            "hi": 90.67
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "veh": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "ped": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "dqn": {
+        "n_runs": 15,
+        "person_delay_s": [
+          444.119,
+          16.145
+        ],
+        "veh_delay_s": [
+          481.27,
+          17.921
+        ],
+        "ped_mean_s": [
+          58.441,
+          1.982
+        ],
+        "ped_p95_s": [
+          122.45,
+          2.036
+        ],
+        "ped_over60_pct": [
+          47.153,
+          1.349
+        ],
+        "att_s": [
+          611.503,
+          17.742
+        ],
+        "throughput": [
+          3218.867,
+          9.623
+        ],
+        "spd_mean": [
+          12.271,
+          0.646
+        ],
+        "max_arm_delay_s": [
+          1222.317,
+          53.92
+        ],
+        "jain_fairness": [
+          0.483,
+          0.028
+        ],
+        "stop_count": [
+          8.005,
+          0.072
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 18.25,
+          "E": 11.05,
+          "S": 3.64,
+          "W": 16.14
+        },
+        "delay_arms": {
+          "N": 175.5,
+          "E": 323.9,
+          "S": 1222.3,
+          "W": 59.3
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -19.03,
+            "ci95": 12.06,
+            "lo": -31.09,
+            "hi": -6.97
+          },
+          "veh": {
+            "mean": -19.12,
+            "ci95": 13.56,
+            "lo": -32.68,
+            "hi": -5.56
+          },
+          "ped": {
+            "mean": -16.65,
+            "ci95": 1.98,
+            "lo": -18.63,
+            "hi": -14.67
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": 199.68,
+            "ci95": 18.45,
+            "lo": 181.23,
+            "hi": 218.14
+          },
+          "veh": {
+            "mean": 223.64,
+            "ci95": 20.46,
+            "lo": 203.19,
+            "hi": 244.1
+          },
+          "ped": {
+            "mean": -59.48,
+            "ci95": 1.98,
+            "lo": -61.47,
+            "hi": -57.5
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": true,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 252,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "double": {
+        "n_runs": 15,
+        "person_delay_s": [
+          440.956,
+          17.771
+        ],
+        "veh_delay_s": [
+          477.784,
+          19.775
+        ],
+        "ped_mean_s": [
+          59.276,
+          2.648
+        ],
+        "ped_p95_s": [
+          122.983,
+          2.198
+        ],
+        "ped_over60_pct": [
+          48.0,
+          2.401
+        ],
+        "att_s": [
+          608.115,
+          19.581
+        ],
+        "throughput": [
+          3218.533,
+          9.435
+        ],
+        "spd_mean": [
+          12.181,
+          0.632
+        ],
+        "max_arm_delay_s": [
+          1213.526,
+          47.717
+        ],
+        "jain_fairness": [
+          0.486,
+          0.026
+        ],
+        "stop_count": [
+          7.909,
+          0.242
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 18.14,
+          "E": 10.8,
+          "S": 3.65,
+          "W": 16.13
+        },
+        "delay_arms": {
+          "N": 176.5,
+          "E": 326.8,
+          "S": 1213.5,
+          "W": 59.2
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -19.9,
+            "ci95": 13.47,
+            "lo": -33.37,
+            "hi": -6.43
+          },
+          "veh": {
+            "mean": -20.15,
+            "ci95": 15.21,
+            "lo": -35.36,
+            "hi": -4.94
+          },
+          "ped": {
+            "mean": -15.81,
+            "ci95": 2.65,
+            "lo": -18.46,
+            "hi": -13.17
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": 195.27,
+            "ci95": 20.3,
+            "lo": 174.97,
+            "hi": 215.57
+          },
+          "veh": {
+            "mean": 218.78,
+            "ci95": 22.55,
+            "lo": 196.23,
+            "hi": 241.32
+          },
+          "ped": {
+            "mean": -58.65,
+            "ci95": 2.65,
+            "lo": -61.3,
+            "hi": -56.0
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": true,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 497,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "dueling": {
+        "n_runs": 15,
+        "person_delay_s": [
+          449.209,
+          29.081
+        ],
+        "veh_delay_s": [
+          486.952,
+          31.854
+        ],
+        "ped_mean_s": [
+          59.229,
+          2.578
+        ],
+        "ped_p95_s": [
+          122.513,
+          1.478
+        ],
+        "ped_over60_pct": [
+          48.306,
+          2.789
+        ],
+        "att_s": [
+          617.166,
+          31.455
+        ],
+        "throughput": [
+          3225.667,
+          10.448
+        ],
+        "spd_mean": [
+          12.529,
+          0.453
+        ],
+        "max_arm_delay_s": [
+          1211.637,
+          36.986
+        ],
+        "jain_fairness": [
+          0.477,
+          0.01
+        ],
+        "stop_count": [
+          7.903,
+          0.221
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 19.25,
+          "E": 11.11,
+          "S": 3.61,
+          "W": 16.14
+        },
+        "delay_arms": {
+          "N": 160.0,
+          "E": 323.5,
+          "S": 1211.6,
+          "W": 59.1
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -14.38,
+            "ci95": 19.83,
+            "lo": -34.21,
+            "hi": 5.46
+          },
+          "veh": {
+            "mean": -13.91,
+            "ci95": 21.95,
+            "lo": -35.86,
+            "hi": 8.04
+          },
+          "ped": {
+            "mean": -15.86,
+            "ci95": 2.58,
+            "lo": -18.44,
+            "hi": -13.29
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": 205.01,
+            "ci95": 34.17,
+            "lo": 170.84,
+            "hi": 239.18
+          },
+          "veh": {
+            "mean": 229.59,
+            "ci95": 37.47,
+            "lo": 192.12,
+            "hi": 267.06
+          },
+          "ped": {
+            "mean": -58.7,
+            "ci95": 2.58,
+            "lo": -61.27,
+            "hi": -56.12
+          }
+        },
+        "beats_fixed_person": false,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 621,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      }
+    },
+    "pm_left_10": {
+      "fixed": {
+        "n_runs": 3,
+        "person_delay_s": [
+          235.698,
+          79.046
+        ],
+        "veh_delay_s": [
+          254.206,
+          87.747
+        ],
+        "ped_mean_s": [
+          75.68,
+          4.836
+        ],
+        "ped_p95_s": [
+          150.683,
+          8.731
+        ],
+        "ped_over60_pct": [
+          58.543,
+          2.377
+        ],
+        "att_s": [
+          384.635,
+          87.327
+        ],
+        "throughput": [
+          2893.333,
+          75.244
+        ],
+        "spd_mean": [
+          13.43,
+          3.662
+        ],
+        "max_arm_delay_s": [
+          475.59,
+          101.316
+        ],
+        "jain_fairness": [
+          0.687,
+          0.064
+        ],
+        "stop_count": [
+          4.0,
+          1.104
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 19.59,
+          "E": 12.34,
+          "S": 6.77,
+          "W": 15.04
+        },
+        "delay_arms": {
+          "N": 147.6,
+          "E": 294.0,
+          "S": 448.9,
+          "W": 63.8
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "veh": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "ped": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": 123.82,
+            "ci95": 129.27,
+            "lo": -5.45,
+            "hi": 253.09
+          },
+          "veh": {
+            "mean": 141.67,
+            "ci95": 137.48,
+            "lo": 4.19,
+            "hi": 279.15
+          },
+          "ped": {
+            "mean": -30.55,
+            "ci95": 58.88,
+            "lo": -89.43,
+            "hi": 28.32
+          }
+        },
+        "beats_fixed_person": false,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "actuated_3s": {
+        "n_runs": 3,
+        "person_delay_s": [
+          111.881,
+          50.954
+        ],
+        "veh_delay_s": [
+          112.535,
+          50.837
+        ],
+        "ped_mean_s": [
+          106.233,
+          55.314
+        ],
+        "ped_p95_s": [
+          245.533,
+          237.635
+        ],
+        "ped_over60_pct": [
+          69.373,
+          13.7
+        ],
+        "att_s": [
+          242.967,
+          51.029
+        ],
+        "throughput": [
+          3035.0,
+          357.158
+        ],
+        "spd_mean": [
+          18.73,
+          3.658
+        ],
+        "max_arm_delay_s": [
+          146.013,
+          62.472
+        ],
+        "jain_fairness": [
+          0.951,
+          0.132
+        ],
+        "stop_count": [
+          1.213,
+          0.386
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 25.25,
+          "E": 22.78,
+          "S": 15.99,
+          "W": 10.9
+        },
+        "delay_arms": {
+          "N": 95.2,
+          "E": 100.9,
+          "S": 146.0,
+          "W": 98.6
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -123.82,
+            "ci95": 129.27,
+            "lo": -253.09,
+            "hi": 5.45
+          },
+          "veh": {
+            "mean": -141.67,
+            "ci95": 137.48,
+            "lo": -279.15,
+            "hi": -4.19
+          },
+          "ped": {
+            "mean": 30.55,
+            "ci95": 58.88,
+            "lo": -28.32,
+            "hi": 89.43
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "veh": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "ped": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "beats_fixed_person": false,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "dqn": {
+        "n_runs": 15,
+        "person_delay_s": [
+          121.858,
+          25.703
+        ],
+        "veh_delay_s": [
+          127.498,
+          28.989
+        ],
+        "ped_mean_s": [
+          73.092,
+          3.327
+        ],
+        "ped_p95_s": [
+          145.487,
+          7.557
+        ],
+        "ped_over60_pct": [
+          58.529,
+          3.17
+        ],
+        "att_s": [
+          257.93,
+          28.989
+        ],
+        "throughput": [
+          3062.2,
+          39.342
+        ],
+        "spd_mean": [
+          18.468,
+          0.708
+        ],
+        "max_arm_delay_s": [
+          198.233,
+          69.251
+        ],
+        "jain_fairness": [
+          0.884,
+          0.057
+        ],
+        "stop_count": [
+          1.731,
+          0.602
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 23.29,
+          "E": 18.13,
+          "S": 18.06,
+          "W": 14.39
+        },
+        "delay_arms": {
+          "N": 110.1,
+          "E": 156.4,
+          "S": 161.4,
+          "W": 69.2
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -113.84,
+            "ci95": 25.7,
+            "lo": -139.54,
+            "hi": -88.14
+          },
+          "veh": {
+            "mean": -126.71,
+            "ci95": 28.99,
+            "lo": -155.7,
+            "hi": -97.72
+          },
+          "ped": {
+            "mean": -2.59,
+            "ci95": 3.33,
+            "lo": -5.92,
+            "hi": 0.74
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": 9.98,
+            "ci95": 25.7,
+            "lo": -15.73,
+            "hi": 35.68
+          },
+          "veh": {
+            "mean": 14.96,
+            "ci95": 28.99,
+            "lo": -14.03,
+            "hi": 43.95
+          },
+          "ped": {
+            "mean": -33.14,
+            "ci95": 3.33,
+            "lo": -36.47,
+            "hi": -29.81
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "double": {
+        "n_runs": 15,
+        "person_delay_s": [
+          104.382,
+          11.312
+        ],
+        "veh_delay_s": [
+          107.35,
+          12.668
+        ],
+        "ped_mean_s": [
+          78.715,
+          5.826
+        ],
+        "ped_p95_s": [
+          171.75,
+          35.648
+        ],
+        "ped_over60_pct": [
+          59.085,
+          1.367
+        ],
+        "att_s": [
+          237.781,
+          12.669
+        ],
+        "throughput": [
+          3065.6,
+          48.262
+        ],
+        "spd_mean": [
+          19.111,
+          0.721
+        ],
+        "max_arm_delay_s": [
+          144.825,
+          47.286
+        ],
+        "jain_fairness": [
+          0.941,
+          0.069
+        ],
+        "stop_count": [
+          1.317,
+          0.22
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 23.21,
+          "E": 19.66,
+          "S": 20.17,
+          "W": 13.4
+        },
+        "delay_arms": {
+          "N": 112.9,
+          "E": 133.9,
+          "S": 103.5,
+          "W": 77.1
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -131.32,
+            "ci95": 11.31,
+            "lo": -142.63,
+            "hi": -120.0
+          },
+          "veh": {
+            "mean": -146.85,
+            "ci95": 12.67,
+            "lo": -159.52,
+            "hi": -134.19
+          },
+          "ped": {
+            "mean": 3.04,
+            "ci95": 5.83,
+            "lo": -2.79,
+            "hi": 8.86
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": -7.5,
+            "ci95": 11.31,
+            "lo": -18.81,
+            "hi": 3.81
+          },
+          "veh": {
+            "mean": -5.18,
+            "ci95": 12.67,
+            "lo": -17.85,
+            "hi": 7.48
+          },
+          "ped": {
+            "mean": -27.52,
+            "ci95": 5.83,
+            "lo": -33.34,
+            "hi": -21.69
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "dueling": {
+        "n_runs": 15,
+        "person_delay_s": [
+          158.153,
+          65.995
+        ],
+        "veh_delay_s": [
+          167.88,
+          74.58
+        ],
+        "ped_mean_s": [
+          74.056,
+          8.513
+        ],
+        "ped_p95_s": [
+          147.493,
+          19.083
+        ],
+        "ped_over60_pct": [
+          58.513,
+          4.949
+        ],
+        "att_s": [
+          298.312,
+          74.578
+        ],
+        "throughput": [
+          3012.133,
+          103.999
+        ],
+        "spd_mean": [
+          19.025,
+          1.385
+        ],
+        "max_arm_delay_s": [
+          358.829,
+          226.285
+        ],
+        "jain_fairness": [
+          0.755,
+          0.192
+        ],
+        "stop_count": [
+          2.684,
+          1.587
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 26.33,
+          "E": 20.17,
+          "S": 15.07,
+          "W": 14.53
+        },
+        "delay_arms": {
+          "N": 84.5,
+          "E": 147.8,
+          "S": 324.3,
+          "W": 68.6
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -77.55,
+            "ci95": 66.0,
+            "lo": -143.54,
+            "hi": -11.55
+          },
+          "veh": {
+            "mean": -86.33,
+            "ci95": 74.58,
+            "lo": -160.91,
+            "hi": -11.75
+          },
+          "ped": {
+            "mean": -1.62,
+            "ci95": 8.51,
+            "lo": -10.14,
+            "hi": 6.89
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": 46.27,
+            "ci95": 66.0,
+            "lo": -19.72,
+            "hi": 112.27
+          },
+          "veh": {
+            "mean": 55.34,
+            "ci95": 74.58,
+            "lo": -19.23,
+            "hi": 129.93
+          },
+          "ped": {
+            "mean": -32.18,
+            "ci95": 8.51,
+            "lo": -40.69,
+            "hi": -23.66
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      }
+    },
+    "pm_left_20": {
+      "fixed": {
+        "n_runs": 3,
+        "person_delay_s": [
+          96.471,
+          30.7
+        ],
+        "veh_delay_s": [
+          98.898,
+          33.929
+        ],
+        "ped_mean_s": [
+          75.494,
+          3.561
+        ],
+        "ped_p95_s": [
+          150.333,
+          7.59
+        ],
+        "ped_over60_pct": [
+          58.683,
+          2.158
+        ],
+        "att_s": [
+          228.786,
+          34.029
+        ],
+        "throughput": [
+          3111.333,
+          24.51
+        ],
+        "spd_mean": [
+          20.097,
+          3.553
+        ],
+        "max_arm_delay_s": [
+          143.71,
+          94.799
+        ],
+        "jain_fairness": [
+          0.909,
+          0.145
+        ],
+        "stop_count": [
+          1.19,
+          0.326
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 27.07,
+          "E": 20.46,
+          "S": 17.54,
+          "W": 15.3
+        },
+        "delay_arms": {
+          "N": 79.2,
+          "E": 121.2,
+          "S": 124.7,
+          "W": 61.9
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "veh": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "ped": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": 5.69,
+            "ci95": 78.12,
+            "lo": -72.43,
+            "hi": 83.81
+          },
+          "veh": {
+            "mean": 8.7,
+            "ci95": 85.07,
+            "lo": -76.37,
+            "hi": 93.76
+          },
+          "ped": {
+            "mean": -20.29,
+            "ci95": 18.11,
+            "lo": -38.4,
+            "hi": -2.17
+          }
+        },
+        "beats_fixed_person": false,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "actuated_3s": {
+        "n_runs": 3,
+        "person_delay_s": [
+          90.781,
+          49.676
+        ],
+        "veh_delay_s": [
+          90.203,
+          53.502
+        ],
+        "ped_mean_s": [
+          95.781,
+          16.656
+        ],
+        "ped_p95_s": [
+          216.383,
+          190.766
+        ],
+        "ped_over60_pct": [
+          66.04,
+          17.484
+        ],
+        "att_s": [
+          220.096,
+          54.022
+        ],
+        "throughput": [
+          3056.667,
+          299.178
+        ],
+        "spd_mean": [
+          20.907,
+          5.18
+        ],
+        "max_arm_delay_s": [
+          94.273,
+          52.377
+        ],
+        "jain_fairness": [
+          0.999,
+          0.001
+        ],
+        "stop_count": [
+          1.017,
+          0.396
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 25.88,
+          "E": 24.18,
+          "S": 21.8,
+          "W": 11.77
+        },
+        "delay_arms": {
+          "N": 89.4,
+          "E": 89.5,
+          "S": 91.3,
+          "W": 90.4
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -5.69,
+            "ci95": 78.12,
+            "lo": -83.81,
+            "hi": 72.43
+          },
+          "veh": {
+            "mean": -8.7,
+            "ci95": 85.07,
+            "lo": -93.76,
+            "hi": 76.37
+          },
+          "ped": {
+            "mean": 20.29,
+            "ci95": 18.11,
+            "lo": 2.17,
+            "hi": 38.4
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "veh": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "ped": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "beats_fixed_person": false,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "dqn": {
+        "n_runs": 15,
+        "person_delay_s": [
+          70.278,
+          0.578
+        ],
+        "veh_delay_s": [
+          70.08,
+          0.644
+        ],
+        "ped_mean_s": [
+          71.984,
+          1.162
+        ],
+        "ped_p95_s": [
+          144.63,
+          3.843
+        ],
+        "ped_over60_pct": [
+          57.819,
+          0.481
+        ],
+        "att_s": [
+          199.969,
+          0.643
+        ],
+        "throughput": [
+          3132.6,
+          6.292
+        ],
+        "spd_mean": [
+          23.442,
+          0.094
+        ],
+        "max_arm_delay_s": [
+          74.559,
+          0.85
+        ],
+        "jain_fairness": [
+          0.997,
+          0.001
+        ],
+        "stop_count": [
+          0.955,
+          0.005
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 28.24,
+          "E": 26.06,
+          "S": 24.36,
+          "W": 15.11
+        },
+        "delay_arms": {
+          "N": 71.7,
+          "E": 72.1,
+          "S": 71.4,
+          "W": 64.1
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -26.19,
+            "ci95": 0.58,
+            "lo": -26.77,
+            "hi": -25.62
+          },
+          "veh": {
+            "mean": -28.82,
+            "ci95": 0.64,
+            "lo": -29.46,
+            "hi": -28.17
+          },
+          "ped": {
+            "mean": -3.51,
+            "ci95": 1.16,
+            "lo": -4.67,
+            "hi": -2.35
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": -20.5,
+            "ci95": 0.58,
+            "lo": -21.08,
+            "hi": -19.93
+          },
+          "veh": {
+            "mean": -20.12,
+            "ci95": 0.64,
+            "lo": -20.77,
+            "hi": -19.48
+          },
+          "ped": {
+            "mean": -23.8,
+            "ci95": 1.16,
+            "lo": -24.96,
+            "hi": -22.64
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": false,
+        "beats_act3_person": true,
+        "beats_fixed_both": true,
+        "beats_act5_both": false,
+        "beats_act3_both": true,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "double": {
+        "n_runs": 15,
+        "person_delay_s": [
+          70.761,
+          0.922
+        ],
+        "veh_delay_s": [
+          70.59,
+          1.151
+        ],
+        "ped_mean_s": [
+          72.243,
+          1.811
+        ],
+        "ped_p95_s": [
+          144.627,
+          4.36
+        ],
+        "ped_over60_pct": [
+          57.681,
+          0.841
+        ],
+        "att_s": [
+          200.481,
+          1.151
+        ],
+        "throughput": [
+          3133.267,
+          10.193
+        ],
+        "spd_mean": [
+          23.347,
+          0.224
+        ],
+        "max_arm_delay_s": [
+          76.681,
+          4.884
+        ],
+        "jain_fairness": [
+          0.995,
+          0.005
+        ],
+        "stop_count": [
+          0.956,
+          0.011
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 28.28,
+          "E": 25.6,
+          "S": 24.49,
+          "W": 15.01
+        },
+        "delay_arms": {
+          "N": 71.9,
+          "E": 74.4,
+          "S": 70.8,
+          "W": 64.4
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -25.71,
+            "ci95": 0.92,
+            "lo": -26.63,
+            "hi": -24.79
+          },
+          "veh": {
+            "mean": -28.31,
+            "ci95": 1.15,
+            "lo": -29.46,
+            "hi": -27.16
+          },
+          "ped": {
+            "mean": -3.25,
+            "ci95": 1.81,
+            "lo": -5.06,
+            "hi": -1.44
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": -20.02,
+            "ci95": 0.92,
+            "lo": -20.94,
+            "hi": -19.1
+          },
+          "veh": {
+            "mean": -19.61,
+            "ci95": 1.15,
+            "lo": -20.76,
+            "hi": -18.46
+          },
+          "ped": {
+            "mean": -23.54,
+            "ci95": 1.81,
+            "lo": -25.35,
+            "hi": -21.73
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": false,
+        "beats_act3_person": true,
+        "beats_fixed_both": true,
+        "beats_act5_both": false,
+        "beats_act3_both": true,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "dueling": {
+        "n_runs": 15,
+        "person_delay_s": [
+          79.782,
+          25.022
+        ],
+        "veh_delay_s": [
+          80.428,
+          27.681
+        ],
+        "ped_mean_s": [
+          74.192,
+          3.536
+        ],
+        "ped_p95_s": [
+          156.26,
+          25.08
+        ],
+        "ped_over60_pct": [
+          58.277,
+          2.326
+        ],
+        "att_s": [
+          210.315,
+          27.681
+        ],
+        "throughput": [
+          3115.8,
+          38.355
+        ],
+        "spd_mean": [
+          22.76,
+          1.672
+        ],
+        "max_arm_delay_s": [
+          99.984,
+          68.986
+        ],
+        "jain_fairness": [
+          0.975,
+          0.062
+        ],
+        "stop_count": [
+          1.147,
+          0.535
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 27.98,
+          "E": 25.37,
+          "S": 22.95,
+          "W": 14.74
+        },
+        "delay_arms": {
+          "N": 73.7,
+          "E": 77.6,
+          "S": 98.0,
+          "W": 66.7
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -16.69,
+            "ci95": 25.02,
+            "lo": -41.71,
+            "hi": 8.33
+          },
+          "veh": {
+            "mean": -18.47,
+            "ci95": 27.68,
+            "lo": -46.15,
+            "hi": 9.21
+          },
+          "ped": {
+            "mean": -1.3,
+            "ci95": 3.54,
+            "lo": -4.84,
+            "hi": 2.23
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": -11.0,
+            "ci95": 25.02,
+            "lo": -36.02,
+            "hi": 14.02
+          },
+          "veh": {
+            "mean": -9.77,
+            "ci95": 27.68,
+            "lo": -37.45,
+            "hi": 17.91
+          },
+          "ped": {
+            "mean": -21.59,
+            "ci95": 3.54,
+            "lo": -25.12,
+            "hi": -18.05
+          }
+        },
+        "beats_fixed_person": false,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      }
+    },
+    "pm_ped_0.5x": {
+      "fixed": {
+        "n_runs": 3,
+        "person_delay_s": [
+          134.744,
+          35.912
+        ],
+        "veh_delay_s": [
+          138.244,
+          38.275
+        ],
+        "ped_mean_s": [
+          74.228,
+          5.505
+        ],
+        "ped_p95_s": [
+          148.7,
+          2.905
+        ],
+        "ped_over60_pct": [
+          56.803,
+          4.179
+        ],
+        "att_s": [
+          268.438,
+          38.915
+        ],
+        "throughput": [
+          3048.333,
+          50.934
+        ],
+        "spd_mean": [
+          17.653,
+          2.855
+        ],
+        "max_arm_delay_s": [
+          230.257,
+          71.974
+        ],
+        "jain_fairness": [
+          0.797,
+          0.129
+        ],
+        "stop_count": [
+          1.68,
+          0.563
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 24.61,
+          "E": 18.79,
+          "S": 11.9,
+          "W": 15.31
+        },
+        "delay_arms": {
+          "N": 95.6,
+          "E": 150.0,
+          "S": 219.2,
+          "W": 62.1
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "veh": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "ped": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": 53.49,
+            "ci95": 43.23,
+            "lo": 10.27,
+            "hi": 96.72
+          },
+          "veh": {
+            "mean": 57.55,
+            "ci95": 45.49,
+            "lo": 12.06,
+            "hi": 103.04
+          },
+          "ped": {
+            "mean": -16.69,
+            "ci95": 8.45,
+            "lo": -25.14,
+            "hi": -8.24
+          }
+        },
+        "beats_fixed_person": false,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "actuated_3s": {
+        "n_runs": 3,
+        "person_delay_s": [
+          81.253,
+          12.77
+        ],
+        "veh_delay_s": [
+          80.694,
+          12.78
+        ],
+        "ped_mean_s": [
+          90.918,
+          12.66
+        ],
+        "ped_p95_s": [
+          180.033,
+          38.977
+        ],
+        "ped_over60_pct": [
+          66.527,
+          4.316
+        ],
+        "att_s": [
+          210.886,
+          11.996
+        ],
+        "throughput": [
+          3117.0,
+          45.335
+        ],
+        "spd_mean": [
+          21.64,
+          1.975
+        ],
+        "max_arm_delay_s": [
+          87.863,
+          24.338
+        ],
+        "jain_fairness": [
+          0.996,
+          0.012
+        ],
+        "stop_count": [
+          0.937,
+          0.076
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 27.01,
+          "E": 25.0,
+          "S": 21.87,
+          "W": 12.67
+        },
+        "delay_arms": {
+          "N": 78.1,
+          "E": 78.4,
+          "S": 85.3,
+          "W": 79.9
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -53.49,
+            "ci95": 43.23,
+            "lo": -96.72,
+            "hi": -10.27
+          },
+          "veh": {
+            "mean": -57.55,
+            "ci95": 45.49,
+            "lo": -103.04,
+            "hi": -12.06
+          },
+          "ped": {
+            "mean": 16.69,
+            "ci95": 8.45,
+            "lo": 8.24,
+            "hi": 25.14
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "veh": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "ped": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "dqn": {
+        "n_runs": 15,
+        "person_delay_s": [
+          74.875,
+          1.127
+        ],
+        "veh_delay_s": [
+          75.001,
+          1.089
+        ],
+        "ped_mean_s": [
+          72.712,
+          2.149
+        ],
+        "ped_p95_s": [
+          148.2,
+          3.451
+        ],
+        "ped_over60_pct": [
+          57.305,
+          1.589
+        ],
+        "att_s": [
+          205.193,
+          1.088
+        ],
+        "throughput": [
+          3124.467,
+          5.19
+        ],
+        "spd_mean": [
+          22.519,
+          0.213
+        ],
+        "max_arm_delay_s": [
+          84.067,
+          3.522
+        ],
+        "jain_fairness": [
+          0.992,
+          0.004
+        ],
+        "stop_count": [
+          0.967,
+          0.011
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 26.36,
+          "E": 25.17,
+          "S": 24.05,
+          "W": 14.49
+        },
+        "delay_arms": {
+          "N": 82.4,
+          "E": 76.9,
+          "S": 72.4,
+          "W": 67.6
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -59.87,
+            "ci95": 1.13,
+            "lo": -61.0,
+            "hi": -58.74
+          },
+          "veh": {
+            "mean": -63.24,
+            "ci95": 1.09,
+            "lo": -64.33,
+            "hi": -62.15
+          },
+          "ped": {
+            "mean": -1.52,
+            "ci95": 2.15,
+            "lo": -3.67,
+            "hi": 0.63
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": -6.38,
+            "ci95": 1.13,
+            "lo": -7.5,
+            "hi": -5.25
+          },
+          "veh": {
+            "mean": -5.69,
+            "ci95": 1.09,
+            "lo": -6.78,
+            "hi": -4.61
+          },
+          "ped": {
+            "mean": -18.21,
+            "ci95": 2.15,
+            "lo": -20.36,
+            "hi": -16.06
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": false,
+        "beats_act3_person": true,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": true,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "double": {
+        "n_runs": 15,
+        "person_delay_s": [
+          75.118,
+          1.088
+        ],
+        "veh_delay_s": [
+          75.213,
+          1.224
+        ],
+        "ped_mean_s": [
+          73.475,
+          3.147
+        ],
+        "ped_p95_s": [
+          148.113,
+          4.556
+        ],
+        "ped_over60_pct": [
+          57.529,
+          2.691
+        ],
+        "att_s": [
+          205.405,
+          1.225
+        ],
+        "throughput": [
+          3124.333,
+          9.736
+        ],
+        "spd_mean": [
+          22.527,
+          0.247
+        ],
+        "max_arm_delay_s": [
+          83.585,
+          5.05
+        ],
+        "jain_fairness": [
+          0.991,
+          0.007
+        ],
+        "stop_count": [
+          0.972,
+          0.023
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 26.86,
+          "E": 24.62,
+          "S": 24.02,
+          "W": 14.6
+        },
+        "delay_arms": {
+          "N": 80.1,
+          "E": 80.0,
+          "S": 72.9,
+          "W": 67.3
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -59.63,
+            "ci95": 1.09,
+            "lo": -60.72,
+            "hi": -58.54
+          },
+          "veh": {
+            "mean": -63.03,
+            "ci95": 1.22,
+            "lo": -64.25,
+            "hi": -61.81
+          },
+          "ped": {
+            "mean": -0.75,
+            "ci95": 3.15,
+            "lo": -3.9,
+            "hi": 2.39
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": -6.14,
+            "ci95": 1.09,
+            "lo": -7.22,
+            "hi": -5.05
+          },
+          "veh": {
+            "mean": -5.48,
+            "ci95": 1.22,
+            "lo": -6.71,
+            "hi": -4.26
+          },
+          "ped": {
+            "mean": -17.44,
+            "ci95": 3.15,
+            "lo": -20.59,
+            "hi": -14.3
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": false,
+        "beats_act3_person": true,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": true,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "dueling": {
+        "n_runs": 15,
+        "person_delay_s": [
+          74.377,
+          1.015
+        ],
+        "veh_delay_s": [
+          74.519,
+          1.184
+        ],
+        "ped_mean_s": [
+          71.918,
+          2.739
+        ],
+        "ped_p95_s": [
+          147.993,
+          5.08
+        ],
+        "ped_over60_pct": [
+          56.778,
+          2.596
+        ],
+        "att_s": [
+          204.711,
+          1.183
+        ],
+        "throughput": [
+          3126.267,
+          6.272
+        ],
+        "spd_mean": [
+          22.612,
+          0.212
+        ],
+        "max_arm_delay_s": [
+          80.588,
+          4.011
+        ],
+        "jain_fairness": [
+          0.994,
+          0.005
+        ],
+        "stop_count": [
+          0.968,
+          0.025
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 27.17,
+          "E": 25.23,
+          "S": 23.51,
+          "W": 14.54
+        },
+        "delay_arms": {
+          "N": 77.3,
+          "E": 75.9,
+          "S": 75.9,
+          "W": 67.6
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -60.37,
+            "ci95": 1.01,
+            "lo": -61.38,
+            "hi": -59.35
+          },
+          "veh": {
+            "mean": -63.73,
+            "ci95": 1.18,
+            "lo": -64.91,
+            "hi": -62.54
+          },
+          "ped": {
+            "mean": -2.31,
+            "ci95": 2.74,
+            "lo": -5.05,
+            "hi": 0.43
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": -6.88,
+            "ci95": 1.01,
+            "lo": -7.89,
+            "hi": -5.86
+          },
+          "veh": {
+            "mean": -6.18,
+            "ci95": 1.18,
+            "lo": -7.36,
+            "hi": -4.99
+          },
+          "ped": {
+            "mean": -19.0,
+            "ci95": 2.74,
+            "lo": -21.74,
+            "hi": -16.26
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": false,
+        "beats_act3_person": true,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": true,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      }
+    },
+    "pm_ped_2.0x": {
+      "fixed": {
+        "n_runs": 3,
+        "person_delay_s": [
+          222.571,
+          63.902
+        ],
+        "veh_delay_s": [
+          251.527,
+          76.645
+        ],
+        "ped_mean_s": [
+          97.392,
+          12.636
+        ],
+        "ped_p95_s": [
+          305.017,
+          2.547
+        ],
+        "ped_over60_pct": [
+          60.347,
+          4.975
+        ],
+        "att_s": [
+          381.664,
+          75.447
+        ],
+        "throughput": [
+          2706.667,
+          130.926
+        ],
+        "spd_mean": [
+          13.053,
+          2.496
+        ],
+        "max_arm_delay_s": [
+          419.917,
+          72.201
+        ],
+        "jain_fairness": [
+          0.797,
+          0.112
+        ],
+        "stop_count": [
+          3.1,
+          0.8
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 20.66,
+          "E": 12.8,
+          "S": 8.36,
+          "W": 10.4
+        },
+        "delay_arms": {
+          "N": 162.8,
+          "E": 303.0,
+          "S": 386.6,
+          "W": 111.6
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "veh": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "ped": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": 142.01,
+            "ci95": 117.3,
+            "lo": 24.71,
+            "hi": 259.31
+          },
+          "veh": {
+            "mean": 174.63,
+            "ci95": 126.49,
+            "lo": 48.15,
+            "hi": 301.12
+          },
+          "ped": {
+            "mean": -136.49,
+            "ci95": 591.72,
+            "lo": -728.21,
+            "hi": 455.24
+          }
+        },
+        "beats_fixed_person": false,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "actuated_3s": {
+        "n_runs": 3,
+        "person_delay_s": [
+          94.141,
+          14.923
+        ],
+        "veh_delay_s": [
+          93.371,
+          22.375
+        ],
+        "ped_mean_s": [
+          233.878,
+          586.983
+        ],
+        "ped_p95_s": [
+          488.05,
+          1265.199
+        ],
+        "ped_over60_pct": [
+          76.39,
+          35.19
+        ],
+        "att_s": [
+          223.305,
+          17.375
+        ],
+        "throughput": [
+          2239.0,
+          3793.1
+        ],
+        "spd_mean": [
+          13.79,
+          26.896
+        ],
+        "max_arm_delay_s": [
+          924.37,
+          3480.998
+        ],
+        "jain_fairness": [
+          0.985,
+          0.031
+        ],
+        "stop_count": [
+          3.207,
+          9.302
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 18.06,
+          "E": 16.57,
+          "S": 12.42,
+          "W": 8.12
+        },
+        "delay_arms": {
+          "N": 852.6,
+          "E": 876.6,
+          "S": 924.4,
+          "W": 840.9
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -142.01,
+            "ci95": 117.3,
+            "lo": -259.31,
+            "hi": -24.71
+          },
+          "veh": {
+            "mean": -174.63,
+            "ci95": 126.49,
+            "lo": -301.12,
+            "hi": -48.15
+          },
+          "ped": {
+            "mean": 136.49,
+            "ci95": 591.72,
+            "lo": -455.24,
+            "hi": 728.21
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "veh": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          },
+          "ped": {
+            "mean": 0.0,
+            "ci95": 0.0,
+            "lo": 0.0,
+            "hi": 0.0
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 635,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "dqn": {
+        "n_runs": 15,
+        "person_delay_s": [
+          169.898,
+          126.884
+        ],
+        "veh_delay_s": [
+          187.631,
+          147.531
+        ],
+        "ped_mean_s": [
+          93.235,
+          38.341
+        ],
+        "ped_p95_s": [
+          239.307,
+          154.644
+        ],
+        "ped_over60_pct": [
+          58.306,
+          4.82
+        ],
+        "att_s": [
+          317.767,
+          147.529
+        ],
+        "throughput": [
+          2912.0,
+          336.703
+        ],
+        "spd_mean": [
+          17.827,
+          3.693
+        ],
+        "max_arm_delay_s": [
+          236.596,
+          160.175
+        ],
+        "jain_fairness": [
+          0.941,
+          0.087
+        ],
+        "stop_count": [
+          2.243,
+          1.414
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 22.66,
+          "E": 18.14,
+          "S": 18.2,
+          "W": 12.31
+        },
+        "delay_arms": {
+          "N": 166.3,
+          "E": 215.7,
+          "S": 215.7,
+          "W": 143.2
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -52.67,
+            "ci95": 126.88,
+            "lo": -179.56,
+            "hi": 74.21
+          },
+          "veh": {
+            "mean": -63.9,
+            "ci95": 147.53,
+            "lo": -211.43,
+            "hi": 83.64
+          },
+          "ped": {
+            "mean": -4.16,
+            "ci95": 38.34,
+            "lo": -42.5,
+            "hi": 34.18
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": 105.03,
+            "ci95": 201.74,
+            "lo": -96.72,
+            "hi": 306.77
+          },
+          "veh": {
+            "mean": 128.29,
+            "ci95": 235.12,
+            "lo": -106.83,
+            "hi": 363.41
+          },
+          "ped": {
+            "mean": -140.64,
+            "ci95": 38.34,
+            "lo": -178.98,
+            "hi": -102.3
+          }
+        },
+        "beats_fixed_person": false,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "double": {
+        "n_runs": 15,
+        "person_delay_s": [
+          134.762,
+          23.975
+        ],
+        "veh_delay_s": [
+          145.449,
+          27.442
+        ],
+        "ped_mean_s": [
+          88.564,
+          9.328
+        ],
+        "ped_p95_s": [
+          234.43,
+          42.422
+        ],
+        "ped_over60_pct": [
+          58.535,
+          1.973
+        ],
+        "att_s": [
+          275.587,
+          27.446
+        ],
+        "throughput": [
+          2973.4,
+          65.376
+        ],
+        "spd_mean": [
+          18.057,
+          1.051
+        ],
+        "max_arm_delay_s": [
+          201.183,
+          28.253
+        ],
+        "jain_fairness": [
+          0.936,
+          0.037
+        ],
+        "stop_count": [
+          1.861,
+          0.292
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 23.62,
+          "E": 18.46,
+          "S": 18.0,
+          "W": 12.14
+        },
+        "delay_arms": {
+          "N": 120.9,
+          "E": 176.2,
+          "S": 175.4,
+          "W": 99.4
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -87.81,
+            "ci95": 23.98,
+            "lo": -111.78,
+            "hi": -63.83
+          },
+          "veh": {
+            "mean": -106.08,
+            "ci95": 27.44,
+            "lo": -133.52,
+            "hi": -78.64
+          },
+          "ped": {
+            "mean": -8.83,
+            "ci95": 9.33,
+            "lo": -18.16,
+            "hi": 0.5
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": 59.88,
+            "ci95": 35.2,
+            "lo": 24.68,
+            "hi": 95.09
+          },
+          "veh": {
+            "mean": 75.0,
+            "ci95": 40.36,
+            "lo": 34.64,
+            "hi": 115.35
+          },
+          "ped": {
+            "mean": -145.31,
+            "ci95": 9.33,
+            "lo": -154.64,
+            "hi": -135.99
+          }
+        },
+        "beats_fixed_person": true,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 0,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      },
+      "dueling": {
+        "n_runs": 15,
+        "person_delay_s": [
+          181.075,
+          89.632
+        ],
+        "veh_delay_s": [
+          201.875,
+          104.191
+        ],
+        "ped_mean_s": [
+          127.437,
+          97.864
+        ],
+        "ped_p95_s": [
+          330.307,
+          282.997
+        ],
+        "ped_over60_pct": [
+          60.506,
+          9.523
+        ],
+        "att_s": [
+          332.053,
+          104.271
+        ],
+        "throughput": [
+          2698.2,
+          633.336
+        ],
+        "spd_mean": [
+          15.348,
+          6.199
+        ],
+        "max_arm_delay_s": [
+          542.863,
+          572.076
+        ],
+        "jain_fairness": [
+          0.884,
+          0.087
+        ],
+        "stop_count": [
+          3.234,
+          2.107
+        ],
+        "shield_rate_pct": 0.0,
+        "spd_arms": {
+          "N": 20.97,
+          "E": 15.43,
+          "S": 14.02,
+          "W": 10.97
+        },
+        "delay_arms": {
+          "N": 357.7,
+          "E": 446.3,
+          "S": 507.2,
+          "W": 335.0
+        },
+        "diff_vs_fixed": {
+          "person": {
+            "mean": -38.78,
+            "ci95": 94.32,
+            "lo": -133.1,
+            "hi": 55.54
+          },
+          "veh": {
+            "mean": -46.36,
+            "ci95": 110.04,
+            "lo": -156.39,
+            "hi": 63.68
+          },
+          "ped": {
+            "mean": 30.05,
+            "ci95": 97.86,
+            "lo": -67.82,
+            "hi": 127.91
+          }
+        },
+        "diff_vs_act5": null,
+        "diff_vs_act3": {
+          "person": {
+            "mean": 126.49,
+            "ci95": 150.12,
+            "lo": -23.64,
+            "hi": 276.61
+          },
+          "veh": {
+            "mean": 153.51,
+            "ci95": 169.58,
+            "lo": -16.06,
+            "hi": 323.09
+          },
+          "ped": {
+            "mean": -106.44,
+            "ci95": 97.86,
+            "lo": -204.31,
+            "hi": -8.58
+          }
+        },
+        "beats_fixed_person": false,
+        "beats_act5_person": false,
+        "beats_act3_person": false,
+        "beats_fixed_both": false,
+        "beats_act5_both": false,
+        "beats_act3_both": false,
+        "unfinished_v": 1254,
+        "uncrossed_p": 0,
+        "collisions": 0,
+        "teleports": 0
+      }
+    }
+  }
+}

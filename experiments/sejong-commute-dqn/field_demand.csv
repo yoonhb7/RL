@@ -1,0 +1,13 @@
+﻿period,arm,vehicles_per_hour,status
+am,N,1280,fitted
+am,E,1000,fitted
+am,S,560,fitted
+am,W,560,retained_unidentified
+pm,N,860,fitted
+pm,E,760,fitted
+pm,S,1000,fitted
+pm,W,700,fitted
+night,N,900,fitted
+night,E,940,fitted
+night,S,360,fitted
+night,W,160,retained_unidentified

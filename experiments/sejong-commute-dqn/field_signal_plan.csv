@@ -1,0 +1,13 @@
+﻿period,arm,crossing,vehicle_green,yellow,ped_G,ped_P,ped_lead,post_red
+night,N,W,31,4,12,17,2,0
+night,S,E,30,4,10,17,3,0
+night,E,N,37,4,10,21,3,0
+night,W,S,35,4,12,20,3,1
+am,N,W,45,4,12,17,2,0
+am,S,E,30,4,10,17,3,0
+am,E,N,43,4,10,21,3,0
+am,W,S,35,4,12,20,3,1
+pm,N,W,31,4,12,17,2,0
+pm,S,E,42,4,10,17,3,0
+pm,E,N,34,4,10,21,3,0
+pm,W,S,46,4,12,20,3,1

@@ -97,6 +97,9 @@ def render_period(period, rows, observed):
 
 def write_report(data):
     payload = json.loads(data.read_text(encoding="utf-8"))
+    notice = ("서울시 2026년 10월 차로 길이와 연결을 반영한 도로망에서 학습·평가한 결과."
+              if "network_sha256" in payload else
+              "차로 길이를 갱신하기 전에 학습한 정책과 도로망으로 실시한 시범 평가.")
     rows = payload["episodes"]
     periods = payload["periods"]
     sections = [render_period(period, [row for row in rows if row["period"] == period],
@@ -109,7 +112,7 @@ def write_report(data):
 <style>{CSS}</style></head><body><main><header>
 <h1>어린이대공원역 사거리 시뮬레이션 평가표</h1>
 <p>총 {len(rows)}회 · 기존 보상 A · 학습 시드 {train_seeds} · 수요 시드 {demand_seeds}</p>
-<p class="notice">기존 학습 정책을 그대로 적용한 시범 평가. 새 차량 장기 지체 보상과 통합 모형 재보정은 본실험에서 진행한다.</p>
+<p class="notice">{notice}</p>
 <nav aria-label="평가표 이동">{navigation}<a href="{escape(data.name)}" download>실행별 원자료 JSON</a><button onclick="print()">인쇄 · PDF 저장</button></nav>
 </header>{''.join(sections)}<footer><h2>지표 읽는 법</h2><ul>
 <li>평균 통행시간은 예정 출발부터 도착까지로 진입 전 대기를 포함한다. 정리 후 미도착이 있는 실행이 하나라도 있으면 해당 제어기의 전체 평균 통행시간·정지 지표는 공란이다.</li>

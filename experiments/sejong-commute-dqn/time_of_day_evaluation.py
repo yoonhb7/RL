@@ -12,7 +12,7 @@ import sys
 from uuid import uuid4
 
 from pm_comparison import measure
-from run import ALGORITHMS, BASELINES, DEMAND_SEEDS, TRAIN_SEEDS
+from run import ALGORITHMS, BASELINES, DEMAND_SEEDS, STUDY, TRAIN_SEEDS, schema
 from scenario import ARMS, RATES, ROOT, SITE_PERIODS, calibration
 
 
@@ -63,8 +63,8 @@ def launch_group(out, tasks):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--study", type=Path, default=ROOT / "results/commute-v1")
-    parser.add_argument("--out", type=Path, default=ROOT / "results/time-of-day-performance")
+    parser.add_argument("--study", type=Path, default=STUDY)
+    parser.add_argument("--out", type=Path, default=ROOT / "results/time-of-day-performance-cits-202610")
     parser.add_argument("--period", choices=SITE_PERIODS, nargs="+", default=SITE_PERIODS)
     parser.add_argument("--train-seeds", type=int, nargs="+", default=TRAIN_SEEDS)
     parser.add_argument("--demand-seeds", type=int, nargs="+", default=DEMAND_SEEDS)
@@ -88,7 +88,8 @@ def main():
         for seed in args.train_seeds:
             model = args.study.resolve() / f"{policy}-A-{seed}/model.pt"
             if not model.is_file():
-                parser.error(f"Missing checkpoint: {model}")
+                parser.error(f"Missing checkpoint: {model}. Train with run.py benchmark "
+                             f"--out {args.study}, or pass the new study directory via --study.")
             controllers.append((policy, model, seed))
 
     out = args.out.resolve()
@@ -112,7 +113,8 @@ def main():
                               row["tr_seed"] or 0, row["demand_seed"]))
     observed = {period: {arm: float(calibration[period, arm]["observed_kmh"])
                          for arm in ARMS} for period in args.period}
-    payload = {"periods": list(args.period), "observed_kmh": observed, "episodes": rows}
+    payload = {"periods": list(args.period), "observed_kmh": observed, "episodes": rows,
+               "network_sha256": schema()["net_sha256"]}
     data = out / "episodes.json"
     temporary = data.with_suffix(f".{uuid4().hex}.tmp")
     temporary.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")

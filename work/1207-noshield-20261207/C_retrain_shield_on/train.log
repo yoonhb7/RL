@@ -1,0 +1,140 @@
+=== [V2 Controlled DQN 3-Variant Study] Training 45 models (DQN / Double / Dueling x AM/PM/NIGHT x 5 seeds, 60 eps, 3s aligned, 40D V2I, Uniform Replay) ===
+/home/oper/anaconda3/lib/python3.12/site-packages/torch/autograd/graph.py:841: UserWarning: CUDA initialization: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 804: forward compatibility was attempted on non supported HW (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/oper/anaconda3/lib/python3.12/site-packages/torch/autograd/graph.py:841: UserWarning: CUDA initialization: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 804: forward compatibility was attempted on non supported HW (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/oper/anaconda3/lib/python3.12/site-packages/torch/autograd/graph.py:841: UserWarning: CUDA initialization: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 804: forward compatibility was attempted on non supported HW (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/oper/anaconda3/lib/python3.12/site-packages/torch/autograd/graph.py:841: UserWarning: CUDA initialization: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 804: forward compatibility was attempted on non supported HW (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/oper/anaconda3/lib/python3.12/site-packages/torch/autograd/graph.py:841: UserWarning: CUDA initialization: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 804: forward compatibility was attempted on non supported HW (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/oper/anaconda3/lib/python3.12/site-packages/torch/autograd/graph.py:841: UserWarning: CUDA initialization: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 804: forward compatibility was attempted on non supported HW (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/oper/anaconda3/lib/python3.12/site-packages/torch/autograd/graph.py:841: UserWarning: CUDA initialization: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 804: forward compatibility was attempted on non supported HW (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/oper/anaconda3/lib/python3.12/site-packages/torch/autograd/graph.py:841: UserWarning: CUDA initialization: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 804: forward compatibility was attempted on non supported HW (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/oper/anaconda3/lib/python3.12/site-packages/torch/autograd/graph.py:841: UserWarning: CUDA initialization: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 804: forward compatibility was attempted on non supported HW (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/oper/anaconda3/lib/python3.12/site-packages/torch/autograd/graph.py:841: UserWarning: CUDA initialization: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 804: forward compatibility was attempted on non supported HW (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/oper/anaconda3/lib/python3.12/site-packages/torch/autograd/graph.py:841: UserWarning: CUDA initialization: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 804: forward compatibility was attempted on non supported HW (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/oper/anaconda3/lib/python3.12/site-packages/torch/autograd/graph.py:841: UserWarning: CUDA initialization: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 804: forward compatibility was attempted on non supported HW (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/oper/anaconda3/lib/python3.12/site-packages/torch/autograd/graph.py:841: UserWarning: CUDA initialization: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 804: forward compatibility was attempted on non supported HW (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/oper/anaconda3/lib/python3.12/site-packages/torch/autograd/graph.py:841: UserWarning: CUDA initialization: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 804: forward compatibility was attempted on non supported HW (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/oper/anaconda3/lib/python3.12/site-packages/torch/autograd/graph.py:841: UserWarning: CUDA initialization: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 804: forward compatibility was attempted on non supported HW (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/oper/anaconda3/lib/python3.12/site-packages/torch/autograd/graph.py:841: UserWarning: CUDA initialization: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 804: forward compatibility was attempted on non supported HW (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/oper/anaconda3/lib/python3.12/site-packages/torch/autograd/graph.py:841: UserWarning: CUDA initialization: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 804: forward compatibility was attempted on non supported HW (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/oper/anaconda3/lib/python3.12/site-packages/torch/autograd/graph.py:841: UserWarning: CUDA initialization: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 804: forward compatibility was attempted on non supported HW (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/oper/anaconda3/lib/python3.12/site-packages/torch/autograd/graph.py:841: UserWarning: CUDA initialization: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 804: forward compatibility was attempted on non supported HW (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/oper/anaconda3/lib/python3.12/site-packages/torch/autograd/graph.py:841: UserWarning: CUDA initialization: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 804: forward compatibility was attempted on non supported HW (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/oper/anaconda3/lib/python3.12/site-packages/torch/autograd/graph.py:841: UserWarning: CUDA initialization: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 804: forward compatibility was attempted on non supported HW (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/oper/anaconda3/lib/python3.12/site-packages/torch/autograd/graph.py:841: UserWarning: CUDA initialization: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 804: forward compatibility was attempted on non supported HW (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/oper/anaconda3/lib/python3.12/site-packages/torch/autograd/graph.py:841: UserWarning: CUDA initialization: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 804: forward compatibility was attempted on non supported HW (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  [ 1/45] pm_double_s42      | best_ep=40 | val_score= 73.83 | upd=12131 | 124.5s
+  [ 2/45] pm_dqn_s44         | best_ep=60 | val_score= 71.91 | upd=12131 | 147.2s
+  [ 3/45] am_dqn_s46         | best_ep=60 | val_score= 79.66 | upd=12126 | 151.0s
+  [ 4/45] pm_dqn_s45         | best_ep=58 | val_score= 76.57 | upd=12131 | 152.5s
+  [ 5/45] pm_dqn_s46         | best_ep=46 | val_score= 74.71 | upd=12131 | 154.7s
+  [ 6/45] pm_double_s44      | best_ep=46 | val_score= 72.47 | upd=12128 | 158.5s
+  [ 7/45] pm_double_s43      | best_ep=58 | val_score= 75.27 | upd=12132 | 159.4s
+  [ 8/45] pm_dqn_s43         | best_ep=58 | val_score= 75.93 | upd=12132 | 159.9s
+  [ 9/45] pm_dqn_s42         | best_ep=40 | val_score= 74.23 | upd=12126 | 160.6s
+  [10/45] am_double_s43      | best_ep=60 | val_score= 79.58 | upd=12127 | 161.4s
+  [11/45] am_dueling_s46     | best_ep=58 | val_score= 81.02 | upd=12127 | 163.7s
+  [12/45] am_dqn_s42         | best_ep=52 | val_score= 78.66 | upd=12128 | 164.0s
+  [13/45] am_double_s46      | best_ep=58 | val_score= 78.99 | upd=12126 | 165.3s
+  [14/45] am_dqn_s44         | best_ep=46 | val_score= 79.76 | upd=12127 | 170.1s
+  [15/45] am_double_s45      | best_ep=60 | val_score= 78.59 | upd=12130 | 170.2s
+  [16/45] am_double_s42      | best_ep=60 | val_score= 78.83 | upd=12126 | 172.7s
+  [17/45] am_dqn_s45         | best_ep=60 | val_score= 80.25 | upd=12128 | 172.9s
+  [18/45] am_dueling_s45     | best_ep=52 | val_score= 79.95 | upd=12124 | 173.5s
+  [19/45] am_dqn_s43         | best_ep=46 | val_score= 81.11 | upd=12130 | 173.9s
+  [20/45] am_double_s44      | best_ep=60 | val_score= 82.29 | upd=12129 | 174.1s
+  [21/45] am_dueling_s42     | best_ep=58 | val_score= 78.41 | upd=12131 | 175.0s
+  [22/45] am_dueling_s44     | best_ep=58 | val_score= 81.59 | upd=12128 | 176.6s
+  [23/45] am_dueling_s43     | best_ep=60 | val_score= 79.74 | upd=12126 | 176.8s
+  [24/45] night_double_s46   | best_ep=60 | val_score= 63.78 | upd=12160 | 76.7s
+  [25/45] night_dqn_s44      | best_ep=52 | val_score= 62.97 | upd=12157 | 91.8s
+  [26/45] night_dqn_s46      | best_ep=46 | val_score= 62.57 | upd=12158 | 90.5s
+  [27/45] night_double_s42   | best_ep=52 | val_score= 62.61 | upd=12159 | 91.1s
+  [28/45] night_dqn_s43      | best_ep=40 | val_score= 63.17 | upd=12160 | 96.3s
+  [29/45] night_dqn_s42      | best_ep=46 | val_score= 63.55 | upd=12159 | 98.0s
+  [30/45] night_dueling_s43  | best_ep=60 | val_score= 62.33 | upd=12159 | 84.3s
+  [31/45] night_dqn_s45      | best_ep=52 | val_score= 62.78 | upd=12159 | 99.3s
+  [32/45] night_double_s43   | best_ep=52 | val_score= 62.13 | upd=12161 | 95.1s
+  [33/45] night_dueling_s42  | best_ep=60 | val_score= 63.31 | upd=12158 | 92.7s
+  [34/45] night_double_s45   | best_ep=60 | val_score= 62.81 | upd=12159 | 94.0s
+  [35/45] night_double_s44   | best_ep=46 | val_score= 62.23 | upd=12160 | 96.5s
+  [36/45] night_dueling_s45  | best_ep=46 | val_score= 63.04 | upd=12159 | 92.3s
+  [37/45] night_dueling_s44  | best_ep=52 | val_score= 62.96 | upd=12161 | 94.1s
+  [38/45] night_dueling_s46  | best_ep=60 | val_score= 62.62 | upd=12156 | 92.8s
+  [39/45] pm_double_s45      | best_ep=52 | val_score= 76.43 | upd=12133 | 146.1s
+  [40/45] pm_dueling_s44     | best_ep=58 | val_score= 75.19 | upd=12131 | 118.4s
+  [41/45] pm_double_s46      | best_ep=58 | val_score= 72.84 | upd=12127 | 133.4s
+  [42/45] pm_dueling_s43     | best_ep=58 | val_score= 73.48 | upd=12129 | 129.4s
+  [43/45] pm_dueling_s42     | best_ep=52 | val_score= 75.94 | upd=12131 | 133.2s
+  [44/45] pm_dueling_s45     | best_ep=46 | val_score= 73.59 | upd=12132 | 130.6s
+  [45/45] pm_dueling_s46     | best_ep=40 | val_score= 75.12 | upd=12131 | 130.2s
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+=== V2 DQN 3-Variant Training Complete in 289.8s ===
+exit 0

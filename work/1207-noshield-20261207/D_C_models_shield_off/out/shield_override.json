@@ -1,0 +1,4 @@
+{
+  "source_commit": "dc7b2ae",
+  "apply_safe_rl_shield": "no-op (returns agent action, never fires)"
+}

@@ -1,0 +1,1428 @@
+=== [V2 DQN 3-Variant Eval] Running 576 Unseen Test & Robustness Episodes ===
+  [ 30/576] evaluated (7.1s)
+  [ 60/576] evaluated (10.6s)
+  [ 90/576] evaluated (14.1s)
+  [120/576] evaluated (19.4s)
+  [150/576] evaluated (23.2s)
+  [180/576] evaluated (26.2s)
+  [210/576] evaluated (28.4s)
+  [240/576] evaluated (31.2s)
+  [270/576] evaluated (33.5s)
+  [300/576] evaluated (36.7s)
+  [330/576] evaluated (44.9s)
+  [360/576] evaluated (55.0s)
+  [390/576] evaluated (58.8s)
+  [420/576] evaluated (62.3s)
+  [450/576] evaluated (69.3s)
+  [480/576] evaluated (75.3s)
+  [510/576] evaluated (81.1s)
+  [540/576] evaluated (85.0s)
+  [570/576] evaluated (88.8s)
+  [576/576] evaluated (89.2s)
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+Warning! pyarrow is installed with version 16.1.0 which might be incompatible with libsumo which is compiled against libarrow2300.
+ Try to uninstall pyarrow or install a matching pyarrow version, if you encounter problems.
+  [OK] 100% identical demand_sha256 verified across all 33 test cells!
+
+================ [V2 DQN 3-VARIANT MAIN UNSEEN TEST (Seeds 8101-8105)] ================
+
+  [AM]
+    fixed        | veh=111.7±17.4 | ped=73.0± 2.3 | person=107.8±15.7 | TP=  3157 | spd=19.29 | vsFix=False vsA5=False vsA3=False | col=0 unf=0/0
+    actuated_5s  | veh= 87.5±10.1 | ped=99.2±12.0 | person= 88.7±10.0 | TP=  3206 | spd=20.80 | vsFix=True  vsA5=False vsA3=False | col=0 unf=0/0
+    actuated_3s  | veh= 84.5± 5.0 | ped=98.7±11.6 | person= 85.9± 4.0 | TP=  3203 | spd=20.99 | vsFix=True  vsA5=False vsA3=False | col=0 unf=0/0
+    dqn          | veh= 82.4± 2.3 | ped=80.0± 3.0 | person= 82.1± 1.8 | TP=  3199 | spd=21.57 | vsFix=True  vsA5=True  vsA3=True  | col=0 unf=0/0
+    double       | veh= 82.8± 5.9 | ped=79.9± 3.4 | person= 82.5± 5.2 | TP=  3193 | spd=21.53 | vsFix=True  vsA5=True  vsA3=False | col=0 unf=0/0
+    dueling      | veh= 83.0± 4.9 | ped=82.2± 2.9 | person= 82.9± 4.5 | TP=  3188 | spd=21.51 | vsFix=True  vsA5=True  vsA3=False | col=0 unf=0/0
+
+  [PM]
+    fixed        | veh=159.6±26.8 | ped=75.3± 3.2 | person=150.9±24.1 | TP=  3014 | spd=16.85 | vsFix=False vsA5=False vsA3=False | col=0 unf=0/0
+    actuated_5s  | veh= 86.7± 7.4 | ped=85.3± 4.2 | person= 86.6± 7.0 | TP=  3123 | spd=20.90 | vsFix=True  vsA5=False vsA3=False | col=0 unf=0/0
+    actuated_3s  | veh= 82.3± 4.6 | ped=93.1±13.4 | person= 83.4± 5.3 | TP=  3120 | spd=21.44 | vsFix=True  vsA5=False vsA3=False | col=0 unf=0/0
+    dqn          | veh= 79.7±10.1 | ped=74.2± 3.1 | person= 79.2± 9.4 | TP=  3125 | spd=22.04 | vsFix=True  vsA5=False vsA3=False | col=0 unf=0/0
+    double       | veh= 80.5±10.5 | ped=75.8± 4.2 | person= 80.0± 9.6 | TP=  3124 | spd=22.03 | vsFix=True  vsA5=False vsA3=False | col=0 unf=0/0
+    dueling      | veh= 81.8±13.3 | ped=74.9± 3.0 | person= 81.1±12.2 | TP=  3124 | spd=21.89 | vsFix=True  vsA5=False vsA3=False | col=0 unf=0/0
+
+  [NIGHT]
+    fixed        | veh= 72.7± 3.3 | ped=66.2± 8.2 | person= 72.7± 3.2 | TP=  2237 | spd=24.28 | vsFix=False vsA5=False vsA3=False | col=0 unf=0/0
+    actuated_5s  | veh= 67.0± 1.9 | ped=64.0± 8.8 | person= 66.9± 1.9 | TP=  2234 | spd=24.48 | vsFix=True  vsA5=False vsA3=False | col=0 unf=0/0
+    actuated_3s  | veh= 64.9± 1.2 | ped=71.9± 4.6 | person= 65.0± 1.2 | TP=  2229 | spd=24.58 | vsFix=True  vsA5=False vsA3=False | col=0 unf=0/0
+    dqn          | veh= 63.0± 0.4 | ped=66.5± 2.4 | person= 63.0± 0.5 | TP=  2238 | spd=25.16 | vsFix=True  vsA5=True  vsA3=True  | col=0 unf=0/0
+    double       | veh= 63.1± 0.5 | ped=69.1± 4.1 | person= 63.1± 0.5 | TP=  2235 | spd=25.15 | vsFix=True  vsA5=True  vsA3=True  | col=0 unf=0/0
+    dueling      | veh= 62.7± 0.1 | ped=65.5± 5.2 | person= 62.8± 0.1 | TP=  2233 | spd=25.22 | vsFix=True  vsA5=True  vsA3=True  | col=0 unf=0/0
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 52636 (\N{HANGUL SYLLABLE CUL}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 44540 (\N{HANGUL SYLLABLE GEUN}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 45824 (\N{HANGUL SYLLABLE DAE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 49884 (\N{HANGUL SYLLABLE SI}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 53748 (\N{HANGUL SYLLABLE TOE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 49352 (\N{HANGUL SYLLABLE SAE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 48317 (\N{HANGUL SYLLABLE BYEOG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 51064 (\N{HANGUL SYLLABLE IN}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 50896 (\N{HANGUL SYLLABLE WEON}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 44032 (\N{HANGUL SYLLABLE GA}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 51473 (\N{HANGUL SYLLABLE JUNG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 53685 (\N{HANGUL SYLLABLE TONG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 54633 (\N{HANGUL SYLLABLE HAB}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 51648 (\N{HANGUL SYLLABLE JI}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 52404 (\N{HANGUL SYLLABLE CE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 52488 (\N{HANGUL SYLLABLE CO}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 51452 (\N{HANGUL SYLLABLE JU}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 54364 (\N{HANGUL SYLLABLE PYO}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 54788 (\N{HANGUL SYLLABLE HYEON}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 54665 (\N{HANGUL SYLLABLE HAENG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 44256 (\N{HANGUL SYLLABLE GO}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 51221 (\N{HANGUL SYLLABLE JEONG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 44048 (\N{HANGUL SYLLABLE GAM}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 51025 (\N{HANGUL SYLLABLE EUNG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 44592 (\N{HANGUL SYLLABLE GI}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 51316 (\N{HANGUL SYLLABLE JON}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 47148 (\N{HANGUL SYLLABLE RYEOL}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 52264 (\N{HANGUL SYLLABLE CA}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 47049 (\N{HANGUL SYLLABLE RYANG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 45817 (\N{HANGUL SYLLABLE DANG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 54217 (\N{HANGUL SYLLABLE PYEONG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 44512 (\N{HANGUL SYLLABLE GYUN}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 48372 (\N{HANGUL SYLLABLE BO}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 51088 (\N{HANGUL SYLLABLE JA}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 44036 (\N{HANGUL SYLLABLE GAN}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 50612 (\N{HANGUL SYLLABLE EO}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 47536 (\N{HANGUL SYLLABLE RIN}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 51060 (\N{HANGUL SYLLABLE I}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 44277 (\N{HANGUL SYLLABLE GONG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 50669 (\N{HANGUL SYLLABLE YEOG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 49324 (\N{HANGUL SYLLABLE SA}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 44144 (\N{HANGUL SYLLABLE GEO}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 47532 (\N{HANGUL SYLLABLE RI}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 51333 (\N{HANGUL SYLLABLE JONG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 48376 (\N{HANGUL SYLLABLE BON}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 48120 (\N{HANGUL SYLLABLE MI}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 50857 (\N{HANGUL SYLLABLE YONG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:795: UserWarning: Glyph 46300 (\N{HANGUL SYLLABLE DEU}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(rect=[0, 0, 1, 0.94])
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 49688 (\N{HANGUL SYLLABLE SU}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 50836 (\N{HANGUL SYLLABLE YO}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 44284 (\N{HANGUL SYLLABLE GWA}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 54252 (\N{HANGUL SYLLABLE PO}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 54868 (\N{HANGUL SYLLABLE HWA}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 48372 (\N{HANGUL SYLLABLE BO}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 54665 (\N{HANGUL SYLLABLE HAENG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 54253 (\N{HANGUL SYLLABLE POG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 51613 (\N{HANGUL SYLLABLE JEUNG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 51340 (\N{HANGUL SYLLABLE JWA}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 54924 (\N{HANGUL SYLLABLE HOE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 51204 (\N{HANGUL SYLLABLE JEON}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 51064 (\N{HANGUL SYLLABLE IN}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 50896 (\N{HANGUL SYLLABLE WEON}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 44032 (\N{HANGUL SYLLABLE GA}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 51473 (\N{HANGUL SYLLABLE JUNG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 53685 (\N{HANGUL SYLLABLE TONG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 54633 (\N{HANGUL SYLLABLE HAB}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 51648 (\N{HANGUL SYLLABLE JI}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 52404 (\N{HANGUL SYLLABLE CE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 52488 (\N{HANGUL SYLLABLE CO}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 45230 (\N{HANGUL SYLLABLE NAJ}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 51012 (\N{HANGUL SYLLABLE EUL}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 47197 (\N{HANGUL SYLLABLE ROG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 50864 (\N{HANGUL SYLLABLE U}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 44053 (\N{HANGUL SYLLABLE GANG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 44148 (\N{HANGUL SYLLABLE GEON}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 49457 (\N{HANGUL SYLLABLE SEONG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 44160 (\N{HANGUL SYLLABLE GEOM}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 51333 (\N{HANGUL SYLLABLE JONG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 44256 (\N{HANGUL SYLLABLE GO}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 51221 (\N{HANGUL SYLLABLE JEONG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 44048 (\N{HANGUL SYLLABLE GAM}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 51025 (\N{HANGUL SYLLABLE EUNG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 53748 (\N{HANGUL SYLLABLE TOE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 44540 (\N{HANGUL SYLLABLE GEUN}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 44060 (\N{HANGUL SYLLABLE GAE}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 48320 (\N{HANGUL SYLLABLE BYEON}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 54805 (\N{HANGUL SYLLABLE HYEONG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 49884 (\N{HANGUL SYLLABLE SI}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 45208 (\N{HANGUL SYLLABLE NA}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 47532 (\N{HANGUL SYLLABLE RI}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 50724 (\N{HANGUL SYLLABLE O}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 48120 (\N{HANGUL SYLLABLE MI}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 49324 (\N{HANGUL SYLLABLE SA}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 50857 (\N{HANGUL SYLLABLE YONG}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 46300 (\N{HANGUL SYLLABLE DEU}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+/home/oper/osh/RL-Term-Project-GitHub/work/1207-noshield-20261207/src/study/dqn_v2_study.py:817: UserWarning: Glyph 54788 (\N{HANGUL SYLLABLE HYEON}) missing from font(s) DejaVu Sans.
+  fig.tight_layout()
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+findfont: Font family 'Malgun Gothic' not found.
+
+=== V2 DQN 3-Variant Evaluation & Plots Complete (89.8s) ===
+exit 0
