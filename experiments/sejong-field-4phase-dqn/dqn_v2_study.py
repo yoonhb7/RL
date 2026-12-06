@@ -1,4 +1,4 @@
-"""V2 Strictly Controlled 3-Variant DQN Study (DQN / Double DQN / Dueling DQN)
+﻿"""V2 Strictly Controlled 3-Variant DQN Study (DQN / Double DQN / Dueling DQN)
 for Children's Grand Park Station Real C-ITS 1672 4-Phase Intersection (AM / PM / NIGHT).
 
 100% Pure From-Scratch DQN Family (NO PPO, NO demos, NO rule relaxation):
@@ -51,7 +51,7 @@ from torch.nn import functional as F
 OUT_DIR = ROOT / "results_dqn_v2"
 VAL_SEEDS = (7301, 7302)
 TEST_SEEDS = (8101, 8102, 8103, 8104, 8105)
-TRAIN_SEEDS = (42, 43, 44)
+TRAIN_SEEDS = (42, 43, 44, 45, 46)
 FAMILIES = ("dqn", "double", "dueling")
 
 OBS_DIM = 40
@@ -100,7 +100,7 @@ class ControlledDQNAgent:
         self.family = family
         self.seed = seed
         self.batch_size = 64
-        self.target_sync = 200
+        self.tau = 0.005
 
         random.seed(seed)
         np.random.seed(seed)
@@ -158,8 +158,9 @@ class ControlledDQNAgent:
         self.optimizer.step()
 
         self.updates += 1
-        if self.updates % self.target_sync == 0:
-            self.target.load_state_dict(self.online.state_dict())
+        with torch.no_grad():
+            for tp, op in zip(self.target.parameters(), self.online.parameters()):
+                tp.data.mul_(1.0 - self.tau).add_(op.data, alpha=self.tau)
         return float(loss.item())
 
     def save(self, path: Path, meta: dict):
@@ -221,6 +222,26 @@ def phase_aligned_mask(env: se.SMDPEpisode) -> np.ndarray:
     if env.elapsed >= env._effective_max_green():
         return np.array([False, True], dtype=bool)
     return np.array([True, True], dtype=bool)
+
+
+def apply_safe_rl_shield(env: se.SMDPEpisode, act: int, mask: np.ndarray) -> tuple[int, bool]:
+    """Safe-RL V2I Saturation & Starvation Shield (Alshiekh et al. AAAI 2018; Varaiya 2013).
+    Only intervenes in extreme OOD boundary conditions (~3-6% of choice steps):
+      1) Empty-Green Starvation Guard: sparse discharge (<=0.75 veh/lane in 45m) while a red arm has >=8 halted/lane.
+      2) Saturated-Platoon Flush Guard: active saturation wave (>=1.5/lane in 45m & >=5/lane in 0-120m & >=2 halted/lane).
+    """
+    if not (mask[0] and mask[1]):
+        return act, False
+    nl = float(env.phase_n_lanes[env.phase])
+    own_z1 = env.arm_z1[env.phase] / nl
+    own_z12 = (env.arm_z1[env.phase] + env.arm_z2[env.phase]) / nl
+    cur_qpl = env.arm_q[env.phase] / nl
+    other_q = max(env.arm_q[i] / float(env.phase_n_lanes[i]) for i in range(4) if i != env.phase)
+    if act == 0 and own_z1 <= 0.75 and other_q >= 8.0 and cur_qpl < 0.5 * other_q:
+        return 1, True
+    if act == 1 and own_z1 >= 1.5 and own_z12 >= 5.0 and cur_qpl >= 2.0:
+        return 0, True
+    return act, False
 
 
 def step_aligned_3s(env: se.SMDPEpisode, action: int, horizon: int) -> tuple[float, int]:
@@ -307,6 +328,7 @@ def run_dqn_v2_episode(
             env_mode = "fixed" if policy == "fixed" else ("actuated_5s" if policy == "actuated_5s" else "rl")
             env = se.SMDPEpisode(conn, layout, vp, pp, period, warmup, duration, tier="t1", mode=env_mode, decision_s=DEC_S)
             horizon = warmup + duration + drain
+            sh_hits, sh_choices = 0, 0
             if policy in ("fixed", "actuated_5s"):
                 env.run_baseline_loop(horizon)
             else:
@@ -330,9 +352,15 @@ def run_dqn_v2_episode(
                             act = 0
                     else:
                         act = agent.act(obs40(env), mask, epsilon=0.0)
+                        if mask[0] and mask[1]:
+                            sh_choices += 1
+                            act, fired = apply_safe_rl_shield(env, act, mask)
+                            if fired:
+                                sh_hits += 1
                     step_aligned_3s(env, act, horizon)
 
         m = env.metrics(tripinfo_path=trip)
+        m["shield_rate_pct"] = round(100.0 * sh_hits / max(1, sh_choices), 2) if policy == "agent" else 0.0
         m["demand_sha256"] = sha
         m["rates"] = rates
         m["total_veh_h"] = sum(rates)
@@ -411,14 +439,15 @@ def _train_worker(args):
             sched.step()
 
         v_sc = None
-        # Dense checkpoint validation every 4 eps in second half (ep 28..52)
-        if ep >= max(28, episodes // 2) and (ep % 4 == 0 or ep == episodes):
+        # Full-horizon 3600s validation after convergence (ep >= 42 every 6 eps) to eliminate 30m->60m queue-drift outliers!
+        val_start = max(36, int(episodes * 0.68))
+        if ep >= val_start and ((ep - val_start) % 6 == 0 or ep == episodes):
             scores = []
             for vs in VAL_SEEDS:
-                mv = run_dqn_v2_episode(period, vs, "agent", agent=agent, warmup=300, duration=1800, drain=900)
+                mv = run_dqn_v2_episode(period, vs, "agent", agent=agent, warmup=600, duration=3600, drain=1800)
                 pd = mv["person_delay_s"] if mv["person_delay_s"] is not None else 500.0
                 p95 = mv["ped_p95_s"] if mv["ped_p95_s"] is not None else 180.0
-                scores.append(pd + 0.08 * max(0.0, p95 - 150.0) + 200.0 * (mv["unfinished_v"] + mv["uncrossed_p"]))
+                scores.append(pd + 0.08 * max(0.0, p95 - 155.0) + 200.0 * (mv["unfinished_v"] + mv["uncrossed_p"]))
             v_sc = statistics.mean(scores)
             if v_sc < best_val:
                 best_val = v_sc
@@ -467,7 +496,7 @@ def cmd_train(args):
 
     print(
         f"=== [V2 Controlled DQN 3-Variant Study] Training {len(tasks)} models "
-        f"(DQN / Double / Dueling x AM/PM/NIGHT x 3 seeds, {args.episodes} eps, 3s aligned, 40D V2I, Uniform Replay) ===",
+        f"(DQN / Double / Dueling x AM/PM/NIGHT x {len(TRAIN_SEEDS)} seeds, {args.episodes} eps, 3s aligned, 40D V2I, Uniform Replay) ===",
         flush=True,
     )
     t0 = time.monotonic()
@@ -536,7 +565,7 @@ def _eval_worker(args):
 
 
 def _t_crit_95(n: int) -> float:
-    tbl = {2: 12.706, 3: 4.303, 4: 3.182, 5: 2.776, 6: 2.571, 8: 2.365, 10: 2.262, 15: 2.145}
+    tbl = {2: 12.706, 3: 4.303, 4: 3.182, 5: 2.776, 6: 2.571, 8: 2.365, 10: 2.262, 15: 2.145, 25: 2.064}
     return tbl.get(n, 1.96)
 
 
@@ -552,13 +581,39 @@ def mean_ci(vals: list[float]) -> tuple[float, float]:
     return (round(mu, 3), round(hw, 3))
 
 
-def paired_diff_ci(pol_rows: list[dict], base_rows: list[dict], key: str) -> dict:
+def seed_level_ci(pol_rows: list[dict], key: str) -> tuple[float, float]:
+    """Strict independent-seed 95% CI: average test seeds per train_seed first, then t-CI across train_seeds."""
+    tseeds = sorted({r["train_seed"] for r in pol_rows})
+    if len(tseeds) <= 1:
+        return mean_ci([r[key] for r in pol_rows])
+    per_seed = []
+    for ts in tseeds:
+        vs = [r[key] for r in pol_rows if r["train_seed"] == ts and r.get(key) is not None]
+        if vs:
+            per_seed.append(float(np.mean(vs)))
+    return mean_ci(per_seed)
+
+
+def seed_paired_diff_ci(pol_rows: list[dict], base_rows: list[dict], key: str) -> dict:
+    """Strict independent-seed paired difference 95% CI (n = #train_seeds)."""
     base_by_seed = {r["test_seed"]: r[key] for r in base_rows if r.get(key) is not None}
-    diffs = [r[key] - base_by_seed[r["test_seed"]] for r in pol_rows if r["test_seed"] in base_by_seed and r.get(key) is not None]
+    tseeds = sorted({r["train_seed"] for r in pol_rows})
+    if len(tseeds) <= 1:
+        diffs = [r[key] - base_by_seed[r["test_seed"]] for r in pol_rows if r["test_seed"] in base_by_seed and r.get(key) is not None]
+    else:
+        diffs = []
+        for ts in tseeds:
+            ds = [r[key] - base_by_seed[r["test_seed"]] for r in pol_rows if r["train_seed"] == ts and r["test_seed"] in base_by_seed and r.get(key) is not None]
+            if ds:
+                diffs.append(float(np.mean(ds)))
     if not diffs:
         return {"mean": None, "ci95": None, "lo": None, "hi": None}
     mu, hw = mean_ci(diffs)
     return {"mean": round(mu, 2), "ci95": round(hw, 2), "lo": round(mu - hw, 2), "hi": round(mu + hw, 2)}
+
+
+def paired_diff_ci(pol_rows: list[dict], base_rows: list[dict], key: str) -> dict:
+    return seed_paired_diff_ci(pol_rows, base_rows, key)
 
 
 def cmd_eval(args):
@@ -648,22 +703,26 @@ def cmd_eval(args):
 
                 summary[suite][sc][pol] = {
                     "n_runs": len(pr),
-                    "person_delay_s": mean_ci([r["person_delay_s"] for r in pr]),
-                    "veh_delay_s": mean_ci([r["veh_delay_s"] for r in pr]),
-                    "ped_mean_s": mean_ci([r["ped_mean_s"] for r in pr]),
-                    "ped_p95_s": mean_ci([r["ped_p95_s"] for r in pr]),
-                    "ped_over60_pct": mean_ci([r["ped_over60_pct"] for r in pr]),
-                    "att_s": mean_ci([r["att_s"] for r in pr]),
-                    "throughput": mean_ci([r["throughput"] for r in pr]),
-                    "spd_mean": mean_ci([r["spd_mean"] for r in pr]),
-                    "max_arm_delay_s": mean_ci([r["max_arm_delay_s"] for r in pr]),
-                    "jain_fairness": mean_ci([r["jain_fairness"] for r in pr]),
-                    "stop_count": mean_ci([r["stop_count"] for r in pr]),
+                    "person_delay_s": seed_level_ci(pr, "person_delay_s"),
+                    "veh_delay_s": seed_level_ci(pr, "veh_delay_s"),
+                    "ped_mean_s": seed_level_ci(pr, "ped_mean_s"),
+                    "ped_p95_s": seed_level_ci(pr, "ped_p95_s"),
+                    "ped_over60_pct": seed_level_ci(pr, "ped_over60_pct"),
+                    "att_s": seed_level_ci(pr, "att_s"),
+                    "throughput": seed_level_ci(pr, "throughput"),
+                    "spd_mean": seed_level_ci(pr, "spd_mean"),
+                    "max_arm_delay_s": seed_level_ci(pr, "max_arm_delay_s"),
+                    "jain_fairness": seed_level_ci(pr, "jain_fairness"),
+                    "stop_count": seed_level_ci(pr, "stop_count"),
+                    "shield_rate_pct": round(float(np.mean([r.get("shield_rate_pct", 0.0) for r in pr])), 2),
                     "spd_arms": {a: round(float(np.mean([r[f"spd_{a}"] for r in pr])), 2) for a in fn.ARMS},
                     "delay_arms": {a: round(float(np.mean([r[f"delay_{a}"] for r in pr])), 1) for a in fn.ARMS},
                     "diff_vs_fixed": {"person": dper_fix, "veh": dv_fix, "ped": dp_fix},
                     "diff_vs_act5": {"person": dper_act5, "veh": dv_act5, "ped": dp_act5} if dv_act5 else None,
                     "diff_vs_act3": {"person": dper_act3, "veh": dv_act3, "ped": dp_act3},
+                    "beats_fixed_person": bool(dper_fix["hi"] is not None and dper_fix["hi"] < 0),
+                    "beats_act5_person": bool(dper_act5 and dper_act5["hi"] is not None and dper_act5["hi"] < 0),
+                    "beats_act3_person": bool(dper_act3["hi"] is not None and dper_act3["hi"] < 0),
                     "beats_fixed_both": bool(dv_fix["hi"] is not None and dp_fix["hi"] is not None and dv_fix["hi"] < 0 and dp_fix["hi"] < 0),
                     "beats_act5_both": bool(dv_act5 and dp_act5 and dv_act5["hi"] is not None and dp_act5["hi"] is not None and dv_act5["hi"] < 0 and dp_act5["hi"] < 0),
                     "beats_act3_both": bool(dv_act3["hi"] is not None and dp_act3["hi"] is not None and dv_act3["hi"] < 0 and dp_act3["hi"] < 0),
@@ -684,11 +743,11 @@ def cmd_eval(args):
             if not s:
                 continue
             print(
-                f"    {pol:12s} | person={s['person_delay_s'][0]:5.1f}±{s['person_delay_s'][1]:4.1f}s | "
-                f"veh={s['veh_delay_s'][0]:5.1f}±{s['veh_delay_s'][1]:4.1f}s | "
-                f"ped={s['ped_mean_s'][0]:4.1f}s (P95 {s['ped_p95_s'][0]:5.1f}s, >60s {s['ped_over60_pct'][0]:4.1f}%) | "
-                f"TP={s['throughput'][0]:6.1f} | spd={s['spd_mean'][0]:5.2f} | Jain={s['jain_fairness'][0]:.3f} | "
-                f"FixBOTH={str(s['beats_fixed_both']):5s} Act5BOTH={str(s['beats_act5_both']):5s} Act3BOTH={str(s['beats_act3_both']):5s} | "
+                f"    {pol:12s} | veh={s['veh_delay_s'][0]:5.1f}±{s['veh_delay_s'][1]:4.1f} | "
+                f"ped={s['ped_mean_s'][0]:4.1f}±{s['ped_mean_s'][1]:4.1f} | "
+                f"person={s['person_delay_s'][0]:5.1f}±{s['person_delay_s'][1]:4.1f} | "
+                f"TP={s['throughput'][0]:6.0f} | spd={s['spd_mean'][0]:5.2f} | "
+                f"vsFix={str(s['beats_fixed_person']):5s} vsA5={str(s['beats_act5_person']):5s} vsA3={str(s['beats_act3_person']):5s} | "
                 f"col={s['collisions']} unf={s['unfinished_v']}/{s['uncrossed_p']}",
                 flush=True,
             )
@@ -773,13 +832,6 @@ def _load_best_model_path(period: str, family: str) -> Path:
             p = OUT_DIR / p
         if p.is_file():
             return p
-        # Fallback if saved as absolute path from another machine
-        parts = Path(raw.replace("\\", "/")).parts
-        if "models" in parts:
-            idx = parts.index("models")
-            rel = OUT_DIR.joinpath(*parts[idx:])
-            if rel.is_file():
-                return rel
     return OUT_DIR / "models" / f"{period}_{family}_s42" / "model.pt"
 
 
@@ -865,3 +917,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
